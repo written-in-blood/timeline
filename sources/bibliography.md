@@ -20,6 +20,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - Our World in Data. (n.d.). *GDP per capita: Maddison Project Database* [Data set; derived from Bolt & van Zanden, 2024]. Retrieved December 14, 2026, from https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database *(citation details unchecked)*
 - Ron, A. (2020). *Grassroots leviathan: Agricultural reform and the rural North in the slaveholding republic*. Johns Hopkins University Press. https://press.jhu.edu/books/title/12239/grassroots-leviathan *(citation details unchecked)*
 - Southeastern Sun Grant Center. (n.d.). *Federal authorizing language*. University of Tennessee. Retrieved December 15, 2026, from https://sungrant.tennessee.edu/?p=78 *(citation details unchecked)*
+- True, A. C. (1937). *A history of agricultural experimentation and research in the United States, 1607–1925: Including a history of the United States Department of Agriculture* (USDA Miscellaneous Publication No. 251). U.S. Government Printing Office. *(citation details unchecked)*
 - U.S. Census Bureau. (2003). *Statistical abstract of the United States: 2003* (Mini-historical statistics, No. HS-50: Federal government—employment, 1901 to 2002). Retrieved December 14, 2026, from https://www2.census.gov/library/publications/2004/compendia/statab/123ed/hist/hs-50.pdf *(citation details unchecked)*
 - U.S. Census Bureau. (n.d.). *Decennial census of population and housing: Historical population counts* [Data set]. https://www.census.gov/programs-surveys/decennial-census.html *(citation details unchecked)*
 - U.S. Department of Agriculture. (2019, October 21). *USDA honors 25 years of tribal land-grant universities and their contributions* [Press release]. Retrieved December 15, 2026, from https://www.usda.gov/node/31479 *(citation details unchecked)*
@@ -42,7 +43,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `ofr-pages` | raw/ofr_federal_register_pages.csv | 2026-12-14 | Total pages (not actual pages net of blank/skip pages). |
 | `brookings-vs-6-5` | Cross-check of ofr-pages | 2026-12-14 | Spot-checked years agree with OFR. |
 | `nchs-life-expectancy` | raw/nchs_life_expectancy.csv | not yet accessed | NOT YET ACCESSED: values drafted from general knowledge. 1900-1932 cover death-registration states only. |
-| `ron-2020` | events.csv: agricultural reform movement (framing) | not yet accessed | Assigned course reading. Movement dates still to check against the text. |
+| `ron-2020` | events.csv: agricultural reform movement (framing, start date) | not yet accessed | Assigned course reading. Ch. 2 checked 2026-12-15 by Cynthia Gibas: movement start 1831. |
 | `hsus-ea894` | PLANNED: federal employment 1816-1900 | not yet accessed | Paywalled; to obtain through the library. |
 | `syllabus-2027` | data/sessions.csv: session anchors, titles, dates | 2026-12-15 | Session windows (start, end) are editorial choices, not from the syllabus. |
 | `usda-1994-pr` | events: Equity in Educational Land-Grant Status Act date | 2026-12-15 | Signing date October 20, 1994; 29 institutions originally, 36 today. |
@@ -51,3 +52,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `nsf-engines` | events: NSF Engines first awards | 2026-12-15 | First awards to 10 teams announced January 29, 2024; authorized by CHIPS and Science Act of 2022. |
 | `nces-279-2010` | raw/nces_t279_2010_firstprof_doctors.csv | 2026-12-15 | Doctor's degrees here exclude first-professional degrees (MD, DDS, law); first-professional counted with bachelor's before 1960s. Verify publication year. |
 | `nsf-sed` | raw/nsf_sed_t1_1_research_doctorates.csv | 2026-12-15 | Research doctorates only (98% PhD); excludes professional practice doctorates. EdD programs partly reclassified in 2010-11. |
+| `true-1937` | events.csv: 1862 USDA act (legislative history); U.S. Agricultural Society note | 2026-12-15 | Passages supplied by Cynthia Gibas as page scans; page numbers to be added. |
