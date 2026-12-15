@@ -3,6 +3,7 @@
 ## 2026-12-15: Initial import to GitHub
 - Repository created at written-in-blood/timeline; first commit to `main`.
 - Workflow moved from setup/pages.yml to .github/workflows/pages.yml.
+- Repository made public; site live at https://written-in-blood.github.io/timeline/. The claude.ai preview artifact is retired.
 
 ## 2026-12-15: Doctoral vs professional degrees
 - Degrees track splits the doctor's line into Doctoral (research) (NCES to 1950, NSF Survey of Earned Doctorates 1958-2023) and Professional (NCES first-professional 1970-2009; non-research doctorates from 2011, with a marked definitional break at 2010).

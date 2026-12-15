@@ -28,7 +28,7 @@ The timeline supports the Honors course *Written in Blood: How Science and Gover
 - Data: 171 agency segments in 89 lineages; 268 events; 839 series values. Run `scripts/validate.py` for current verification counts; `VERIFICATION.md` holds the full queue.
 - No curated row (agency or event) has been verified against a source yet. Series from the OMB FY2025 Historical Tables and the Office of the Federal Register are verified; five web-extracted series await a spot-check; census counts and life expectancy await their first source check.
 - Repository: https://github.com/written-in-blood/timeline (organization: written-in-blood).
-- Hosting: GitHub Pages from `main` via GitHub Actions (site URL once enabled: https://written-in-blood.github.io/timeline/). Development preview: a claude.ai artifact.
+- Hosting: GitHub Pages from `main` via GitHub Actions (site URL once enabled: https://written-in-blood.github.io/timeline/). The live site is the preview; the earlier claude.ai preview artifact is retired.
 
 ## Repository layout
 
