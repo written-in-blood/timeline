@@ -79,7 +79,7 @@ Verify the raw extract in `data/raw/` against its source, then record it in `dat
 | events/machinery | g2025schedf | EO 14171 reinstates Schedule F | 2025-01-20 |  | medium | FALSE | unsourced | Executive order |
 | events/movements | m_temp | Temperance & Prohibition | 1826 | 1933 | medium | FALSE | unsourced |  |
 | events/movements | m_sanit | Sanitary reform movement | 1842 | 1910 | medium | FALSE | unsourced | Largely municipal and state actors; made clean water and sewerage a public rather than private responsibility |
-| events/movements | m_agref_2 | United States Agricultural Society founded | 1852 |  | medium | FALSE | unsourced | National lobby for a federal agricultural department. Still active in January 1862, when its president, W. B. Hubbard, urged farmers to keep petitioning Congress for a Secretary of Agriculture in the Cabinet (True 1937). Founding year unverified. |
+| events/movements | m_agref_2 | United States Agricultural Society founded | 1852 |  | medium | FALSE | unsourced | National lobby for a federal agricultural department. Still active in January 1862, when its president, W. B. Hubbard, urged farmers to keep petitioning Congress for a Secretary of Agriculture in the Cabinet (True 1937, p. 40). Founding year unverified. |
 | events/movements | m_csr | Civil service reform movement | 1865 | 1920 | medium | FALSE | unsourced |  |
 | events/movements | m_csr_1 | Jenckes civil service bill | 1865-12 |  | medium | FALSE | unsourced | Rep. Thomas Jenckes's early merit-system bills |
 | events/movements | m_labor | Labor movement | 1866 |  | medium | FALSE | unsourced |  |

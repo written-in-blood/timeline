@@ -52,4 +52,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `nsf-engines` | events: NSF Engines first awards | 2026-12-15 | First awards to 10 teams announced January 29, 2024; authorized by CHIPS and Science Act of 2022. |
 | `nces-279-2010` | raw/nces_t279_2010_firstprof_doctors.csv | 2026-12-15 | Doctor's degrees here exclude first-professional degrees (MD, DDS, law); first-professional counted with bachelor's before 1960s. Verify publication year. |
 | `nsf-sed` | raw/nsf_sed_t1_1_research_doctorates.csv | 2026-12-15 | Research doctorates only (98% PhD); excludes professional practice doctorates. EdD programs partly reclassified in 2010-11. |
-| `true-1937` | events.csv: 1862 USDA act (legislative history); U.S. Agricultural Society note | 2026-12-15 | Full scan at Internet Archive. 1862 act passages are near p. 40 (exact pages to confirm). |
+| `true-1937` | events.csv: 1862 USDA act (legislative history); U.S. Agricultural Society note | 2026-12-15 | Full scan at Internet Archive. 1862 act legislative history and U.S. Agricultural Society note: p. 40 (confirmed by Cynthia Gibas). |
