@@ -5,6 +5,7 @@
 - Dropped the 1811 Berkshire fair milestone (patrician precursor, outside Ron's movement).
 - Added the House and Senate legislative history of the 1862 USDA act from True (1937), and noted the U.S. Agricultural Society's 1862 petitioning.
 - New source: true-1937 (Internet Archive scan).
+- 1862 USDA act verified: passed May 13, signed May 15, 1862 (True 1937, p. 40).
 
 ## 2026-12-15: Verified HS-50 federal employment
 - Census HS-50 extract (1901-1939) checked against the source PDF by Cynthia Gibas: column order confirmed; FY1901, 1920 and 1939 match. Employees-per-1,000 values for those years are now verified.
