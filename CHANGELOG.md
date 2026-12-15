@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-15: Verified HS-50 federal employment
+- Census HS-50 extract (1901-1939) checked against the source PDF by Cynthia Gibas: column order confirmed; FY1901, 1920 and 1939 match. Employees-per-1,000 values for those years are now verified.
+
 ## 2026-12-15: Initial import to GitHub
 - Repository created at written-in-blood/timeline; first commit to `main`.
 - Workflow moved from setup/pages.yml to .github/workflows/pages.yml.

@@ -13,7 +13,6 @@ Verify the raw extract in `data/raw/` against its source, then record it in `dat
 | Source | Status | Rows |
 |---|---|---|
 | `census-decennial` | FALSE | 23 |
-| `census-hs50` | transcribed | 31 |
 | `nces-279-2010` | transcribed | 48 |
 | `nces-318.10` | transcribed | 119 |
 | `nchs-life-expectancy` | FALSE | 19 |

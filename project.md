@@ -154,7 +154,6 @@ The two pulldowns combine: the function view decides what is drawn, the session 
 1. **Rows feeding course sessions first**, starting with the land-grant session (Morrill Acts, USDA lineage, agricultural reform movement).
 2. **Low-confidence rows:** the Division of Chemistry start date; the Army Medical School to WRAIR name chain; the Armed Forces Epidemiological Board dates.
 3. **Known risks:**
-   - the Census HS-50 column reconstruction (1901–1939 employment)
    - the 1811 and 1852 agricultural-reform milestones (check against Ron)
    - the USAID end date
    - the tragedy-to-statute and movement-to-statute links, which are causal claims
