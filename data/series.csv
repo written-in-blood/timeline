@@ -1,0 +1,914 @@
+track,subseries,year,value,unit,source_id,locator,method,verified,verified_by,verified_on,confidence
+population,,1800,5308483,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1810,7239881,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1820,9638453,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1830,12866020,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1840,17069453,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1850,23191876,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1860,31443321,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1870,38558371,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1880,50189209,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1890,62979766,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1900,76212168,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1910,92228496,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1920,106021537,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1930,123202624,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1940,132164569,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1950,151325798,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1960,179323175,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1970,203211926,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1980,226545805,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,1990,248709873,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,2000,281421906,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,2010,308745538,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+population,,2020,331449281,persons,census-decennial,Decennial counts,copied,FALSE,,,high
+gdp,,1800,2545.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1801,2591.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1802,2635.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1803,2590.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1804,2587.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1805,2643.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1806,2690.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1807,2717.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1808,2526.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1809,2652.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1810,2725.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1811,2780.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1812,2731.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1813,2762.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1814,2815.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1815,2803.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1816,2690.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1817,2688.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1818,2694.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1819,2690.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1820,2674.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1821,2715.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1822,2791.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1823,2760.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1824,2836.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1825,2897.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1826,2918.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1827,2929.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1828,2929.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1829,2833.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1830,3039.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1831,3225.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1832,3342.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1833,3459.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1834,3295.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1835,3419.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1836,3469.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1837,3360.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1838,3329.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1839,3491.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1840,3319.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1841,3252.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1842,3223.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1843,3274.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1844,3453.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1845,3505.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1846,3526.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1847,3619.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1848,3712.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1849,3616.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1850,3631.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1851,3778.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1852,3971.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1853,4242.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1854,4254.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1855,4161.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1856,4247.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1857,4156.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1858,4176.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1859,4288.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1860,4401.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1861,4311.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1862,4446.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1863,4733.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1864,4889.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1865,4637.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1866,4599.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1867,4751.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1868,4815.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1869,4943.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1870,4803.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1871,4918.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1872,4992.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1873,5116.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1874,4965.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1875,5105.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1876,5049.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1877,5098.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1878,5199.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1879,5715.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1880,6255.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1881,6317.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1882,6557.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1883,6559.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1884,6523.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1885,6424.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1886,6471.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1887,6617.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1888,6447.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1889,6705.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1890,6664.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1891,6811.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1892,7324.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1893,6834.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1894,6510.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1895,7159.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1896,6885.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1897,7406.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1898,7426.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1899,7959.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1900,8037.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1901,8770.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1902,8684.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1903,8941.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1904,8663.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1905,9121.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1906,9980.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1907,9950.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1908,8976.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1909,9798.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1910,9636.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1911,9735.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1912,9976.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1913,10108.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1914,9096.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1915,9164.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1916,10222.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1917,9769.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1918,10471.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1919,10449.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1920,10152.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1921,9674.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1922,10009.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1923,11071.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1924,11126.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1925,11149.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1926,11647.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1927,11532.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1928,11451.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1929,11954.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1930,10695.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1931,9931.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1932,8380.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1933,8048.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1934,8667.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1935,9680.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1936,10568.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1937,11295.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1938,10526.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1939,11171.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1940,12005.1,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1941,13553.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1942,14869.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1943,16050.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1944,16999.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1945,16477.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1946,14822.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1947,14311.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1948,14734.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1949,14196.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1950,15240.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1951,16125.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1952,16444.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1953,16917.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1954,16512.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1955,17370.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1956,17397.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1957,17406.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1958,16946.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1959,17900.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1960,18057.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1961,18175.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1962,18976.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1963,19514.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1964,20360.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1965,21390.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1966,22529.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1967,22842.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1968,23691.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1969,24195.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1970,23958.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1971,24394.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1972,25414.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1973,26602.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1974,26286.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1975,25956.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1976,27058.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1977,28001.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1978,29286.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1979,29949.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1980,29611.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1981,30056.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1982,29210.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1983,30158.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1984,32076.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1985,33023.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1986,33850.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1987,34730.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1988,35863.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1989,36756.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1990,36982.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1991,36464.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1992,37240.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1993,37761.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1994,38807.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1995,39390.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1996,40412.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1997,41722.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1998,43072.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,1999,44575.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2000,45886.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2001,45878.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2002,46266.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2003,47158.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2004,48492.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2005,49654.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2006,50489.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2007,50901.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2008,50275.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2009,48452.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2010,49266.9,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2011,49675.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2012,50436.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2013,51010.8,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2014,51796.6,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2015,52808.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2016,53301.0,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2017,54152.4,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2018,55454.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2019,56469.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2020,54379.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2021,57522.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+gdp,,2022,58487.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,transcribed,,,high
+lifeexp,,1900,47.3,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1910,50.0,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1918,39.1,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1920,54.1,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1930,59.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1940,62.9,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1950,68.2,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1960,69.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1970,70.8,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1980,73.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1990,75.4,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2000,76.8,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2010,78.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2014,78.9,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2019,78.8,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2020,77.0,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2021,76.4,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2022,77.5,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,2023,78.4,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+fedreg,,1936,2620,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1937,3450,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1938,3194,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1939,5007,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1940,5307,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1941,6877,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1942,11134,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1943,17553,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1944,15194,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1945,15508,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1946,14736,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1947,8902,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1948,9608,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1949,7952,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1950,9562,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1951,13175,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1952,11896,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1953,8912,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1954,9910,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1955,10196,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1956,10528,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1957,11156,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1958,10579,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1959,11116,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1960,14479,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1961,12792,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1962,13226,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1963,14842,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1964,19304,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1965,17206,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1966,16850,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1967,21088,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1968,20072,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1969,20466,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1970,20036,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1971,25447,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1972,28924,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1973,35592,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1974,45422,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1975,60221,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1976,57072,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1977,65603,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1978,61261,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1979,77498,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1980,87012,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1981,63554,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1982,58494,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1983,57704,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1984,50998,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1985,53480,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1986,47418,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1987,49654,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1988,53376,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1989,53842,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1990,53620,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1991,67716,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1992,62928,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1993,69688,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1994,68108,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1995,67518,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1996,69368,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1997,68530,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1998,72356,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,1999,73880,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2000,83294,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2001,67702,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2002,80332,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2003,75798,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2004,78852,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2005,77777,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2006,78724,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2007,74408,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2008,80700,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2009,69643,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2010,82480,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2011,82415,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2012,80050,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2013,80462,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2014,78796,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2015,81402,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2016,97069,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2017,61703,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2018,67593,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2019,72566,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2020,87349,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2021,74532,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2022,80757,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+fedreg,,2023,90402,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
+outlays,,1930,3.4,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1931,4.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1932,6.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1933,7.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1934,10.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1935,9.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1936,10.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1937,8.5,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1938,7.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1939,10.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1940,9.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1941,11.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1942,23.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1943,42.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1944,42.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1945,41.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1946,24.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1947,14.4,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1948,11.4,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1949,14.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1950,15.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1951,13.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1952,19.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1953,19.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1954,18.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1955,16.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1956,16.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1957,16.5,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1958,17.4,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1959,18.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1960,17.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1961,17.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1962,18.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1963,18.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1964,17.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1965,16.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1966,17.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1967,18.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1968,19.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1969,18.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1970,18.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1971,18.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1972,19.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1973,18.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1974,18.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1975,20.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1976,20.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1977,20.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1978,20.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1979,19.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1980,21.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1981,21.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1982,22.5,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1983,22.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1984,21.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1985,22.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1986,21.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1987,21.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1988,20.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1989,20.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1990,21.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1991,21.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1992,21.5,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1993,20.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1994,20.4,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1995,20.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1996,19.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1997,18.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1998,18.5,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,1999,18.0,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2000,17.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2001,17.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2002,18.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2003,19.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2004,19.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2005,19.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2006,19.5,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2007,19.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2008,20.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2009,24.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2010,23.2,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2011,23.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2012,21.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2013,20.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2014,20.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2015,20.3,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2016,20.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2017,20.6,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2018,20.1,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2019,20.9,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2020,30.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2021,29.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2022,24.8,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+outlays,,2023,22.7,% of GDP,omb-fy2025,"Table 1.2, total outlays",copied,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1949,0.064,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1950,0.101,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1951,0.085,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1952,0.081,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1953,0.077,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1954,0.077,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1955,0.085,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1956,0.098,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1957,0.125,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1958,0.154,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1959,0.202,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1960,0.259,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1961,0.341,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1962,0.469,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1963,0.683,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1964,0.896,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1965,0.953,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1966,1.002,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1967,0.944,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1968,0.85,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1969,0.749,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1970,0.681,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1971,0.654,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1972,0.614,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1973,0.584,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1974,0.541,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1975,0.549,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1976,0.569,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1977,0.522,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1978,0.548,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1979,0.553,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1980,0.558,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1981,0.55,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1982,0.448,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1983,0.385,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1984,0.385,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1985,0.395,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1986,0.364,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1987,0.339,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1988,0.352,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1989,0.367,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1990,0.385,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1991,0.399,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1992,0.414,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1993,0.413,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1994,0.396,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1995,0.406,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1996,0.365,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1997,0.366,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1998,0.366,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,1999,0.357,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2000,0.325,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2001,0.341,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2002,0.366,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2003,0.391,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2004,0.399,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2005,0.383,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2006,0.365,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2007,0.368,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2008,0.374,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2009,0.393,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2010,0.402,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2011,0.413,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2012,0.395,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2013,0.368,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2014,0.348,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2015,0.338,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2016,0.335,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2017,0.332,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2018,0.319,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2019,0.318,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2020,0.331,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2021,0.319,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2022,0.301,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+rnd,,2023,0.312,% of GDP,omb-fy2025,Table 9.7 nondefense R&D ($M) / Table 1.2 GDP ($B),derived: ratio,TRUE,Claude (direct file read),2026-12-14,high
+employees,Headcount,1901,0.644,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1902,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1903,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1904,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1905,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1906,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1907,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1908,1.093,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1909,1.16,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1910,1.225,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1911,1.24,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1912,1.234,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1913,1.248,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1914,1.261,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1915,1.183,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1916,1.157,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1917,1.2,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1918,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1919,,"per 1,000 people",census-hs50,NA in source,gap,,,,
+employees,Headcount,1920,1.566,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1921,1.496,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1922,1.51,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1923,1.47,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1924,1.421,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1925,1.417,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1926,1.345,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1927,1.35,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1928,1.355,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1929,1.392,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1930,1.526,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1931,1.548,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1932,1.577,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1933,1.613,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1934,2.131,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1935,2.696,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1936,3.276,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1937,3.184,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1938,3.0,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1939,3.246,"per 1,000 people",census-hs50;census-decennial,HS-50: total - Defense - Post Office,derived: (total - defense - post office) divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1940,3.352,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1941,3.919,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1942,4.735,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1943,5.34,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1944,4.895,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1945,5.204,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1946,5.546,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1947,5.347,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1948,4.739,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1949,4.649,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1950,4.533,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1951,4.795,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1952,4.657,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1953,4.358,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,medium
+employees,Headcount,1954,4.112,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1955,4.085,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1956,4.082,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1957,4.154,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1958,4.154,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1959,4.124,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1960,4.244,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1961,4.307,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1962,4.498,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1963,4.625,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1964,4.535,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1965,4.542,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1966,4.723,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1967,4.849,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1968,4.904,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1969,4.784,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1970,4.837,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1971,4.814,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1972,4.858,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1973,4.906,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1974,5.041,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1975,5.159,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1976,5.288,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1977,5.349,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1978,5.526,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1979,5.359,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1980,5.301,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1981,5.068,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1982,4.857,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1983,4.855,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1984,4.792,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1985,4.824,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1986,4.624,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1987,4.722,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1988,4.801,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1989,4.716,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1990,4.889,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1991,4.885,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1992,4.997,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1993,4.905,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1994,4.726,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1995,4.574,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1996,4.353,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1997,4.237,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1998,4.236,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,1999,4.155,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2000,4.005,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2001,4.031,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2002,4.092,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2003,4.254,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2004,4.239,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2005,4.152,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2006,4.124,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2007,4.119,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2008,4.253,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2009,4.436,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2010,4.405,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2011,4.412,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2012,4.388,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2013,4.296,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,Headcount,2014,4.269,"per 1,000 people",opm-1940;census-decennial,Civilian agencies column,derived: civilian agencies divided by interpolated census population (census-decennial),transcribed,,,high
+employees,FTE (OMB),1981,5.082,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1982,4.748,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1983,4.683,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1984,4.605,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1985,4.567,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1986,4.47,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1987,4.437,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1988,4.514,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1989,4.489,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1990,4.696,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1991,4.539,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1992,4.691,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1993,4.676,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1994,4.531,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1995,4.339,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1996,4.152,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1997,4.012,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1998,3.941,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),1999,3.947,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2000,4.097,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2001,3.827,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2002,3.858,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2003,4.068,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2004,4.01,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2005,3.993,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2006,3.936,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2007,3.906,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2008,3.973,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2009,4.168,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2010,4.489,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2011,4.281,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2012,4.234,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2013,4.185,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2014,4.124,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2015,4.117,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2016,4.134,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2017,4.118,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2018,4.073,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2019,4.084,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2020,4.233,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2021,4.194,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2022,4.203,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+employees,FTE (OMB),2023,4.321,"per 1,000 people",omb-fy2025;census-decennial,"Table 16.1, civilian agencies FTE",derived: FTE divided by interpolated census population (census-decennial),TRUE,Claude (direct file read),2026-12-14,high
+degrees,Bachelor's,1870,0.24303,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1880,0.25695,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1880,0.01751,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1890,0.24673,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1890,0.01612,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1900,0.35965,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1900,0.02077,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1910,0.40334,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1910,0.02291,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1920,0.4586,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1920,0.04036,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1930,0.99417,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1930,0.1215,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1940,1.41112,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1940,0.20226,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1950,2.85515,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1950,0.38449,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1960,2.18845,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1960,0.41509,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1970,3.89896,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1970,1.05107,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1980,4.10256,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1980,1.34717,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1981,4.08947,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1981,1.32346,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1982,4.12884,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1982,1.31035,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1983,4.16136,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1983,1.27228,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1984,4.1431,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1984,1.23803,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1985,4.12638,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1985,1.23635,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1986,4.12288,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1986,1.23479,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1987,4.09881,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1987,1.22613,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1988,4.07533,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1988,1.25264,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1989,4.13457,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1989,1.28501,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1990,4.22719,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1990,1.32746,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1991,4.34682,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1991,1.36164,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1992,4.45824,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1992,1.40464,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1993,4.5144,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1993,1.45303,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1994,4.47464,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1994,1.50409,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1995,4.38513,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1995,1.52558,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1996,4.34867,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1996,1.53885,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1997,4.32509,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1997,1.56818,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1998,4.31396,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1998,1.58818,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,1999,4.32513,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,1999,1.60465,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2000,4.39864,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2000,1.64587,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2001,4.38024,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2001,1.66702,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2002,4.50632,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2002,1.69981,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2003,4.66144,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2003,1.79261,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2004,4.7929,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2004,1.93326,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2005,4.88469,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2005,1.96956,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2006,4.99176,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2006,2.01627,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2007,5.07767,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2007,2.03377,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2008,5.15954,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2008,2.08147,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2009,5.23508,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2009,2.16439,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2010,5.34394,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2010,2.24558,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2011,5.51885,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2011,2.35065,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2012,5.72287,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2012,2.41401,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2013,5.83529,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2013,2.38347,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2014,5.88775,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2014,2.37563,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2015,5.9237,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2015,2.37203,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2016,5.96184,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2016,2.43892,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2017,6.02868,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2017,2.47957,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2018,6.06118,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2018,2.51008,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2019,6.11684,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2019,2.53351,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2020,6.15081,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2020,2.54498,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2021,6.19055,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2021,2.59709,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Bachelor's,2022,5.9938,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Bachelor's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Master's,2022,2.61833,"per 1,000 people",nces-318.10;census-decennial,"Table 318.10, Master's total",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1880,0.00108,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1890,0.00237,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1900,0.00501,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1910,0.0048,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1920,0.0058,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1930,0.01866,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1940,0.02489,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1950,0.04243,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, doctor's degrees (excludes first-professional)",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1958,0.05061,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1959,0.05226,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1960,0.05428,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1961,0.05735,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1962,0.06255,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1963,0.06836,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1964,0.07599,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1965,0.0856,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1966,0.09286,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1967,0.10424,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1968,0.11573,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1969,0.12827,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1970,0.14516,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1971,0.15512,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1972,0.1591,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1973,0.16078,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1974,0.1557,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1975,0.15358,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1976,0.15189,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1977,0.14464,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1978,0.13928,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1979,0.1394,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1980,0.13692,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1981,0.13712,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1982,0.13477,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1983,0.13426,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1984,0.13324,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1985,0.13184,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1986,0.13313,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1987,0.13383,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1988,0.13722,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1989,0.13931,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1990,0.14501,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1991,0.14905,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1992,0.15253,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1993,0.1542,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1994,0.15703,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1995,0.1578,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1996,0.15844,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1997,0.15687,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1998,0.15529,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),1999,0.14786,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2000,0.147,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2001,0.14344,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2002,0.13963,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2003,0.14087,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2004,0.14423,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2005,0.14718,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2006,0.15334,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2007,0.16029,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2008,0.16094,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2009,0.16199,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2010,0.15556,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2011,0.15729,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2012,0.16267,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2013,0.16711,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2014,0.16996,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2015,0.17157,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2016,0.17012,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2017,0.16812,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2018,0.16855,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2019,0.16894,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2020,0.16655,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2021,0.15626,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2022,0.17088,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Doctoral (research),2023,0.1709,"per 1,000 people",nsf-sed;census-decennial,"Table 1-1, research doctorate recipients",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1970,0.17183,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1971,0.18471,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1972,0.20903,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1973,0.23824,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1974,0.25356,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1975,0.26061,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1976,0.28883,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1977,0.2935,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1978,0.30036,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1979,0.30722,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1980,0.30957,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1981,0.31467,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1982,0.31208,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1983,0.31356,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1984,0.31666,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1985,0.31623,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1986,0.30848,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1987,0.29613,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1988,0.28977,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1989,0.28757,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1990,0.28542,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1991,0.28573,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1992,0.29085,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1993,0.29208,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1994,0.28861,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1995,0.28651,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1996,0.28648,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1997,0.29032,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1998,0.28628,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,1999,0.28219,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2000,0.28447,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2001,0.28062,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2002,0.28149,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2003,0.27958,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2004,0.28434,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2005,0.29613,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2006,0.29463,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2007,0.29993,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2008,0.30127,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2009,0.30077,"per 1,000 people",nces-279-2010;census-decennial,"Table 279, first-professional degrees",derived: count divided by interpolated census population (census-decennial),transcribed,,,high
+degrees,Professional,2010,,"per 1,000 people",nces-318.10,definition break,gap,,,,
+degrees,Professional,2011,0.36958,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2012,0.38087,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2013,0.38785,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2014,0.38913,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2015,0.38657,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2016,0.38279,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2017,0.39081,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2018,0.39371,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2019,0.40102,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2020,0.40709,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2021,0.42507,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium
+degrees,Professional,2022,0.43558,"per 1,000 people",nces-318.10;nsf-sed;census-decennial,Table 318.10 doctor's total minus SED research doctorates,derived: (NCES doctor's - SED research) divided by interpolated census population (census-decennial); broader than first-professional,transcribed,,,medium

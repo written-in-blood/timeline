@@ -1,0 +1,17 @@
+view_id,label,start,end,tag_filter,tracks
+full,Full timeline,1800,2026,,agencies;statutes;machinery;tragedies;movements;reports;wars;crises;population;gdp;outlays;lifeexp;employees;rnd;fedreg;degrees;datasets;pandemics;univlaw
+governance,Machinery of government,1800,2026,governance,agencies;statutes;machinery;tragedies;movements;reports;wars;crises;outlays;employees;fedreg
+sanitary,Sanitary cities & public water,1830,1920,public-health,agencies;statutes;tragedies;movements;reports;wars;population;lifeexp;pandemics
+land-grant,Land grants & USDA,1800,1945,land-grant,agencies;statutes;tragedies;movements;reports;wars;crises;population;gdp;degrees;datasets;pandemics;univlaw
+food-security,Food security & nutrition,1900,2026,food-security,agencies;statutes;tragedies;movements;reports;crises;population;lifeexp;datasets;pandemics;univlaw
+food-drug,Food & drug regulation,1860,2026,food-drug,agencies;statutes;tragedies;movements;reports;crises;lifeexp;employees;fedreg;pandemics
+public-health,Public health origins,1795,1960,public-health,agencies;statutes;tragedies;movements;reports;wars;population;lifeexp;employees;fedreg;datasets;pandemics
+research,Federal research enterprise,1860,2026,research,agencies;statutes;tragedies;movements;reports;wars;crises;gdp;outlays;employees;rnd;fedreg;degrees;datasets;pandemics;univlaw
+extramural,Extramural research & universities,1860,2026,extramural,agencies;statutes;tragedies;movements;reports;wars;crises;outlays;rnd;degrees;datasets;pandemics;univlaw
+environment,Environmental regulation,1940,2026,environment,agencies;statutes;tragedies;movements;reports;crises;gdp;employees;fedreg;datasets;pandemics
+workplace-safety,Mines & workplace safety,1880,2026,workplace-safety,agencies;statutes;tragedies;movements;reports;crises;gdp;employees;fedreg
+transport,Transport safety,1850,2026,transport,agencies;statutes;tragedies;movements;reports;gdp;employees;fedreg
+space-ocean,"Weather, ocean & space",1850,2026,space-ocean,agencies;statutes;tragedies;movements;reports;wars;datasets;pandemics;univlaw
+military-medicine,Military medicine,1850,2026,military-medicine,agencies;statutes;tragedies;movements;reports;wars;lifeexp;pandemics
+data,Public data,1850,2026,data,agencies;statutes;population;lifeexp;degrees;datasets;univlaw
+nuclear,Atomic age,1940,2026,nuclear,agencies;statutes;tragedies;movements;reports;wars

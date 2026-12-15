@@ -1,0 +1,76 @@
+# Changelog
+
+## 2026-12-15: Initial import to GitHub
+- Repository created at written-in-blood/timeline; first commit to `main`.
+- Workflow moved from setup/pages.yml to .github/workflows/pages.yml.
+
+## 2026-12-15: Doctoral vs professional degrees
+- Degrees track splits the doctor's line into Doctoral (research) (NCES to 1950, NSF Survey of Earned Doctorates 1958-2023) and Professional (NCES first-professional 1970-2009; non-research doctorates from 2011, with a marked definitional break at 2010).
+- Two new raw extracts and sources (NCES Digest 2010 Table 279; NSF SED Table 1-1).
+
+## 2026-12-15: Building universities
+- New track in the Universities group, with four lanes: land-grant system (1862, Hatch, 1890, Smith-Lever, Bankhead-Jones, McIntire-Stennis, territories, Evans-Allen, 1994 tribal colleges); grant-college programs (Sea Grant 1966, Urban Grant 1980, Space Grant 1988, Sun Grant 2003); students & access (GI Bill, NDEA, HEA, BEOG/Pell, Tribally Controlled Community College Assistance Act); research capacity (NSF, EPSCoR, Bayh-Dole, CHIPS and Science, NSF Engines 2024).
+- Eight university acts moved from Enabling statutes into this track; links preserved.
+- Four new sources with access dates; three rows verified against them.
+
+## 2026-12-15: Collapsible tracks
+- Each track's title now collapses and opens that track; collapsed tracks are remembered in the viewer's browser across views and visits. "Open all tracks" button restores everything.
+
+## 2026-12-15: Eradication campaigns
+- Epidemics & pandemics track gains eradication campaigns (outlined bars) and milestones: smallpox (Waterhouse 1800 through the 1967-80 WHO programme and 1980 declaration), polio (NFIP 1938, Salk field trial 1954-55, Sabin, last U.S. case 1979, GPEI 1988, Americas certified 1994), measles (vaccine 1963, U.S. elimination 2000), Gorgas yellow fever campaigns, Rockefeller hookworm commission, bovine TB eradication, National Malaria Eradication Program, WHO malaria programme, guinea worm, rinderpest.
+- Roadless Rule removed from the to-do list.
+
+## 2026-12-15: Epidemics & pandemics; regrouping
+- New track in Context, Epidemics & pandemics: the cholera, yellow fever, typhoid, influenza, polio, AIDS, Ebola and COVID-19 entries moved from the tragedies track, plus the 1889-90, 1957 and 1968 influenza pandemics, 1916 polio epidemic, 2009 H1N1, Zika and mpox.
+- Precipitating tragedies & crises and Popular movements moved from Agencies & law to Context.
+
+## 2026-12-15: Public data systems
+- New collapsible group, Public data, with one track of 34 major public datasets in six domains (population and vital statistics; health surveys and surveillance; science and genomics; earth and environment; economy, agriculture and food; education). Bars show first collection to end, or to the present; an end cap marks datasets ended by design or replaced. Includes the Human Genome Project, NHANES and CDC WONDER.
+- Datasets link to custodian agencies; clicking traces in both directions.
+- National Health Survey Act (1956) added to statutes.
+- "Counting the nation (data)" view renamed "Public data."
+- Status shown as of 2024; 2025–26 changes deliberately not recorded.
+
+## 2026-12-15: Machinery of government
+- New track, Machinery of government, with three strands: who staffs government (1853 Classification Act through Pendleton, Hatch, the 1978 Civil Service Reform Act and the 2020/2025 Schedule F orders); organization & budget (Budget and Accounting Act, Reorganization Act of 1939, OMB, Congressional Budget Act); how agencies act (Federal Register Act, APA, FOIA, FACA, Paperwork Reduction Act and OIRA, EO 12291 and 12866, Congressional Review Act, Evidence Act, *Loper Bright*).
+- New agency lanes in a Government administration group: Civil Service Commission to OPM, MSPB, Bureau of the Budget to OMB, OIRA, Office of the Federal Register, GAO.
+- Companions: Garfield's assassination (tragedy), civil service reform movement, Brownlow Committee and Hoover Commissions, Mettler's *The Submerged State*.
+- New `governance` tag and function view, "Machinery of government."
+
+## 2026-12-15: Reports & blueprints; extramural research
+- New track, Reports & blueprints: Shattuck (1850), Country Life Commission (1909), Flexner (1910), McCarthy's *The Wisconsin Idea* (1912), Lippmann's *Drift and Mastery* (1914), *Science, the Endless Frontier* (1945), Steelman (1947), *Smoking and Health* (1964), Belmont (1979), NRC genome report (1988). Reports link to the statutes they shaped. Shattuck and Flexner moved off movement bars.
+- New statutes and rules: National Defense Education Act (1958; Sputnik now links to it), Federal Cigarette Labeling and Advertising Act (1965), Common Rule (1991).
+- New `extramural` tag and function view, "Extramural research & universities"; the "Depression to postwar" era view removed.
+
+## 2026-12-15: Syllabus anchors
+- Medical education reform movement (1893–1930), with milestones: Johns Hopkins School of Medicine (1893), AMA Council on Medical Education (1904), Flexner Report (1910).
+- Food security: Section 32 (1935), Food Stamp Plan (1939, program), National School Lunch Act (1946), Food Stamp Act (1964); new Food and Nutrition Service lane (1969); new `food-security` tag and function view.
+- Sputnik (1957) added as a precipitating crisis, linked to the Space Act; track renamed "Precipitating tragedies & crises."
+
+## 2026-12-15: Session views
+- New `data/sessions.csv`: the 14 sessions of the CTCM 2530-H71 Spring 2027 syllabus, each with anchor year, title, subtitle, class date and an editorial year window.
+- Viewer: second pulldown, "Session (era)", sets the window and draws a labeled line at the anchor year. The old "Lecture view" is renamed "Function view." The two combine, with links such as `#s1906-food-drug`.
+- Syllabus added to the bibliography (`syllabus-2027`).
+
+## 2026-12-15: Repository structure
+- CSV files become the primary copy of the dataset; the Claude Sheet is retired.
+- Raw source extracts in `data/raw/`, with `MANIFEST.csv` recording verification status; `series.csv` is now generated by `scripts/derive_series.py`.
+- Bibliography as data (`sources/sources.csv`), with access dates; APA `bibliography.md` generated from it.
+- Three verification levels (TRUE, transcribed, FALSE); `scripts/validate.py` checks integrity and writes `VERIFICATION.md`.
+- Viewer: draft banner; hover cards show source, locator and verification status; About tab lists sources and status counts.
+- Licenses: MIT (code), CC BY 4.0 (data).
+
+## 2026-12-15: Popular movements, 1800 start
+- New Popular movements track: 17 movements as bars, with milestones. Includes the agricultural reform movement (after Ron, *Grassroots Leviathan*) and sanitary reform (Olmsted, the U.S. Sanitary Commission, the Lawrence Experiment Station).
+- Strikes, protests and exposés moved onto movement bars; tracks renamed "Wars & civil violence" and "Precipitating tragedies."
+- Timeline begins in 1800. New early items: Vaccine Agency (1813–22), Drug Importation Act (1848), Patent Office agricultural work, cholera epidemics, War of 1812, Panics of 1819 and 1837, census and GDP back to 1800.
+- New lecture view: Sanitary cities & public water. Views show only lanes within their own years.
+
+## 2026-12-14: State capacity series and track groups
+- Collapsible track groups.
+- New series: non-defense federal civilians per 1,000 (headcount 1901–2014; FTE 1981–2023); non-defense R&D as % of GDP (from 1949); Federal Register pages (from 1936); degrees conferred per 1,000 (from 1870).
+- Federal outlays as % of GDP loaded from OMB Table 1.2, replacing placeholder values.
+- Fixed label collisions after zooming.
+
+## 2026-12-14: First version
+- Agency lineages, statutes, tragedies, wars and unrest, financial crises (NBER recessions), population, GDP per capita, life expectancy; 13 lecture views; click-to-trace chains.

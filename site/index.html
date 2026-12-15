@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Written in Blood: federal science, health and safety timeline</title>
+<meta name="claude:search" content="A stacked-track timeline in the style of a genome browser, running from 1850 to the present. The top track shows U.S. federal science, health and safety agencies as lineages whose bars change colour with their parent department; beneath it sit enabling statutes, precipitating disasters, wars, financial crises, and long-run series for population, GDP per capita, federal outlays and life expectancy. Users zoom, switch lecture views and click events to trace disaster-to-statute-to-agency chains.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+.viz-root{color-scheme:light;--surface:#fff;--plane:#f9f9f9;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--flag:#fbb315;--ring:rgba(11,11,11,.10)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:14px 20px 6px;border-bottom:1px solid var(--grid)}
+h1{font-size:18px;margin:0 0 2px;font-weight:600}
+.sub{color:var(--ink2);font-size:12px;margin:0}
+.tabs{display:flex;gap:2px;padding:0 20px;border-bottom:1px solid var(--grid);background:var(--plane)}
+.tabs button{border:0;background:none;padding:9px 14px;font:inherit;color:var(--ink2);cursor:pointer;border-bottom:2px solid transparent}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+.panel{display:none}.panel.on{display:block}
+.controls{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 20px;border-bottom:1px solid var(--grid)}
+.controls label{color:var(--ink2);font-size:12px;display:flex;gap:5px;align-items:center}
+select,input[type=search],button.b{font:inherit;font-size:12px;padding:4px 8px;border:1px solid var(--axis);border-radius:6px;background:#fff;color:var(--ink)}
+button.b{cursor:pointer}
+details.tr{position:relative}
+details.tr summary{cursor:pointer;font-size:12px;color:var(--ink2);list-style:none;border:1px solid var(--axis);border-radius:6px;padding:4px 8px}
+details.tr .menu{position:absolute;z-index:5;background:#fff;border:1px solid var(--axis);border-radius:8px;padding:8px 10px;box-shadow:0 4px 14px rgba(0,0,0,.08);min-width:280px}
+details.tr .menu label{display:flex;padding:2px 0;color:var(--ink)}
+.range{font-variant-numeric:tabular-nums;color:var(--ink2);font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 20px 4px;font-size:11.5px;color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:14px;height:9px;border-radius:2px;display:inline-block}
+.legend .ttl{color:var(--ink);font-weight:600}
+#chart{padding:0 8px 24px}
+svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.tip{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:12px;max-width:340px;box-shadow:0 4px 16px rgba(0,0,0,.10);display:none;z-index:10}
+.tip b{display:block;margin-bottom:2px}
+.tip .m{color:var(--ink2)}
+.tip .unv{display:inline-block;background:#fff3cf;border:1px solid var(--flag);border-radius:4px;padding:0 4px;font-size:11px;margin-top:4px}
+.draft{background:#fff3cf;border-bottom:1px solid var(--flag);padding:7px 20px;font-size:12.5px;color:#5a4300}
+.sess{padding:8px 20px 0;font-size:14px;color:var(--ink)}.sess:empty{display:none}.sess .k{color:var(--ink2);font-size:12px;margin-right:8px}.sess .st{color:var(--ink2)}
+.hint{color:var(--ink2);font-size:11.5px;padding:0 20px 6px}
+table{border-collapse:collapse;width:100%;font-size:12px}
+th,td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{position:sticky;top:0;background:var(--plane);cursor:pointer;white-space:nowrap}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.unv td:first-child{box-shadow:inset 3px 0 var(--flag)}
+.wrap{padding:12px 20px}
+.about{max-width:820px;padding:16px 20px 40px}
+.about h2{font-size:15px;margin:18px 0 6px}
+.about p,.about li{color:#333}
+.kpi{display:flex;gap:24px;flex-wrap:wrap;margin:8px 0}
+.kpi div{font-size:12px;color:var(--ink2)}
+.kpi b{display:block;font-size:20px;color:var(--ink)}
+</style>
+</head>
+<body class="viz-root">
+<header>
+  <h1>Written in Blood: the federal science, health and safety state, 1800–present</h1>
+  <p class="sub">Agencies on top; the events, crises and trends they responded to stacked beneath on one shared timeline. Draft data, unverified items flagged.</p>
+</header>
+<div class="draft">Draft dataset, verification in progress. Yellow marks low-confidence items; every item's hover card shows its source and verification status. See <b>About &amp; sources</b>.</div>
+<nav class="tabs">
+  <button class="on" data-p="p-time">Timeline</button>
+  <button data-p="p-table">Data table</button>
+  <button data-p="p-about">About &amp; sources</button>
+</nav>
+
+<section id="p-time" class="panel on">
+  <div class="controls">
+    <label>Function view <select id="view"></select></label>
+    <label>Session (era) <select id="session"><option value="">All years</option></select></label>
+    <details class="tr"><summary>Tracks ▾</summary><div class="menu" id="trackmenu"></div></details>
+    <label>Flag <select id="flag">
+      <option value="none">nothing</option>
+      <option value="low" selected>low confidence</option>
+      <option value="lowmed">low + medium confidence</option>
+      <option value="all">everything unverified</option></select></label>
+    <label><input type="checkbox" id="shade"> Shade recessions across all tracks</label>
+    <label><input type="checkbox" id="poplog"> Population on log scale</label>
+    <button class="b" id="reset">Reset zoom</button>
+    <button class="b" id="openall">Open all tracks</button>
+    <span class="range" id="range"></span>
+  </div>
+  <div class="sess" id="sessinfo"></div>
+  <div class="legend" id="legend"></div>
+  <div class="hint">Scroll to zoom, drag to pan. Click any agency, statute, tragedy, movement or report to trace its chain (to statute, then agency); click empty space to clear. Click a group, track or domain heading to collapse it. Function views choose what is drawn; session views set the years and mark the session's anchor year. Each combination has its own link, e.g. #s1906-food-drug.</div>
+  <div id="chart"></div>
+</section>
+
+<section id="p-table" class="panel">
+  <div class="controls">
+    <label>Search <input type="search" id="q" placeholder="label, note, source…"></label>
+    <label><input type="checkbox" id="tview" checked> Limit to current lecture view</label>
+    <label><input type="checkbox" id="tunv"> Unverified only</label>
+    <span class="range" id="tcount"></span>
+  </div>
+  <div class="wrap"><table id="tbl"></table></div>
+</section>
+
+<section id="p-about" class="panel"><div class="about" id="about"></div></section>
+
+<div class="tip" id="tip"></div>
+<script>
+{
+fetch('data.json').then(r=>r.json()).then(boot).catch(e=>{document.getElementById('chart').textContent='Could not load data.json: '+e;});
+function boot(D){
+const NOW = new Date();
+const TODAY = NOW.getFullYear() + NOW.getMonth()/12 + (NOW.getDate()-1)/365;
+const START = 1800, END = Math.ceil(TODAY) + 0.5;
+
+// ---------- parsing
+function dec(s, point){
+  if(s===''||s==null) return null;
+  const p = String(s).split('-'), y = +p[0];
+  if(p.length===1) return point ? y+0.5 : y;
+  const m = +p[1]; if(p.length===2) return y+(m-1)/12 + (point?1/24:0);
+  return y+(m-1)/12+(+p[2]-1)/365;
+}
+const fmtDate = s => s ? String(s) : 'present';
+const conf = r => r.confidence || 'medium';
+const isUnv = r => String(r.verified).toUpperCase()!=='TRUE';
+const SRC = new Map((D.sources||[]).map(s=>[s.source_id,s]));
+const plain = t => String(t||'').replace(/\*/g,'');
+function srcShort(id){ const s=SRC.get(id); if(!s) return id; if(id==='unsourced') return 'No citation yet (drafted from general knowledge)';
+  const t=plain(s.apa); const m=t.match(/^(.*?\(\S*?\)\.\s*[^.]+)/); return (m?m[1]:t).slice(0,140)+(s.accessed?` · accessed ${s.accessed}`:''); }
+
+// ---------- departments → colour families (8 categorical slots + neutrals)
+const FAM = {Commerce:'commerce',Labor:'labor',Interior:'interior',Treasury:'treasury',USDA:'usda',
+  War:'defense',Navy:'defense',DoD:'defense',FSA:'health',HEW:'health',HHS:'health',
+  DOT:'othercab',DOE:'othercab',DHS:'othercab',VA:'othercab',Education:'othercab',
+  State:'othercab',Independent:'indep','Executive Office':'indep',Congress:'indep','Non-federal':'nonfed'};
+const FAMS = [
+  ['health','#ec4647','Health (FSA → HEW → HHS)'],['usda','#008a17','Agriculture'],
+  ['commerce','#257de0','Commerce (incl. Commerce & Labor)'],['treasury','#f2a600','Treasury'],
+  ['interior','#00b894','Interior'],['labor','#f47230','Labor'],['defense','#6a4ce2','War / Navy / Defense'],
+  ['othercab','#ee7fac','Other cabinet (State, DOT, DOE, DHS, VA, Ed.)'],
+  ['indep','#8a8a8a','Independent / EOP / Congress'],['nonfed','#c9c9c9','Non-federal (NAS)']];
+const COL = Object.fromEntries(FAMS.map(f=>[f[0],f[1]]));
+const darkText = new Set(['treasury','nonfed']);
+const UNITS = d3.group(D.units, u=>u.unit);
+function pieces(seg){
+  const s = dec(seg.start), e = seg.end ? dec(seg.end) : TODAY;
+  const tl = UNITS.get(seg.unit);
+  if(!tl) return [{s,e,dept:seg.unit}];
+  const out=[];
+  for(const p of tl){ const ps=dec(p.start), pe=p.end?dec(p.end):Infinity;
+    const a=Math.max(s,ps), b=Math.min(e,pe); if(b>a) out.push({s:a,e:b,dept:p.parent_dept}); }
+  if(!out.length) return [{s,e,dept:seg.unit}];
+  const m=[out[0]];
+  for(const p of out.slice(1)){ const l=m[m.length-1];
+    if((FAM[l.dept]||l.dept)===(FAM[p.dept]||p.dept)){ l.e=p.e; if(!l.dept.endsWith(p.dept)) l.dept+=' → '+p.dept; } else m.push({...p}); }
+  return m;
+}
+
+// ---------- indexes
+const LIN = new Map(D.lineages.map(l=>[l.lineage,{...l,tagset:new Set(l.tags.split(';').filter(Boolean)),segs:[]}]));
+D.agencies.forEach(a=>{ a.kind='agency'; a.track='agencies'; a.s=dec(a.start); a.e=a.end?dec(a.end):TODAY; a.parts=pieces(a); LIN.get(a.lineage).segs.push(a); });
+LIN.forEach(l=>{ l.segs.sort((a,b)=>a.s-b.s); l.s=l.segs[0].s; l.last=l.segs[l.segs.length-1]; });
+D.events.forEach(ev=>{ const bar=ev.kind==='movement'||ev.kind==='dataset'||ev.kind==='campaign'; ev.s=dec(ev.start, !ev.end && !bar); ev.e=ev.end?dec(ev.end):(bar?TODAY:null); ev.ongoing=bar&&!ev.end;
+  ev.tagset=new Set((ev.tags||'').split(';').filter(Boolean)); ev.linkset=(ev.links||'').split(';').filter(Boolean); });
+const EV = d3.group(D.events, e=>e.track);
+const SER = d3.group(D.series.map(r=>({...r,year:+r.year,value:(r.value===''||r.value==null)?NaN:+r.value})), r=>r.track);
+const TRK = new Map(D.tracks.map(t=>[t.track_id,t]));
+const DOMS = D.domains;
+const STAT = new Map([...(EV.get('statutes')||[]), ...['machinery','univlaw'].flatMap(k=>(EV.get(k)||[]).filter(e=>e.kind!=='strand'))].map(s=>[s.id,s]));
+const MOVS = (EV.get('movements')||[]).filter(e=>e.kind==='movement');
+const MILES = d3.group((EV.get('movements')||[]).filter(e=>e.kind==='milestone'), e=>e.parent);
+const movLinks = m => new Set([...m.linkset, ...((MILES.get(m.id)||[]).flatMap(x=>x.linkset))]);
+
+// ---------- state
+const state = {tracksClosed:loadClosed(), session:'', view:'full', tracks:new Set(), collapsed:new Set(), groupsClosed:new Set(), sel:null, flag:'low', shade:false, poplog:false};
+const VIEWS = new Map(D.views.map(v=>[v.view_id,v]));
+
+// ---------- remembered track collapse (this browser only)
+function loadClosed(){ try{ return new Set(JSON.parse(localStorage.getItem('wib-closed-tracks')||'[]')); }catch(e){ return new Set(); } }
+function saveClosed(){ try{ localStorage.setItem('wib-closed-tracks', JSON.stringify([...state.tracksClosed])); }catch(e){} }
+
+// ---------- layout constants
+const LEFT = 236, RIGHT = 16;
+const root = d3.select('#chart');
+const svg = root.append('svg');
+const tip = d3.select('#tip');
+let W = 1000, x0 = d3.scaleLinear(), x = x0, zt = d3.zoomIdentity;
+const zoom = d3.zoom().scaleExtent([1,60]).on('zoom', ev=>{ zt=ev.transform; x=zt.rescaleX(x0); draw(); writeHash(); });
+
+function sizeScales(){
+  W = Math.max(760, root.node().clientWidth - 16);
+  x0 = d3.scaleLinear().domain([START, END]).range([LEFT, W-RIGHT]);
+  zoom.translateExtent([[LEFT,0],[W-RIGHT,0]]).extent([[LEFT,0],[W-RIGHT,10]]);
+  x = zt.rescaleX(x0);
+}
+function setRange(a,b, animate){
+  a=Math.max(START,a); b=Math.min(END,b);
+  const k=(W-RIGHT-LEFT)/(x0(b)-x0(a));
+  const t=d3.zoomIdentity.translate(LEFT-k*x0(a),0).scale(k);
+  svg.call(zoom.transform, t);
+}
+
+// ---------- filters
+function tagOK(tagset){ const v=VIEWS.get(state.view); if(!v||!v.tag_filter) return true; return v.tag_filter.split(';').some(t=>tagset.has(t)); }
+const SESS = new Map((D.sessions||[]).map(x=>[x.session_id,x]));
+function viewWin(){ const x=SESS.get(state.session); if(x) return [+x.start, Math.min(END, +x.end+1)];
+  const v=VIEWS.get(state.view); return [dec(v.start), Math.min(END, dec(v.end)+1)]; }
+function inWin(a,b){ const [w0,w1]=viewWin(); return b>=w0 && a<=w1; }
+function visibleLineages(){ return [...LIN.values()].filter(l=>tagOK(l.tagset) && inWin(l.s, Math.max(...l.segs.map(g=>g.e)))); }
+
+// ---------- selection chains: tragedy → statute → lineage
+function chainFrom(kind, id){
+  const L=new Set(), S=new Set(), T=new Set(), M=new Set(), RP=new Set(), DS=new Set();
+  const dsets=(EV.get('datasets')||[]).filter(e=>e.kind==='dataset');
+  const rp = EV.get('reports')||[];
+  const tr = [...(EV.get('tragedies')||[]), ...(EV.get('pandemics')||[])];
+  if(kind==='lineage'){ L.add(id); STAT.forEach(s=>{ if(s.linkset.includes(id)) S.add(s.id); }); }
+  if(kind==='statute'){ S.add(id); STAT.get(id).linkset.forEach(l=>L.add(l)); }
+  if(kind==='tragedy'){ T.add(id); const t=tr.find(t=>t.id===id); t.linkset.forEach(s=>{ S.add(s); (STAT.get(s)?.linkset||[]).forEach(l=>L.add(l)); }); }
+  if(kind==='dataset'){ DS.add(id); dsets.find(d=>d.id===id).linkset.forEach(l=>L.add(l)); }
+  if(kind==='report'){ RP.add(id); const t=rp.find(t=>t.id===id); t.linkset.forEach(s=>{ S.add(s); (STAT.get(s)?.linkset||[]).forEach(l=>L.add(l)); }); }
+  if(kind==='movement'){ M.add(id); const m=MOVS.find(m=>m.id===id); movLinks(m).forEach(s=>{ S.add(s); (STAT.get(s)?.linkset||[]).forEach(l=>L.add(l)); }); }
+  if(kind!=='tragedy') tr.forEach(t=>{ if(t.linkset.some(s=>S.has(s))) T.add(t.id); });
+  if(kind!=='movement') MOVS.forEach(m=>{ if([...movLinks(m)].some(s=>S.has(s))) M.add(m.id); });
+  if(kind!=='report') rp.forEach(t=>{ if(t.linkset.some(s=>S.has(s))) RP.add(t.id); });
+  if(kind!=='dataset') dsets.forEach(d=>{ if(d.linkset.some(l=>L.has(l))) DS.add(d.id); });
+  return {L,S,T,M,R:RP,DS};
+}
+const dimmed = (k,id)=> state.sel && !state.sel[k].has(id);
+
+// ---------- tooltip
+function showTip(ev, html){ tip.html(html).style('display','block');
+  const r=tip.node().getBoundingClientRect(); let lx=ev.clientX+14, ly=ev.clientY+14;
+  if(lx+r.width>innerWidth-8) lx=ev.clientX-r.width-14; if(ly+r.height>innerHeight-8) ly=ev.clientY-r.height-14;
+  tip.style('left',lx+'px').style('top',ly+'px'); }
+const hideTip=()=>tip.style('display','none');
+const esc = s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function provenance(r){
+  const ids=String(r.source_id||'unsourced').split(';').filter(Boolean);
+  const src=ids.map(i=>`<div class="m">Source: ${esc(srcShort(i))}</div>`).join('')+(r.locator?`<div class="m">Locator: ${esc(r.locator)}</div>`:'');
+  const st=String(r.verified);
+  const badge = st==='TRUE' ? `<div class="m">✓ verified${r.verified_on?' '+esc(r.verified_on):''}</div>`
+    : st==='transcribed' ? `<span class="unv">transcribed from source · awaiting spot-check</span>`
+    : `<span class="unv">unverified · ${esc(conf(r))} confidence</span>`;
+  return `<div style="margin-top:4px">${src}</div>${badge}`; }
+function flagged(r){ if(!isUnv(r)) return false; const c=conf(r);
+  return state.flag==='all' || (state.flag==='low'&&c==='low') || (state.flag==='lowmed'&&c!=='high'); }
+
+// ---------- greedy lane packing for labelled events
+const tw = (s, f=10)=> s.length*f*0.56;
+function pack(items, maxLanes, fsize){
+  const ends=[], R=W-RIGHT;
+  for(const it of items.sort((a,b)=>a.s-b.s)){
+    const xa=x(it.s), xb=it.e!=null?Math.max(x(it.e),xa+3):xa;
+    const va=Math.max(xa,LEFT), vb=Math.min(xb,R), lw=tw(it.label,fsize);
+    it.inside = it.e!=null && (vb-va) > lw+12;
+    it.lx = it.inside ? va+4 : Math.max(xb,LEFT)+6;
+    const need = it.inside ? xb+4 : it.lx+lw+8;
+    let lane = ends.findIndex(e=>e < va-2);
+    if(lane<0 && ends.length<maxLanes){ lane=ends.length; ends.push(-1e9); }
+    if(lane<0){ lane = ends.indexOf(Math.min(...ends)); it.nolab=true; ends[lane]=Math.max(ends[lane], xb+2); }
+    else { it.nolab = !it.inside && it.lx > R-20; ends[lane]=need; }
+    it.lane=lane; it.xa=xa; it.xb=xb;
+  }
+  return Math.max(1,ends.length);
+}
+const onScreen = it => { const a=x(it.s), b=it.e!=null?x(it.e):a; return b>=LEFT-4 && a<=W-RIGHT+4; };
+
+// ---------- draw
+function draw(){
+  svg.selectAll('*').remove();
+  const [d0,d1]=x.domain();
+  d3.select('#range').text(`Showing ${Math.round(d0)}–${Math.min(Math.floor(d1-0.01),NOW.getFullYear())}`);
+  svg.attr('width',W);
+  const defs=svg.append('defs');
+  defs.append('clipPath').attr('id','clip').append('rect').attr('x',LEFT).attr('y',0).attr('width',W-RIGHT-LEFT).attr('height',99999);
+  const bg=svg.append('g'), fg=svg.append('g'), over=svg.append('g');
+  let y=0;
+
+  // ruler + eras
+  const ax=d3.axisTop(x).ticks(Math.max(4,Math.floor((W-LEFT)/70))).tickFormat(d3.format('d')).tickSizeOuter(0);
+  y+=26; const axg=fg.append('g').attr('transform',`translate(0,${y})`).call(ax);
+  axg.select('.domain').attr('stroke','var(--axis)'); axg.selectAll('.tick line').attr('stroke','var(--axis)');
+  axg.selectAll('text').attr('fill','var(--ink2)').style('font-variant-numeric','tabular-nums');
+  const eraY=y+3; y+=20;
+  const bodyTop=y;
+
+  const sections=[];  // collect {y,h} for background bands
+  const order=D.tracks.filter(t=>state.tracks.has(t.track_id));
+  const crossReads=[];
+
+  let curGroup=null;
+  for(const t of order){
+    if(t.group!==curGroup){ curGroup=t.group; const gname=t.group, closed=state.groupsClosed.has(gname);
+      const n=order.filter(o=>o.group===gname).length;
+      const hg=fg.append('g').style('cursor','pointer').on('click',e=>{e.stopPropagation(); closed?state.groupsClosed.delete(gname):state.groupsClosed.add(gname); draw();});
+      hg.append('rect').attr('x',4).attr('y',y+2).attr('width',W-RIGHT-4).attr('height',22).attr('rx',4).attr('fill','#eceae4');
+      hg.append('text').attr('x',12).attr('y',y+17).attr('font-size',12.5).attr('font-weight',700).attr('fill','var(--ink)').text(`${closed?'▸':'▾'} ${gname}`);
+      hg.append('text').attr('x',W-RIGHT-10).attr('y',y+17).attr('text-anchor','end').attr('font-size',11).attr('fill','var(--ink2)').text(closed?`${n} track${n>1?'s':''} hidden: click to open`:`${n} track${n>1?'s':''}`);
+      y+=30; }
+    if(state.groupsClosed.has(t.group)) continue;
+    const g=fg.append('g'); const top=y;
+    // track title
+    const tclosed=state.tracksClosed.has(t.track_id);
+    const th=g.append('g').style('cursor','pointer').on('click',ev=>{ev.stopPropagation(); tclosed?state.tracksClosed.delete(t.track_id):state.tracksClosed.add(t.track_id); saveClosed(); draw();});
+    th.append('rect').attr('x',4).attr('y',y).attr('width',LEFT-8).attr('height',18).attr('fill','transparent');
+    th.append('text').attr('x',8).attr('y',y+13).attr('font-size',12).attr('font-weight',600).attr('fill','var(--ink)').text(`${tclosed?'▸':'▾'} ${t.label}`);
+    if(tclosed){
+      th.append('text').attr('x',LEFT+8).attr('y',y+13).attr('font-size',11).attr('fill','var(--ink2)').text('collapsed: click the title to open');
+      y+=22; sections.push({top,bot:y}); y+=6;
+      fg.append('line').attr('x1',4).attr('x2',W-RIGHT).attr('y1',y-3).attr('y2',y-3).attr('stroke','var(--grid)');
+      continue;
+    }
+    if(t.notes) g.append('text').attr('x',20).attr('y',y+26).attr('font-size',10.5).attr('fill','var(--ink2)').text(t.notes);
+    y+= t.kind==='series'?6:32;
+    const pg=g.append('g').attr('clip-path','url(#clip)');
+
+    if(t.track_id==='agencies'){
+      const lins=visibleLineages(); const many=lins.length>45; const LH=many?11:16; const fs=many?8.5:10;
+      const laneY=new Map();
+      for(const dm of DOMS){
+        const ls=lins.filter(l=>l.domain===dm.domain).sort((a,b)=>a.s-b.s);
+        if(!ls.length) continue;
+        const col=state.collapsed.has(dm.domain);
+        const hg=g.append('g').style('cursor','pointer').on('click',e=>{e.stopPropagation(); col?state.collapsed.delete(dm.domain):state.collapsed.add(dm.domain); draw();});
+        hg.append('rect').attr('x',4).attr('y',y).attr('width',W-RIGHT-4).attr('height',15).attr('fill','var(--plane)');
+        hg.append('text').attr('x',10).attr('y',y+11).attr('font-size',10.5).attr('font-weight',600).attr('fill','var(--ink2)')
+          .text(`${col?'▸':'▾'} ${dm.label} (${ls.length})`);
+        y+=17;
+        if(col) continue;
+        for(const l of ls){
+          laneY.set(l.lineage,y);
+          const d=dimmed('L',l.lineage);
+          g.append('text').attr('x',LEFT-8).attr('y',y+LH/2+3.2).attr('text-anchor','end').attr('font-size',fs+0.5)
+            .attr('fill',d?'#bbb':'var(--ink)').text(trunc(l.last.label, LEFT-24, fs+0.5));
+          for(const sgm of l.segs){
+            for(const p of sgm.parts){
+              const xa=x(p.s)+1, xb=x(p.e)-1, fam=FAM[p.dept.split(' → ')[0]]||'indep';
+              if(xb<LEFT-50||xa>W) continue;
+              pg.append('rect').attr('x',xa).attr('y',y+1).attr('width',Math.max(1.5,xb-xa)).attr('height',LH-2).attr('rx',2)
+                .attr('fill',COL[fam]).attr('opacity',d?0.15:1).style('cursor','pointer')
+                .on('mousemove',ev=>showTip(ev,`<b>${esc(sgm.label)}</b><div class="m">${fmtDate(sgm.start)} – ${fmtDate(sgm.end)} · ${esc(p.dept)}</div>${sgm.note?`<div>${esc(sgm.note)}</div>`:''}${provenance(sgm)}`))
+                .on('mouseleave',hideTip)
+                .on('click',ev=>{ev.stopPropagation(); select('lineage',l.lineage);});
+            }
+            const sx=x(sgm.s)+1, ex=x(sgm.e)-1;
+            const vsx=Math.max(sx,LEFT), vex=Math.min(ex,W-RIGHT);
+            if(vex-vsx>tw(sgm.label,fs)+8 && !d){
+              const lp=sgm.parts.find(p=>x(p.e)>vsx+4)||sgm.parts[0];
+              const fam=FAM[lp.dept.split(' → ')[0]]||'indep';
+              pg.append('text').attr('x',vsx+4).attr('y',y+LH/2+3).attr('font-size',fs)
+                .attr('fill',darkText.has(fam)?'#0b0b0b':'#fff').attr('pointer-events','none').text(sgm.label);
+            }
+            if(flagged(sgm)) pg.append('rect').attr('x',sx).attr('y',y+LH-2.5).attr('width',Math.max(2,ex-sx)).attr('height',2.5).attr('fill','var(--flag)');
+            if(!sgm.end && !d) pg.append('path').attr('d',`M${ex+1},${y+2}l4,${(LH-4)/2}l-4,${(LH-4)/2}z`).attr('fill',COL[FAM[sgm.parts.at(-1).dept.split(' → ').at(-1)]||'indep']);
+          }
+          y+=LH;
+        }
+        y+=4;
+      }
+      // branch connectors
+      for(const l of lins){ if(!l.branch_from||!laneY.has(l.lineage)||!laneY.has(l.branch_from)) continue;
+        const cx=x(l.s), ya=laneY.get(l.branch_from)+LH/2, yb=laneY.get(l.lineage)+LH/2;
+        const d=dimmed('L',l.lineage)&&dimmed('L',l.branch_from);
+        pg.append('path').attr('d',`M${cx-6},${ya}C${cx-2},${ya} ${cx-6},${yb} ${cx},${yb}`).attr('fill','none')
+          .attr('stroke','#555').attr('stroke-width',1).attr('stroke-dasharray','2 2').attr('opacity',d?0.15:0.8)
+          .on('mousemove',ev=>showTip(ev,`<b>${esc(LIN.get(l.branch_from).last.label)} → ${esc(l.last.label)}</b>${l.branch_note?esc(l.branch_note):''}`)).on('mouseleave',hideTip);
+      }
+    }
+    else if(t.kind==='events'){
+      const allItems=(EV.get(t.track_id)||[]).filter(e=>t.track_id==='wars'||t.track_id==='crises'||tagOK(e.tagset));
+      let items=allItems.filter(onScreen);
+      if(t.track_id==='crises'){
+        const rec=items.filter(e=>e.kind==='recession'); items=items.filter(e=>e.kind!=='recession');
+        const n=pack(items,4,10); const RH=17, h=n*RH+4;
+        for(const r of rec){ pg.append('rect').attr('x',x(r.s)).attr('y',y).attr('width',Math.max(1,x(r.e)-x(r.s))).attr('height',h).attr('fill','#e4e4e4')
+          .on('mousemove',ev=>showTip(ev,`<b>NBER recession</b><div class="m">Peak ${r.start} → trough ${r.end}</div>${provenance(r)}`)).on('mouseleave',hideTip); }
+        drawEvents(pg,items,y,RH,'crises'); y+=h;
+      } else {
+        if(!allItems.length){ g.append('text').attr('x',LEFT+8).attr('y',y+12).attr('font-size',11).attr('font-style','italic').attr('fill','var(--ink2)').text('No items tagged for this function view yet'); y+=20; sections.push({top,bot:y}); y+=6; continue; }
+        const maxL = t.track_id==='statutes'?9:t.track_id==='pandemics'?10:7;
+        const n=pack(items,maxL,10); const RH=17; drawEvents(pg,items,y,RH,t.track_id); y+=n*RH+4;
+      }
+    }
+    else if(t.kind==='datasets'){
+      const all=EV.get(t.track_id)||[]; const doms=all.filter(e=>e.kind==='domain');
+      const DSM=d3.group(all.filter(e=>e.kind==='milestone'),e=>e.parent);
+      const LH=29, R=W-RIGHT; let any=false;
+      for(const dm of doms){
+        const kids=all.filter(e=>e.kind==='dataset'&&e.parent===dm.id&&tagOK(e.tagset)&&inWin(e.s,e.e)).sort((a,b)=>a.s-b.s);
+        if(!kids.length) continue; any=true;
+        const col=state.collapsed.has(dm.id);
+        const hg=g.append('g').style('cursor','pointer').on('click',e=>{e.stopPropagation(); col?state.collapsed.delete(dm.id):state.collapsed.add(dm.id); draw();});
+        hg.append('rect').attr('x',4).attr('y',y).attr('width',W-RIGHT-4).attr('height',15).attr('fill','var(--plane)');
+        hg.append('text').attr('x',10).attr('y',y+11).attr('font-size',10.5).attr('font-weight',600).attr('fill','var(--ink2)').text(`${col?'▸':'▾'} ${dm.label} (${kids.length})`);
+        y+=17; if(col) continue;
+        for(const ds of kids){
+          const xa=x(ds.s), xb=x(ds.e), d=dimmed('DS',ds.id);
+          const tipH=`<b>${esc(ds.label)}</b><div class="m">${fmtDate(ds.start)} – ${ds.ongoing?'ongoing (status as of 2024)':fmtDate(ds.end)+' (ended)'}</div>${ds.note?`<div>${esc(ds.note)}</div>`:''}${ds.linkset.length?`<div class="m">Custodian: ${ds.linkset.map(l=>esc(LIN.get(l)?.last.label||l)).join('; ')}</div>`:''}${provenance(ds)}`;
+          g.append('text').attr('x',LEFT-8).attr('y',y+11).attr('text-anchor','end').attr('font-size',10).attr('fill',d?'#bbb':'var(--ink)').text(trunc(ds.label,LEFT-24,10));
+          const grp=pg.append('g').attr('opacity',d?0.18:1).style('cursor','pointer').on('click',ev=>{ev.stopPropagation(); select('dataset',ds.id);});
+          grp.append('rect').attr('x',xa).attr('y',y+2).attr('width',Math.max(2,xb-xa)).attr('height',11).attr('rx',2).attr('fill','#b9c6d2')
+            .on('mousemove',ev=>showTip(ev,tipH)).on('mouseleave',hideTip);
+          if(ds.ongoing) grp.append('path').attr('d',`M${xb},${y+2}l6,5.5l-6,5.5z`).attr('fill','#b9c6d2');
+          else grp.append('rect').attr('x',xb-3).attr('y',y+1).attr('width',3).attr('height',13).attr('fill','#4a5a68');
+          if(flagged(ds)) grp.append('rect').attr('x',xa).attr('y',y+13).attr('width',Math.max(2,xb-xa)).attr('height',2.5).attr('fill','var(--flag)');
+          let lastEnd=-1e9;
+          for(const ms of (DSM.get(ds.id)||[]).slice().sort((a,b)=>a.s-b.s)){
+            const cx=x(ms.s); if(cx<LEFT-4||cx>R+4) continue;
+            const mt=`<b>${esc(ms.label)}</b><div class="m">${fmtDate(ms.start)} · ${esc(ds.label)}</div>${provenance(ms)}`;
+            const mg=grp.append('g').on('mousemove',ev=>showTip(ev,mt)).on('mouseleave',hideTip);
+            mg.append('circle').attr('cx',cx).attr('cy',y+7.5).attr('r',3.6).attr('fill','var(--ink)').attr('stroke','#fff').attr('stroke-width',1.4);
+            mg.append('rect').attr('x',cx-6).attr('y',y).attr('width',12).attr('height',LH-2).attr('fill','transparent');
+            const lw=tw(ms.label,9), sx=Math.max(cx-3,LEFT+2);
+            if(sx>lastEnd+6 && sx+lw<R){ mg.append('text').attr('x',sx).attr('y',y+25).attr('font-size',9).attr('fill','var(--ink2)').text(ms.label); lastEnd=sx+lw; }
+          }
+          y+=LH;
+        }
+        y+=3;
+      }
+      if(!any){ g.append('text').attr('x',LEFT+8).attr('y',y+12).attr('font-size',11).attr('font-style','italic').attr('fill','var(--ink2)').text('No datasets for this view'); y+=20; }
+      y+=4;
+    }
+    else if(t.kind==='lanes'){
+      const items=(EV.get(t.track_id)||[]); const strands=items.filter(e=>e.kind==='strand');
+      const LH=31, R=W-RIGHT; let any=false;
+      const SYM={statute:d3.symbolDiamond, eo:d3.symbolDiamond, court:d3.symbolTriangle, plan:d3.symbolSquare, rule:d3.symbolSquare, program:d3.symbolCircle};
+      for(const st of strands){
+        const kids=items.filter(e=>e.parent===st.id && tagOK(e.tagset) && inWin(e.s,e.s)).sort((a,b)=>a.s-b.s);
+        if(!kids.length || !tagOK(st.tagset)) continue; any=true;
+        g.append('text').attr('x',LEFT-8).attr('y',y+12).attr('text-anchor','end').attr('font-size',10.5).attr('font-weight',600).attr('fill','var(--ink)').text(trunc(st.label,LEFT-24,10.5));
+        pg.append('line').attr('x1',LEFT).attr('x2',R).attr('y1',y+8.5).attr('y2',y+8.5).attr('stroke','#d8d3c4').attr('stroke-width',3);
+        let lastEnd=-1e9;
+        for(const it of kids){
+          const cx=x(it.s); if(cx<LEFT-4||cx>R+4) continue;
+          const d=dimmed('S',it.id), hollow=it.kind==='eo';
+          const tipH=`<b>${esc(it.label)}</b><div class="m">${fmtDate(it.start)} · ${esc({statute:'statute',eo:'executive order',court:'court decision',plan:'reorganization plan',rule:'regulation',program:'program'}[it.kind]||it.kind)} · ${esc(st.label)}</div>${it.note?`<div>${esc(it.note)}</div>`:''}${linksHtml(it)}${provenance(it)}`;
+          const mg=pg.append('g').attr('opacity',d?0.18:1).style('cursor','pointer').on('mousemove',ev=>showTip(ev,tipH)).on('mouseleave',hideTip)
+            .on('click',ev=>{ev.stopPropagation(); select('statute',it.id);});
+          mg.append('rect').attr('x',cx-6).attr('y',y).attr('width',12).attr('height',LH-2).attr('fill','transparent');
+          mg.append('path').attr('d',d3.symbol(SYM[it.kind]||d3.symbolDiamond, 58)()).attr('transform',`translate(${cx},${y+8.5})`)
+            .attr('fill',hollow?'#fff':'var(--ink)').attr('stroke',hollow?'var(--ink)':'#fff').attr('stroke-width',1.5);
+          if(flagged(it)) mg.append('rect').attr('x',cx-4).attr('y',y+15).attr('width',8).attr('height',2.5).attr('fill','var(--flag)');
+          const lw=tw(it.label,9.5), sx=Math.max(cx-3,LEFT+2);
+          if(sx>lastEnd+6 && sx+lw<R){ mg.append('text').attr('x',sx).attr('y',y+27).attr('font-size',9.5).attr('fill','var(--ink2)').text(it.label); lastEnd=sx+lw; }
+        }
+        y+=LH;
+      }
+      if(!any){ g.append('text').attr('x',LEFT+8).attr('y',y+12).attr('font-size',11).attr('font-style','italic').attr('fill','var(--ink2)').text('No items tagged for this function view yet'); y+=20; }
+      y+=4;
+    }
+    else if(t.kind==='movements'){
+      const mv=MOVS.filter(m=>tagOK(m.tagset) && inWin(m.s,m.e));
+      if(!mv.length){ g.append('text').attr('x',LEFT+8).attr('y',y+12).attr('font-size',11).attr('font-style','italic').attr('fill','var(--ink2)').text('No movements tagged for this function view yet'); y+=20; sections.push({top,bot:y}); y+=6; continue; }
+      const LH=31, R=W-RIGHT;
+      for(const m of mv.sort((a,b)=>a.s-b.s)){
+        const xa=x(m.s), xb=x(m.e), d=dimmed('M',m.id), op=d?0.18:1;
+        const tipH=`<b>${esc(m.label)}</b><div class="m">${fmtDate(m.start)} – ${m.ongoing?'ongoing':fmtDate(m.end)}</div>${m.note?`<div>${esc(m.note)}</div>`:''}${m.linkset.length?`<div class="m">Pressed for: ${m.linkset.map(s=>esc(STAT.get(s)?.label||s)).join('; ')}</div>`:''}${provenance(m)}`;
+        const grp=pg.append('g').attr('opacity',op).style('cursor','pointer').on('click',ev=>{ev.stopPropagation(); select('movement',m.id);});
+        grp.append('rect').attr('x',xa).attr('y',y+2).attr('width',Math.max(2,xb-xa)).attr('height',13).attr('rx',3).attr('fill','#d8d3c4')
+          .on('mousemove',ev=>showTip(ev,tipH)).on('mouseleave',hideTip);
+        if(m.ongoing) grp.append('path').attr('d',`M${xb},${y+2}l6,6.5l-6,6.5z`).attr('fill','#d8d3c4');
+        if(flagged(m)) grp.append('rect').attr('x',xa).attr('y',y+15).attr('width',Math.max(2,xb-xa)).attr('height',2.5).attr('fill','var(--flag)');
+        g.append('text').attr('x',LEFT-8).attr('y',y+12).attr('text-anchor','end').attr('font-size',10.5).attr('font-weight',600)
+          .attr('fill',d?'#bbb':'var(--ink)').style('cursor','pointer').on('click',ev=>{ev.stopPropagation(); select('movement',m.id);}).text(trunc(m.label, LEFT-24, 10.5));
+        let lastEnd = -1e9;
+        for(const ms of (MILES.get(m.id)||[]).slice().sort((a,b)=>a.s-b.s)){
+          const cx=x(ms.s); if(cx<LEFT-4||cx>R+4) continue;
+          const mt=`<b>${esc(ms.label)}</b><div class="m">${fmtDate(ms.start)} · ${esc(m.label)}</div>${ms.note?`<div>${esc(ms.note)}</div>`:''}${ms.linkset.length?`<div class="m">Led to: ${ms.linkset.map(s=>esc(STAT.get(s)?.label||s)).join('; ')}</div>`:''}${provenance(ms)}`;
+          const mg=grp.append('g').on('mousemove',ev=>showTip(ev,mt)).on('mouseleave',hideTip);
+          mg.append('circle').attr('cx',cx).attr('cy',y+8.5).attr('r',4.2).attr('fill','var(--ink)').attr('stroke','#fff').attr('stroke-width',1.5);
+          mg.append('rect').attr('x',cx-6).attr('y',y).attr('width',12).attr('height',LH-2).attr('fill','transparent');
+          if(flagged(ms)) mg.append('rect').attr('x',cx-4).attr('y',y+15).attr('width',8).attr('height',2.5).attr('fill','var(--flag)');
+          const ml=ms.label, mlw=tw(ml,9.5), sx=Math.max(cx-3,LEFT+2);
+          if(sx>lastEnd+6 && sx+mlw<R){ mg.append('text').attr('x',sx).attr('y',y+27).attr('font-size',9.5).attr('fill','var(--ink2)').text(ml); lastEnd=sx+mlw; }
+        }
+        y+=LH;
+      }
+      y+=4;
+    }
+    else if(t.kind==='series'){
+      const all=(SER.get(t.track_id)||[]).slice().sort((a,b)=>a.year-b.year); const H=t.track_id==='degrees'?104:74;
+      y+=22;
+      const rowsOK=all.filter(r=>!isNaN(r.value));
+      if(!rowsOK.length){ g.append('text').attr('x',LEFT+8).attr('y',y+4).attr('font-size',11).attr('font-style','italic').attr('fill','#b07a00').text('Awaiting data: '+(t.notes||'')); y+=16; sections.push({top,bot:y}); y+=6; continue; }
+      const logS = t.scale==='log' || (t.track_id==='population'&&state.poplog);
+      const ext=d3.extent(rowsOK,r=>r.value);
+      const ys=logS?d3.scaleLog().domain([ext[0]*0.8,ext[1]*1.25]).range([y+H,y]):d3.scaleLinear().domain([0,ext[1]*1.05]).range([y+H,y]).nice();
+      const fmt = t.track_id==='population'?(v=>d3.format('.0f')(v/1e6)+'M'):t.track_id==='gdp'?(v=>'$'+d3.format('~s')(v)):t.track_id==='fedreg'?(v=>d3.format('~s')(v)):(v=>v>=1?d3.format('~g')(+v.toPrecision(3)):d3.format('~g')(+v.toPrecision(2)));
+      let ticks;
+      if(logS){ const [a,b]=ys.domain(), c=[]; for(let p=Math.floor(Math.log10(a));p<=Math.ceil(Math.log10(b));p++) for(const m of [1,2,5]){ const v=m*10**p; if(v>=a&&v<=b) c.push(v);} 
+        ticks=c.length>4?c.filter(v=>String(v).replace(/0|\./g,'').startsWith('1')):c; if(ticks.length>5) ticks=ticks.filter((v,i)=>i%2===0); }
+      else ticks=ys.ticks(3);
+      ticks.forEach(v=>{ g.append('line').attr('x1',LEFT).attr('x2',W-RIGHT).attr('y1',ys(v)).attr('y2',ys(v)).attr('stroke','var(--grid)');
+        g.append('text').attr('x',LEFT-6).attr('y',ys(v)+3).attr('text-anchor','end').attr('font-size',10).attr('fill','var(--ink2)').style('font-variant-numeric','tabular-nums').text(fmt(v)); });
+      const placeholder = false;
+      const subs=d3.groups(all,r=>r.subseries||'');
+      const DASH=['', '6 3', '2 3', '9 3 2 3'];
+      subs.forEach(([name,rows],k)=>{
+        const off=t.track_id==='gdp'?0.5:0;
+        const line=d3.line().defined(r=>!isNaN(r.value)).x(r=>x(r.year+off)).y(r=>ys(r.value));
+        pg.append('path').attr('d',line(rows)).attr('fill','none').attr('stroke','var(--ink)').attr('stroke-width',2).attr('stroke-dasharray',placeholder?'5 4':(DASH[k]||null));
+        const ok=rows.filter(r=>!isNaN(r.value));
+        ok.forEach((r,i)=>{ const j=rows.indexOf(r), prev=rows[j-1], next=rows[j+1];
+          const isolated=(!prev||isNaN(prev.value))&&(!next||isNaN(next.value));
+          const gapL=!prev||r.year-prev.year>1, gapR=!next||next.year-r.year>1;
+          const sparse=gapL&&gapR;
+          if(sparse||isolated||flagged(r)) pg.append('circle').attr('cx',x(r.year+off)).attr('cy',ys(r.value)).attr('r',sparse?3.2:2.6)
+            .attr('fill',flagged(r)?'var(--flag)':'var(--ink)').attr('stroke','#fff').attr('stroke-width',1.5); });
+        if(name){ const vis=ok.filter(r=>x(r.year)<=W-RIGHT-4&&x(r.year)>=LEFT); const first=vis[0];
+          if(first) pg.append('text').attr('x',x(first.year)+4).attr('y',ys(first.value)-7).attr('text-anchor','start')
+            .attr('font-size',10.5).attr('font-weight',600).attr('fill','var(--ink)').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3).text(name); }
+        crossReads.push({t,rows:ok,ys,fmt,name});
+      });
+      if(placeholder) pg.append('text').attr('x',W-RIGHT-8).attr('y',y+12).attr('text-anchor','end').attr('font-size',11).attr('font-style','italic').attr('fill','#b07a00').text('placeholder values pending OMB Table 1.2');
+      y+=H+10;
+    }
+    sections.push({top,bot:y});
+    y+=6;
+    fg.append('line').attr('x1',4).attr('x2',W-RIGHT).attr('y1',y-3).attr('y2',y-3).attr('stroke','var(--grid)');
+  }
+  const bodyBot=y;
+  svg.attr('height',y+10);
+
+  // eras (background bands)
+  const eg=bg.append('g').attr('clip-path','url(#clip)');
+  D.eras.forEach((er,i)=>{ const a=x(dec(er.start)), b=x(dec(er.end)); if(b<LEFT||a>W) return;
+    eg.append('rect').attr('x',a).attr('y',eraY-14).attr('width',b-a).attr('height',bodyBot-eraY+14).attr('fill',i%2?'#fff':'#f6f6f4');
+    const w=Math.min(b,W-RIGHT)-Math.max(a,LEFT);
+    if(w>tw(er.label,10)+8) eg.append('text').attr('x',(Math.max(a,LEFT)+Math.min(b,W-RIGHT))/2).attr('y',eraY+9).attr('text-anchor','middle').attr('font-size',10).attr('fill','var(--ink2)').text(er.label);
+  });
+  const SX=SESS.get(state.session);
+  if(SX){ const ax=x(+SX.anchor_year+0.5);
+    if(ax>=LEFT&&ax<=W-RIGHT){ const ag=over.append('g').attr('pointer-events','none');
+      ag.append('line').attr('x1',ax).attr('x2',ax).attr('y1',eraY-14).attr('y2',bodyBot).attr('stroke','#191919').attr('stroke-width',1.6).attr('stroke-dasharray','6 4').attr('opacity',.75);
+      const lab=`${SX.anchor_year} · ${SX.title}`, lw=lab.length*6.6+14, lx=Math.min(Math.max(ax-lw/2,LEFT),W-RIGHT-lw);
+      ag.append('rect').attr('x',lx).attr('y',eraY-14).attr('width',lw).attr('height',19).attr('rx',4).attr('fill','#191919');
+      ag.append('text').attr('x',lx+7).attr('y',eraY).attr('font-size',11.5).attr('font-weight',700).attr('fill','#fff').text(lab); } }
+  if(state.shade) (EV.get('crises')||[]).filter(r=>r.kind==='recession').forEach(r=>{
+    eg.append('rect').attr('x',x(r.s)).attr('y',bodyTop).attr('width',Math.max(1,x(r.e)-x(r.s))).attr('height',bodyBot-bodyTop).attr('fill','#000').attr('opacity',0.05); });
+
+  // crosshair + zoom capture
+  const ch=over.append('g').style('display','none').attr('pointer-events','none');
+  ch.append('line').attr('y1',bodyTop-30).attr('y2',bodyBot).attr('stroke','#191919').attr('stroke-width',1).attr('opacity',.45);
+  const chT=ch.append('text').attr('y',bodyTop-30).attr('dy',-2).attr('font-size',11).attr('font-weight',600).attr('text-anchor','middle');
+  const reads=crossReads.map(c=>({...c,el:ch.append('text').attr('font-size',11).attr('fill','var(--ink)').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3)}));
+  svg.on('mousemove.ch',ev=>{ const [mx]=d3.pointer(ev); if(mx<LEFT||mx>W-RIGHT){ch.style('display','none');return;}
+    const yr=x.invert(mx); ch.style('display',null); ch.select('line').attr('x1',mx).attr('x2',mx);
+    chT.attr('x',mx).text(Math.floor(yr));
+    for(const r of reads){ const rows=r.rows; const i=d3.bisector(d=>d.year).left(rows,yr);
+      let v=null; if(i>0&&i<rows.length){ const a=rows[i-1],b=rows[i]; if(b.year-a.year<=12) v=a.value+(b.value-a.value)*(yr-a.year)/(b.year-a.year);} else if(i===0&&rows.length&&Math.abs(rows[0].year-yr)<.5) v=rows[0].value;
+      if(v==null){ r.el.text(''); continue; }
+      const right = mx < W-140;
+      r.el.attr('x',right?mx+6:mx-6).attr('text-anchor',right?'start':'end').attr('y',r.ys(v)-6).text(r.fmt(v)+(r.name?' '+r.name.replace("'s",''):'')); }
+  }).on('mouseleave.ch',()=>ch.style('display','none'));
+  svg.call(zoom).on('dblclick.zoom',null);
+  svg.on('click',ev=>{ if(['svg','line'].includes(ev.target.tagName) || (ev.target.tagName==='rect'&&!ev.target.style.cursor)) select(null); });
+}
+
+function drawEvents(pg, items, y, RH, track){
+  for(const it of items){
+    const cy=y+it.lane*RH+RH/2;
+    const TRG = track==='tragedies'||track==='pandemics';
+    const k = track==='statutes'?'S':TRG?'T':track==='reports'?'R':null;
+    const d = k?dimmed(k,it.id):!!state.sel;
+    const op=d?0.15:1;
+    const tipH=`<b>${esc(it.label)}</b><div class="m">${fmtDate(it.start)}${it.end?' – '+fmtDate(it.end):''}${it.kind&&!['statute'].includes(it.kind)?' · '+esc(it.kind):''}</div>${it.note?`<div>${esc(it.note)}</div>`:''}${linksHtml(it)}${provenance(it)}`;
+    const grp=pg.append('g').attr('opacity',op).style('cursor',k?'pointer':'default')
+      .on('mousemove',ev=>showTip(ev,tipH)).on('mouseleave',hideTip);
+    if(k) grp.on('click',ev=>{ev.stopPropagation(); select(track==='statutes'?'statute':track==='reports'?'report':'tragedy',it.id);});
+    let fill='var(--ink)';
+    if(track==='wars') fill = it.kind==='war'?'#5a5a5a':'#a8a8a8';
+    if(it.kind==='campaign'){
+      const cb=it.xb;
+      grp.append('rect').attr('x',it.xa).attr('y',cy-6).attr('width',Math.max(3,cb-it.xa)).attr('height',12).attr('rx',2).attr('fill','#fff').attr('stroke','var(--ink)').attr('stroke-width',1.4);
+      if(it.ongoing) grp.append('path').attr('d',`M${cb},${cy-6}l6,6l-6,6z`).attr('fill','var(--ink)');
+    } else if(it.e!=null && it.xb-it.xa>3){
+      grp.append('rect').attr('x',it.xa).attr('y',cy-6).attr('width',it.xb-it.xa).attr('height',12).attr('rx',2)
+        .attr('fill',TRG||track==='crises'?'#6b6b6b':fill).attr('opacity',TRG?0.55:1);
+    } else {
+      const sh = track==='statutes'?d3.symbolDiamond : track==='reports'?d3.symbolSquare : TRG?({landmark:d3.symbolWye,pandemic:d3.symbolTriangle,epidemic:d3.symbolTriangle,'exposé':d3.symbolSquare,ethics:d3.symbolCross,crisis:d3.symbolStar}[it.kind]||d3.symbolCircle) : d3.symbolCircle;
+      grp.append('path').attr('d',d3.symbol(sh, track==='statutes'?52:58)()).attr('transform',`translate(${it.xa},${cy})`).attr('fill',fill).attr('stroke','#fff').attr('stroke-width',1.5);
+    }
+    // invisible hit target
+    grp.append('rect').attr('x',it.xa-5).attr('y',cy-RH/2).attr('width',Math.max(10,it.xb-it.xa+10)).attr('height',RH).attr('fill','transparent').style('cursor',k?'pointer':'default');
+    if(!it.nolab){ const tx=grp.append('text').attr('x',it.lx).attr('y',cy+3.5).attr('font-size',10).attr('fill','var(--ink)').text(it.label);
+      if(it.inside){ const dark = track==='crises' || (track==='wars'&&it.kind==='war'); tx.attr('font-size',9.5).attr('fill',dark?'#fff':'var(--ink)').attr('y',cy+3.3); } }
+    if(flagged(it)) grp.append('rect').attr('x',it.xa-4).attr('y',cy+6).attr('width',Math.max(8,it.xb-it.xa+8)).attr('height',2.5).attr('fill','var(--flag)');
+  }
+}
+function linksHtml(it){
+  if((it.track==='statutes'||it.track==='machinery'||it.track==='univlaw') && it.linkset.length) return `<div class="m">Agencies: ${it.linkset.map(l=>esc(LIN.get(l)?.last.label||l)).join('; ')}</div>`;
+  if(it.track==='reports' && it.linkset.length) return `<div class="m">Shaped: ${it.linkset.map(s=>esc(STAT.get(s)?.label||s)).join('; ')}</div>`;
+  if((it.track==='tragedies'||it.track==='pandemics') && it.linkset.length) return `<div class="m">Led to: ${it.linkset.map(s=>esc(STAT.get(s)?.label||s)).join('; ')}</div>`;
+  return '';
+}
+function trunc(s,px,f){ const n=Math.floor(px/(f*0.56)); return s.length>n?s.slice(0,n-1)+'…':s; }
+function select(kind,id){ state.sel = kind?chainFrom(kind,id):null; draw(); }
+
+// ---------- controls
+const vsel=d3.select('#view');
+D.views.forEach(v=>vsel.append('option').attr('value',v.view_id).text(v.label));
+const menu=d3.select('#trackmenu');
+D.tracks.forEach(t=>{ const l=menu.append('label'); l.append('input').attr('type','checkbox').attr('data-t',t.track_id)
+  .on('change',function(){ this.checked?state.tracks.add(t.track_id):state.tracks.delete(t.track_id); draw(); writeHash(); }); l.append('span').text(' '+t.label); });
+function syncMenu(){ menu.selectAll('input').property('checked',function(){return state.tracks.has(this.dataset.t);}); }
+function applyView(id, range){
+  const v=VIEWS.get(id)||VIEWS.get('full'); state.view=v.view_id; vsel.property('value',v.view_id);
+  state.tracks=new Set(v.tracks.split(';')); state.sel=null; state.groupsClosed=new Set(); syncMenu();
+  sizeScales(); draw();
+  const [a,b] = range || viewWin();
+  setRange(a, Math.min(END,b-0.001));
+  renderTable();
+}
+function applySession(id){
+  state.session = SESS.has(id)?id:''; d3.select('#session').property('value',state.session);
+  const x=SESS.get(state.session), box=d3.select('#sessinfo').html('');
+  if(x){ const dt=new Date(x.class_date+'T12:00'); 
+    box.append('span').attr('class','k').text(`Session ${x.session} · ${dt.toLocaleDateString('en-US',{month:'short',day:'numeric'})}`);
+    box.append('b').text(`${x.anchor_year}: ${x.title}`); box.append('span').attr('class','st').text(` · ${x.subtitle}`); }
+  state.sel=null; draw(); const [a,b]=viewWin(); setRange(a, Math.min(END,b-0.001)); renderTable();
+}
+(D.sessions||[]).forEach(x=>d3.select('#session').append('option').attr('value',x.session_id).text(`${x.session}. ${x.anchor_year} · ${x.title}`));
+d3.select('#session').on('change',function(){ applySession(this.value); writeHash(); });
+vsel.on('change',function(){ applyView(this.value); writeHash(); });
+d3.select('#flag').on('change',function(){ state.flag=this.value; draw(); });
+d3.select('#shade').on('change',function(){ state.shade=this.checked; draw(); });
+d3.select('#poplog').on('change',function(){ state.poplog=this.checked; draw(); });
+d3.select('#openall').on('click',()=>{ state.tracksClosed.clear(); state.groupsClosed=new Set(); state.collapsed=new Set(); saveClosed(); draw(); });
+d3.select('#reset').on('click',()=>{ const [a,b]=viewWin(); setRange(a, Math.min(END,b-0.001)); });
+let rt; addEventListener('resize',()=>{ clearTimeout(rt); rt=setTimeout(()=>{ const [a,b]=x.domain(); zt=d3.zoomIdentity; sizeScales(); setRange(a,b); },150); });
+
+// legend
+const lg=d3.select('#legend'); lg.append('span').attr('class','ttl').text('Parent department:');
+FAMS.forEach(f=>{ const s=lg.append('span'); s.append('i').style('background',f[1]); s.append('span').text(f[2]); });
+lg.append('span').html('<i style="background:var(--flag);height:3px"></i> flagged for verification');
+lg.append('span').html('<svg width="12" height="10"><path d="M6,1L11,5L6,9L1,5Z" fill="#191919"/></svg> statute <svg width="12" height="10"><path d="M6,1L11,5L6,9L1,5Z" fill="#fff" stroke="#191919"/></svg> executive order ▲ court decision');
+lg.append('span').html('● disaster ▲ epidemic ✚ ethics breach ★ crisis ■ report or book <svg width="12" height="10"><path d="M6,5L6,10M6,5L1.5,2M6,5L10.5,2" stroke="#191919" stroke-width="2"/></svg> eradication milestone');
+
+// hash
+function writeHash(){ const parts=[state.session, state.view!=='full'||!state.session?state.view:''].filter(Boolean);
+  const h='#'+parts.join('-'); if(location.hash!==h) history.replaceState(null,'',h); }
+function readHash(){ const h=location.hash.slice(1), m=h.match(/^(s\d{4})(?:-(.+))?$/);
+  return m ? {session:m[1], view:m[2]||'full'} : {session:'', view:h||'full'}; }
+function route(){ const r=readHash(); state.session=SESS.has(r.session)?r.session:''; applyView(VIEWS.has(r.view)?r.view:'full'); applySession(state.session); }
+addEventListener('hashchange',()=>{ const r=readHash(); if(r.session!==state.session||r.view!==state.view) route(); });
+
+// tabs
+d3.selectAll('.tabs button').on('click',function(){ d3.selectAll('.tabs button').classed('on',false); d3.select(this).classed('on',true);
+  d3.selectAll('.panel').classed('on',false); d3.select('#'+this.dataset.p).classed('on',true); if(this.dataset.p==='p-time'){ sizeScales(); draw(); } });
+
+// ---------- table
+let sortK='start', sortDir=1;
+function allRows(){
+  const rows=[];
+  D.agencies.forEach(a=>{ const l=LIN.get(a.lineage); rows.push({track:'Agencies',label:a.label,start:a.start,end:a.end||'present',detail:a.unit+' · '+l.domain,confidence:a.confidence,verified:a.verified,note:a.note,source:a.source_id,locator:a.locator,_ok:tagOK(l.tagset)}); });
+  D.events.forEach(e=>{ rows.push({track:TRK.get(e.track).label,label:(e.kind==='milestone'?'↳ ':'')+e.label,start:e.start,end:e.end,detail:e.kind+(e.links?' → '+e.links:''),confidence:e.confidence,verified:e.verified,note:e.note,source:e.source_id,locator:e.locator,_ok:e.track==='wars'||e.track==='crises'||tagOK(e.tagset), _t:e.track}); });
+  D.series.forEach(s=>{ rows.push({track:TRK.get(s.track).label,label:`${s.subseries?s.subseries+': ':''}${s.value===''?'NA':s.value} ${s.unit}`,start:String(s.year),end:'',detail:s.method||'series',confidence:s.confidence,verified:s.verified,note:'',source:s.source_id,locator:s.locator,_ok:true,_t:s.track}); });
+  return rows;
+}
+function renderTable(){
+  const q=(d3.select('#q').property('value')||'').toLowerCase(), lim=d3.select('#tview').property('checked'), unv=d3.select('#tunv').property('checked');
+  const tracksOn=state.tracks;
+  let rows=allRows().filter(r=>(!lim||(r._ok&&(r.track==='Agencies'?tracksOn.has('agencies'):tracksOn.has(r._t))))&&(!unv||isUnv(r))&&(!q||Object.values(r).join(' ').toLowerCase().includes(q)));
+  rows.sort((a,b)=>(''+a[sortK]).localeCompare(''+b[sortK],undefined,{numeric:true})*sortDir);
+  d3.select('#tcount').text(`${rows.length} rows`);
+  const cols=['track','label','start','end','detail','confidence','verified','source','locator','note'];
+  const t=d3.select('#tbl').html('');
+  t.append('thead').append('tr').selectAll('th').data(cols).join('th').text(c=>c+(c===sortK?(sortDir>0?' ▲':' ▼'):'')).on('click',(e,c)=>{ sortDir=c===sortK?-sortDir:1; sortK=c; renderTable(); });
+  t.append('tbody').selectAll('tr').data(rows.slice(0,2000)).join('tr').classed('unv',r=>isUnv(r))
+    .selectAll('td').data(r=>cols.map(c=>[c,r[c]])).join('td').attr('class',d=>['start','end'].includes(d[0])?'n':null).text(d=>d[1]??'');
+}
+d3.selectAll('#q,#tview,#tunv').on('input change',renderTable);
+
+// ---------- about
+(function(){
+  const all=[...D.agencies,...D.events,...D.series];
+  const ver=all.filter(r=>r.verified==='TRUE').length, tra=all.filter(r=>r.verified==='transcribed').length;
+  d3.select('#about').html(`
+  <h2>What this shows</h2>
+  <p>A genome-browser layout for 175 years of American state-building. The <b>agency track</b> is the reference sequence: each lane is one institutional lineage, and each bar along it is a named period, the way exons sit along a gene. Bar colour gives the parent department at that moment, so transfers (the Weather Bureau's move from Agriculture to Commerce in 1940, FDA's move into the Federal Security Agency) show as colour changes along a single lane. Dashed connectors mark where one lineage budded off another.</p>
+  <p>Beneath it, the context tracks share the same x-axis: the statutes that created or empowered each agency, the tragedies, epidemics and popular movements that preceded them, the reports that designed them, wars, financial crises (NBER recessions shaded), and four long-run series. Clicking a tragedy traces its chain forward to the statute and the agency.</p>
+  <h2>Data status</h2>
+  <div class="kpi"><div><b>${all.length}</b>records</div><div><b>${ver}</b>verified against a source</div><div><b>${tra}</b>transcribed, awaiting spot-check</div><div><b>${all.length-ver-tra}</b>unverified</div></div>
+  <p>Three levels: <b>verified</b> rows were read from the publisher's own file or matched by a second source; <b>transcribed</b> rows were taken from the source by text extraction and await a human spot-check; <b>unverified</b> rows were drafted from general knowledge and still need a citation. Per-1,000 series divide by an annual population interpolated geometrically between census counts (extended at the 2010s growth rate after 2020). Doctor's degrees include former first-professional degrees (MD, JD, DDS).</p>
+  <h2>Sources</h2>
+  <ul>${(D.sources||[]).filter(s=>s.source_id!=='unsourced').map(s=>`<li>${esc(plain(s.apa))}${s.url&&!s.apa.includes('https://')?` <a href="${esc(s.url)}">${esc(s.url)}</a>`:''}${s.accessed?` (accessed ${esc(s.accessed)})`:' (not yet accessed)'}. <span style="color:var(--ink2)">${esc(s.notes)}</span></li>`).join('')}</ul>
+  <p style="color:var(--ink2)">Data: CC BY 4.0. Code: MIT. The underlying sources carry their own terms.</p>
+  <h2>Editorial choices to review</h2>
+  <ul>
+   <li>Scope: science, health and safety agencies; the parents they sat inside; anything the course touches (NASA, NOAA); health-related Defense entities.</li>
+   <li>Era bands follow conventional periodization and can be edited in the <code>eras</code> tab.</li>
+   <li>Function views filter the agency, statute, tragedy and movement tracks by tag. Session views follow the anchor years of the CTCM 2530 syllabus; their year windows are editorial and set in <code>data/sessions.csv</code>. Wars, crises and the series tracks always show in full, as context.</li>
+  </ul>`);
+})();
+
+// ---------- boot
+sizeScales(); route();
+}
+}
+</script>
+</body>
+</html>

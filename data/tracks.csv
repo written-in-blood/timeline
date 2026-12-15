@@ -1,0 +1,20 @@
+track_id,label,kind,visible,notes,group,scale
+agencies,Federal agencies,lineage,1,,Agencies & law,
+statutes,Enabling statutes,events,1,,Agencies & law,
+machinery,Machinery of government,lanes,1,"civil service, organization & budget, administrative procedure",Agencies & law,
+reports,Reports & blueprints,events,1,commissioned reports and landmark books that framed policy,Agencies & law,
+tragedies,Precipitating tragedies & crises,events,1,,Context,
+movements,Popular movements,movements,1,bars = sustained movements; dots = milestones,Context,
+pandemics,Epidemics & pandemics,events,1,gray bars and triangles = outbreaks; outlined bars = eradication campaigns; Y = milestones,Context,
+wars,Wars & civil violence,events,1,,Context,
+crises,Financial crises (NBER recessions shaded),events,1,,Context,
+population,Population (decennial census),series,1,millions; log toggle,Context,linear
+gdp,Real GDP per capita,series,1,2011 int'l $,Context,log
+employees,"Non-defense federal civilians per 1,000 people",series,1,excl. Post Office; headcount vs FTE,State capacity,linear
+outlays,"Federal outlays, % of GDP",series,1,"OMB Table 1.2, fiscal years",State capacity,linear
+rnd,"Non-defense federal R&D, % of GDP",series,1,"OMB Tables 9.7 / 1.2, from 1949",State capacity,linear
+fedreg,Federal Register pages per year,series,1,thousands of pages,State capacity,linear
+datasets,Public data systems,datasets,1,status as of 2024; later changes not yet recorded,Public data,
+univlaw,Building universities,lanes,1,"land-grant family, grant-college programs, students, research capacity",Universities,
+degrees,"Degrees conferred per 1,000 people",series,1,log scale,Universities,log
+lifeexp,Life expectancy at birth,series,1,years,Outcomes,linear

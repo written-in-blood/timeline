@@ -1,0 +1,53 @@
+# Bibliography
+
+Generated from `sources/sources.csv` by `scripts/build.py`. Edit the CSV, not this file.
+
+APA 7th edition. Retrieval dates are given for web data that may change.
+
+## Sources
+
+- Bolt, J., & van Zanden, J. L. (2024). Maddison-style estimates of the evolution of the world economy: A new 2023 update. *Journal of Economic Surveys*. https://doi.org/10.1111/joes.12618 *(citation details unchecked)*
+- Brookings Institution. (2017). *Vital statistics on Congress* (Table 6-5: Pages in the Federal Register, 1936–2016). Retrieved December 14, 2026, from https://www.brookings.edu/wp-content/uploads/2017/01/vitalstats_ch6_tbl5.pdf *(citation details unchecked)*
+- Education Amendments of 1980, Pub. L. No. 96-374, 94 Stat. 1367 (1980). Retrieved December 15, 2026, from https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg1367.pdf *(citation details unchecked)*
+- Gibas, C. (2027). *CTCM 2530-H71: Written in blood: How science and government collaborate to protect public safety* [Course syllabus]. University of North Carolina at Charlotte.
+- National Bureau of Economic Research. (n.d.). *US business cycle expansions and contractions* [Data set]. Retrieved December 14, 2026, from https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions *(citation details unchecked)*
+- National Center for Education Statistics. (2011). *Digest of education statistics, 2010* (Table 279). Retrieved December 15, 2026, from https://nces.ed.gov/programs/digest/d10/tables/dt10_279.asp *(citation details unchecked)*
+- National Center for Education Statistics. (2024). *Digest of education statistics, 2023* (Table 318.10). Retrieved December 14, 2026, from https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp *(citation details unchecked)*
+- National Center for Health Statistics. (n.d.). *Life expectancy at birth, United States* [Life tables]. https://www.cdc.gov/nchs/ *(citation details unchecked)*
+- National Center for Science and Engineering Statistics. (2024). *Doctorate recipients from U.S. universities: 2023* (NSF 24-336, Table 1-1). National Science Foundation. Retrieved December 15, 2026, from https://ncses.nsf.gov/pubs/nsf24336/assets/data-tables/tables/nsf24336-tab001-001.pdf *(citation details unchecked)*
+- Office of Management and Budget. (2024). *Historical tables: Budget of the U.S. Government, fiscal year 2025*. U.S. Government Publishing Office. Retrieved March 24, 2026, from https://www.govinfo.gov/app/details/BUDGET-2025-TAB *(citation details unchecked)*
+- Office of the Federal Register. (2024). *Federal Register pages published per category, 1936–2023* [Statistics chart]. Retrieved December 14, 2026, from https://uploads.federalregister.gov/uploads/2024/01/03144209/2023_Aggregated_Charts-1.pdf *(citation details unchecked)*
+- Our World in Data. (n.d.). *GDP per capita: Maddison Project Database* [Data set; derived from Bolt & van Zanden, 2024]. Retrieved December 14, 2026, from https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database *(citation details unchecked)*
+- Ron, A. (2020). *Grassroots leviathan: Agricultural reform and the rural North in the slaveholding republic*. Johns Hopkins University Press. https://press.jhu.edu/books/title/12239/grassroots-leviathan *(citation details unchecked)*
+- Southeastern Sun Grant Center. (n.d.). *Federal authorizing language*. University of Tennessee. Retrieved December 15, 2026, from https://sungrant.tennessee.edu/?p=78 *(citation details unchecked)*
+- U.S. Census Bureau. (2003). *Statistical abstract of the United States: 2003* (Mini-historical statistics, No. HS-50: Federal government—employment, 1901 to 2002). Retrieved December 14, 2026, from https://www2.census.gov/library/publications/2004/compendia/statab/123ed/hist/hs-50.pdf *(citation details unchecked)*
+- U.S. Census Bureau. (n.d.). *Decennial census of population and housing: Historical population counts* [Data set]. https://www.census.gov/programs-surveys/decennial-census.html *(citation details unchecked)*
+- U.S. Department of Agriculture. (2019, October 21). *USDA honors 25 years of tribal land-grant universities and their contributions* [Press release]. Retrieved December 15, 2026, from https://www.usda.gov/node/31479 *(citation details unchecked)*
+- U.S. National Science Foundation. (n.d.). *Regional Innovation Engines*. Retrieved December 15, 2026, from https://www.nsf.gov/funding/initiatives/regional-innovation-engines *(citation details unchecked)*
+- U.S. Office of Personnel Management. (n.d.). *Executive branch civilian employment since 1940* [Historical federal workforce tables]. Retrieved December 14, 2026, from https://www.opm.gov/policy-data-oversight/data-analysis-documentation/federal-employment-reports/historical-tables/executive-branch-civilian-employment-since-1940/ *(citation details unchecked)*
+- Wallis, J. J. (2006). Federal government employees, by government branch and location relative to the capital: 1816–1992 (Table Ea894-903). In S. B. Carter et al. (Eds.), *Historical statistics of the United States, millennial edition*. Cambridge University Press. https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEa894-903.html *(citation details unchecked)*
+
+## What each source supplies
+
+| ID | Supplies | Accessed | Notes |
+|---|---|---|---|
+| `nber-cycles` | events.csv: NBER recession rows (crises track) | 2026-12-14 | Peak and trough months; cycles begin with the December 1854 trough. |
+| `maddison-2023` | raw/maddison_gdppc_usa.csv (original dataset) | not yet accessed | Original publication; values retrieved via Our World in Data (owid-maddison). Units: 2011 international dollars. Verify full citation details. |
+| `owid-maddison` | raw/maddison_gdppc_usa.csv | 2026-12-14 | 1850-2022 retrieved 2026-12-14; 1800-1849 retrieved 2026-12-15. CC BY 4.0. |
+| `census-decennial` | raw/census_population.csv; denominator for all per-1,000 series | not yet accessed | NOT YET ACCESSED for this project: counts drafted from general knowledge. 1870 count is the official (unadjusted) figure. |
+| `census-hs50` | raw/census_hs50_federal_employment.csv | 2026-12-14 | Pre-1940 totals include the Post Office. Column order was reconstructed from a garbled text extraction: spot-check against the PDF. Verify edition year. |
+| `opm-1940` | raw/opm_civilian_agencies.csv | 2026-12-14 | End-of-fiscal-year headcount, excluding Postal Service; 1940-1953 are OPM estimates. Series ends 2014. |
+| `omb-fy2025` | raw/omb_fy2025_t1_2.csv (Table 1.2); raw/omb_fy2025_t9_7.csv (Table 9.7); raw/omb_fy2025_t16_1.csv (Table 16.1) | 2026-03-24 | Accessed date = local copy in vault (00-Federal-Budget/BUDGET-2025-TAB). Vault file numbering runs one ahead of table numbers (file 2-2 = Table 1.2). Estimates for 2024+ excluded. |
+| `nces-318.10` | raw/nces_t318_10_degrees.csv | 2026-12-14 | Doctor's degrees include most degrees formerly classified as first-professional (MD, JD, DDS). Projected years excluded. Verify publication year. |
+| `ofr-pages` | raw/ofr_federal_register_pages.csv | 2026-12-14 | Total pages (not actual pages net of blank/skip pages). |
+| `brookings-vs-6-5` | Cross-check of ofr-pages | 2026-12-14 | Spot-checked years agree with OFR. |
+| `nchs-life-expectancy` | raw/nchs_life_expectancy.csv | not yet accessed | NOT YET ACCESSED: values drafted from general knowledge. 1900-1932 cover death-registration states only. |
+| `ron-2020` | events.csv: agricultural reform movement (framing) | not yet accessed | Assigned course reading. Movement dates still to check against the text. |
+| `hsus-ea894` | PLANNED: federal employment 1816-1900 | not yet accessed | Paywalled; to obtain through the library. |
+| `syllabus-2027` | data/sessions.csv: session anchors, titles, dates | 2026-12-15 | Session windows (start, end) are editorial choices, not from the syllabus. |
+| `usda-1994-pr` | events: Equity in Educational Land-Grant Status Act date | 2026-12-15 | Signing date October 20, 1994; 29 institutions originally, 36 today. |
+| `pl-96-374` | events: Urban Grant University Program | 2026-12-15 | Title XI authorized appropriations for FY1981-1985 (see 20 U.S.C. 1136a prior-provision notes). |
+| `sungrant-auth` | events: Sun Grant Research Initiative Act | 2026-12-15 | Quotes Sec. 778 short title, 'Sun Grant Research Initiative Act of 2003'. |
+| `nsf-engines` | events: NSF Engines first awards | 2026-12-15 | First awards to 10 teams announced January 29, 2024; authorized by CHIPS and Science Act of 2022. |
+| `nces-279-2010` | raw/nces_t279_2010_firstprof_doctors.csv | 2026-12-15 | Doctor's degrees here exclude first-professional degrees (MD, DDS, law); first-professional counted with bachelor's before 1960s. Verify publication year. |
+| `nsf-sed` | raw/nsf_sed_t1_1_research_doctorates.csv | 2026-12-15 | Research doctorates only (98% PhD); excludes professional practice doctorates. EdD programs partly reclassified in 2010-11. |

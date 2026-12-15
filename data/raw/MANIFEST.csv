@@ -1,0 +1,13 @@
+file,source_id,locator,verified,verified_by,verified_on,confidence,notes
+census_population.csv,census-decennial,Decennial counts 1800-2020,FALSE,,,high,Drafted from general knowledge; check each count against Census
+maddison_gdppc_usa.csv,owid-maddison;maddison-2023,"USA, GDP per capita (2011 int'l $)",transcribed,,,high,Text extraction of OWID CSV; spot-check against the MPD 2023 file
+nchs_life_expectancy.csv,nchs-life-expectancy,"Total population, at birth",FALSE,,,medium,Drafted from general knowledge
+ofr_federal_register_pages.csv,ofr-pages;brookings-vs-6-5,Total pages per year,TRUE,Claude (cross-check),2026-12-14,high,OFR values match Brookings Table 6-5 for spot-checked years
+omb_fy2025_t1_2.csv,omb-fy2025,"Table 1.2: GDP, total outlays % GDP",TRUE,Claude (direct file read),2026-12-14,high,Read from the xlsx in the vault
+omb_fy2025_t9_7.csv,omb-fy2025,"Table 9.7: R&D outlays ($M), defense/nondefense",TRUE,Claude (direct file read),2026-12-14,high,Read from the xlsx in the vault
+omb_fy2025_t16_1.csv,omb-fy2025,Table 16.1: civilian agencies FTE,TRUE,Claude (direct file read),2026-12-14,high,Read from the xlsx in the vault
+census_hs50_federal_employment.csv,census-hs50,"HS-50: total, Defense, Post Office",transcribed,,,medium,Column order reconstructed from garbled extraction; spot-check several years
+opm_civilian_agencies.csv,opm-1940,Civilian agencies column,transcribed,,,high,Text extraction of OPM web table
+nces_t318_10_degrees.csv,nces-318.10,"Bachelor's, master's, doctor's totals",transcribed,,,high,Text extraction of NCES web table
+nces_t279_2010_firstprof_doctors.csv,nces-279-2010,Table 279: first-professional and doctor's totals,transcribed,,,high,"Text extraction; 2010 edition, before first-professional degrees were merged into doctor's"
+nsf_sed_t1_1_research_doctorates.csv,nsf-sed,"Table 1-1: research doctorate recipients, 1958-2023",transcribed,,,high,"Text extraction; 1958-62, 2004 and 2009-23 agree with NCSES summary pages"
