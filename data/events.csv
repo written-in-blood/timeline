@@ -137,20 +137,20 @@ w01,wars,Bleeding Kansas,1854,1859,unrest,,,,,unsourced,,FALSE,,,high
 w02,wars,Indian Wars (western),1850,1890,war,,,,Many distinct conflicts; shown as one band,unsourced,,FALSE,,,medium
 w03,wars,Civil War,1861-04-12,1865-05-09,war,,,,"~620,000-750,000 dead; disease killed more than combat",unsourced,,FALSE,,,high
 w04,wars,New York draft riots,1863-07-13,1863-07-16,unrest,,,,,unsourced,,FALSE,,,high
-w05,wars,Spanish-American War,1898-04-21,1898-08-13,war,,,,Typhoid in camps killed more than combat,unsourced,,FALSE,,,high
+w05,wars,Spanish-American War,1898-04-21,1898-08-12,war,,,,"From the start of the regulation war period (war declared Apr 25, retroactive to Apr 21) to the armistice of Aug 12, 1898. Treaty of Paris signed Dec 10, 1898.",crs-rs21405,Spanish-American War,TRUE,Cynthia Gibas,2026-12-16,high
 w06,wars,Wilmington coup,1898-11-10,,unrest,,,,North Carolina,unsourced,,FALSE,,,high
 w07,wars,Philippine-American War,1899-02-04,1902-07-04,war,,,,,unsourced,,FALSE,,,high
-w08,wars,World War I (U.S.),1917-04-06,1918-11-11,war,,,,,unsourced,,FALSE,,,high
+w08,wars,World War I (U.S.),1917-04-06,1918-11-11,war,,,,"Declaration against Germany to the Armistice. War formally terminated July 2, 1921.",crs-rs21405,World War I,TRUE,Cynthia Gibas,2026-12-16,high
 w09,wars,Red Summer,1919-04,1919-11,unrest,,,,,unsourced,,FALSE,,,high
 w10,wars,Tulsa race massacre,1921-05-31,1921-06-01,unrest,,,,,unsourced,,FALSE,,,high
-w11,wars,World War II (U.S.),1941-12-08,1945-09-02,war,,,,,unsourced,,FALSE,,,high
+w11,wars,World War II (U.S.),1941-12-08,1945-09-02,war,,,,"Declaration against Japan to the signed surrender. Hostilities formally ceased Dec 31, 1946.",crs-rs21405,World War II,TRUE,Cynthia Gibas,2026-12-16,high
 w12,wars,Cold War,1947,1991-12-26,war,,,,Context band,unsourced,,FALSE,,,medium
-w13,wars,Korean War,1950-06-25,1953-07-27,war,,,,,unsourced,,FALSE,,,high
-w14,wars,Vietnam War (U.S. combat),1965-03-08,1973-03-29,war,,,,Advisory role from 1955,unsourced,,FALSE,,,high
-w15,wars,Gulf War,1990-08-02,1991-02-28,war,,,,,unsourced,,FALSE,,,high
+w13,wars,Korean War,1950-06-27,1953-07-27,war,,,,Start of the regulation war period to the Panmunjom armistice. No declaration of war or peace treaty.,crs-rs21405,Korean Conflict,TRUE,Cynthia Gibas,2026-12-16,high
+w14,wars,Vietnam War (U.S.),1964-08-10,1973-01-27,war,,,,Gulf of Tonkin Resolution to the Paris peace agreement.,crs-rs21405,Vietnam Era,TRUE,Cynthia Gibas,2026-12-16,high
+w15,wars,Gulf War,1990-08-02,1991-04-11,war,,,,"Iraqi invasion of Kuwait to the cease-fire taking effect (combat halted Feb 28, 1991).",crs-rs21405,Persian Gulf War,TRUE,Cynthia Gibas,2026-12-16,high
 w16,wars,Los Angeles uprising,1992-04-29,1992-05-04,unrest,,,,,unsourced,,FALSE,,,high
-w17,wars,War in Afghanistan,2001-10-07,2021-08-30,war,,,,,unsourced,,FALSE,,,high
-w18,wars,Iraq War,2003-03-20,2011-12-18,war,,,,,unsourced,,FALSE,,,high
+w17,wars,War in Afghanistan,2001-10-07,2021-09-30,war,,,,"Operation Enduring Freedom began Oct 7, 2001; its successor, Freedom's Sentinel, was terminated Sept 30, 2021 (final U.S. withdrawal Aug 30, 2021).",crs-rs21405,Afghanistan,TRUE,Cynthia Gibas,2026-12-16,high
+w18,wars,Iraq War,2003-03-19,2011-12-15,war,,,,"Operation Iraqi Freedom announced Mar 19, 2003, to the official end of the war, Dec 15, 2011.",crs-rs21405,Iraq,TRUE,Cynthia Gibas,2026-12-16,high
 w19,wars,January 6 Capitol attack,2021-01-06,,unrest,,,,,unsourced,,FALSE,,,high
 w20,wars,War of 1812,1812-06-18,1815-02-17,war,,,,,unsourced,,FALSE,,,high
 w21,wars,Seminole Wars,1816,1858,war,,,,Three wars; shown as one band,unsourced,,FALSE,,,medium
