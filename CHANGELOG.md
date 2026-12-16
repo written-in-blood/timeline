@@ -2,6 +2,7 @@
 
 ## 2026-12-16: v0.1.0 release
 - First tagged release, archived on Zenodo for a DOI. Draft before systematic verification.
+- Zenodo DOIs: concept 10.5281/zenodo.25299195; v0.1.0 10.5281/zenodo.25299196. DOI badge added to README.
 - Added CITATION.cff and .zenodo.json; README citation section; versioning policy in project.md; refreshed project.md status.
 
 ## 2026-12-15: Agricultural reform movement dated from Ron

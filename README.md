@@ -1,5 +1,7 @@
 # Written in Blood: Timeline of the Federal Science, Health and Safety State
 
+[![DOI](https://zenodo.org/badge/github/1497918594.svg)](https://doi.org/10.5281/zenodo.25299195)
+
 An interactive, genome-browser-style timeline of how the United States built federal agencies for public health and safety, from 1800 to the present. Agency lineages form the top track. Beneath them, on the same time axis, run the statutes that created them, the tragedies and popular movements that pressed for them, wars and financial crises, and long-run measures of state capacity, university output and public health.
 
 The timeline accompanies the UNC Charlotte Honors course *Written in Blood: How Science and Government Collaborate to Promote Public Safety*.
@@ -13,9 +15,9 @@ The timeline accompanies the UNC Charlotte Honors course *Written in Blood: How 
 
 ## Cite
 
-Gibas, C. (2026). *Written in Blood: Timeline of the federal science, health and safety state* (Version 0.1.0) [Data set]. Zenodo. DOI pending first release.
+Gibas, C. (2026). *Written in Blood: Timeline of the federal science, health and safety state* (Version 0.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25299195
 
-GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). Each GitHub release is archived on Zenodo with its own DOI; the concept DOI always resolves to the latest version.
+GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). Each GitHub release is archived on Zenodo with its own DOI; the concept DOI above (10.5281/zenodo.25299195) always resolves to the latest version. Version 0.1.0: 10.5281/zenodo.25299196.
 
 ## Build locally
 
