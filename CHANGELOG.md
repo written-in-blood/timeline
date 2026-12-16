@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16: v0.1.0 release
+- First tagged release, archived on Zenodo for a DOI. Draft before systematic verification.
+- Added CITATION.cff and .zenodo.json; README citation section; versioning policy in project.md; refreshed project.md status.
+
 ## 2026-12-15: Agricultural reform movement dated from Ron
 - Movement start moved from 1811 to 1831, per Ron, *Grassroots Leviathan*, ch. 2 (pp. 44-46, 49); verified by Cynthia Gibas.
 - Dropped the 1811 Berkshire fair milestone (patrician precursor, outside Ron's movement).

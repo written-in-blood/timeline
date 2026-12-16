@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this timeline or its data, please cite it as below."
+type: dataset
+title: "Written in Blood: Timeline of the Federal Science, Health and Safety State"
+version: 0.1.0
+date-released: 2026-12-16
+authors:
+  - family-names: Gibas
+    given-names: Cynthia
+    orcid: "https://orcid.org/0000-0002-1288-9543"
+    affiliation: "University of North Carolina at Charlotte, Department of Bioinformatics and Genomics"
+abstract: >-
+  An interactive, genome-browser-style timeline of how the United States built
+  federal agencies for science, public health and safety, from 1800 to the
+  present. Agency lineages form the master track; statutes, precipitating
+  tragedies, popular movements, epidemics, wars, financial crises, public
+  datasets, university legislation and long-run series of state capacity,
+  degree output and life expectancy run beneath it on a shared time axis.
+  Every item carries its source and verification status. Data are CC BY 4.0;
+  code is MIT.
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/written-in-blood/timeline"
+url: "https://written-in-blood.github.io/timeline/"
+keywords:
+  - history of science policy
+  - federal agencies
+  - public health
+  - regulation
+  - land-grant universities
+  - timeline
+  - data visualization

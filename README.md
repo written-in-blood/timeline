@@ -11,6 +11,12 @@ The timeline accompanies the UNC Charlotte Honors course *Written in Blood: How 
 - **Sources:** [`sources/bibliography.md`](sources/bibliography.md)
 - **How the project works, and how to verify an item:** [`project.md`](project.md)
 
+## Cite
+
+Gibas, C. (2026). *Written in Blood: Timeline of the federal science, health and safety state* (Version 0.1.0) [Data set]. Zenodo. DOI pending first release.
+
+GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). Each GitHub release is archived on Zenodo with its own DOI; the concept DOI always resolves to the latest version.
+
 ## Build locally
 
 ```

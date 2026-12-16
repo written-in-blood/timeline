@@ -1,0 +1,31 @@
+{
+  "title": "Written in Blood: Timeline of the Federal Science, Health and Safety State",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Gibas, Cynthia",
+      "affiliation": "University of North Carolina at Charlotte, Department of Bioinformatics and Genomics",
+      "orcid": "0000-0002-1288-9543"
+    }
+  ],
+  "description": "<p>An interactive, genome-browser-style timeline of how the United States built federal agencies for science, public health and safety, from 1800 to the present. Agency lineages form the master track. Beneath them, on a shared time axis, run the statutes that created them, the tragedies, epidemics and popular movements that pressed for them, wars and financial crises, public datasets, university legislation, and long-run series of state capacity, degree output and life expectancy.</p><p>The CSV files in <code>data/</code> are the primary copy of the dataset; <code>data/raw/</code> holds source extracts, and <code>sources/</code> the bibliography with access dates. Every item records its source, locator and verification status. Release 0.1.0 is a draft made before systematic verification; <code>VERIFICATION.md</code> lists what remains to be checked. Version 1.0 will follow verification.</p><p>Built for the UNC Charlotte Honors course <em>Written in Blood: How Science and Government Collaborate to Promote Public Safety</em> (Spring 2027). Live viewer: <a href=\"https://written-in-blood.github.io/timeline/\">https://written-in-blood.github.io/timeline/</a>.</p><p>Licensing: data (<code>data/</code>, <code>sources/</code>) are CC BY 4.0; code (<code>scripts/</code>, <code>site/index.html</code>, workflow) is MIT. Underlying sources keep their own terms.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "history of science policy",
+    "federal agencies",
+    "public health",
+    "regulation",
+    "land-grant universities",
+    "timeline",
+    "data visualization"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://written-in-blood.github.io/timeline/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

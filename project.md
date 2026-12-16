@@ -24,11 +24,12 @@ The timeline supports the Honors course *Written in Blood: How Science and Gover
 
 ## Status
 
-- Viewer: working; tracks arranged in collapsible groups; 14 function views and 14 session views.
-- Data: 171 agency segments in 89 lineages; 268 events; 839 series values. Run `scripts/validate.py` for current verification counts; `VERIFICATION.md` holds the full queue.
-- No curated row (agency or event) has been verified against a source yet. Series from the OMB FY2025 Historical Tables and the Office of the Federal Register are verified; five web-extracted series await a spot-check; census counts and life expectancy await their first source check.
+- Release: v0.1.0 (2026-12-16), a draft made before systematic verification, archived on Zenodo. Version 1.0 follows verification.
+- Viewer: working; tracks arranged in collapsible groups and individually collapsible tracks; function views and session (era) views.
+- Data: 183 agency segments in 96 lineages; 431 events; 913 series values. Run `scripts/validate.py` for current verification counts; `VERIFICATION.md` holds the full queue.
+- Verification began 2026-12-15 (Census HS-50 extract; agricultural reform movement; 1862 USDA act). Series from the OMB FY2025 Historical Tables and the Office of the Federal Register are verified; other web-extracted series await a spot-check.
 - Repository: https://github.com/written-in-blood/timeline (organization: written-in-blood).
-- Hosting: GitHub Pages from `main` via GitHub Actions (site URL once enabled: https://written-in-blood.github.io/timeline/). The live site is the preview; the earlier claude.ai preview artifact is retired.
+- Hosting: GitHub Pages from `main` via GitHub Actions: https://written-in-blood.github.io/timeline/. The live site is the preview; the earlier claude.ai preview artifact is retired.
 
 ## Repository layout
 
@@ -39,6 +40,8 @@ CHANGELOG.md            dated record of changes
 VERIFICATION.md         generated verification queue (do not edit)
 LICENSE                 MIT, for code
 LICENSE-DATA.md         CC BY 4.0, for data
+CITATION.cff            citation metadata (GitHub "Cite this repository")
+.zenodo.json            Zenodo record metadata for releases
 data/                   the dataset: the primary copy
   agencies.csv          one row per named period of an agency
   lineages.csv          one row per agency lane
@@ -197,6 +200,13 @@ python -m http.server -d site     # preview at http://localhost:8000
 ```
 
 The GitHub Actions workflow runs validation and the build on every push to `main`, and publishes `site/` only if validation passes. The scripts need only the Python standard library.
+
+## Versioning and citation
+
+- Releases follow semantic versioning: `0.x` while verification is in progress; `1.0` once the curated rows used in the Spring 2027 sessions are verified. Minor versions add tracks or verified batches; patch versions fix errors.
+- Each published GitHub release is archived on Zenodo, which mints a version DOI. Cite the concept DOI (it resolves to the latest version) in course materials; cite a version DOI when exact reproducibility matters.
+- Release metadata lives in `CITATION.cff` (GitHub citation button) and `.zenodo.json` (Zenodo record). Update `version` and `date-released` in both, and add a CHANGELOG entry, before tagging a release.
+- The Zenodo record carries CC BY 4.0 as its primary license; its description records that the code is MIT.
 
 ## Open items
 
