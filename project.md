@@ -204,6 +204,8 @@ python scripts/build.py           # site/data.json and sources/bibliography.md
 python -m http.server -d site     # preview at http://localhost:8000
 ```
 
+Session routine: during a verification session, changes are committed locally (one commit per verified batch, validation and build run each time). At the end of the session all commits are pushed to `main` together, the Actions run is checked, and changed files are copied to the vault folder.
+
 The GitHub Actions workflow runs validation and the build on every push to `main`, and publishes `site/` only if validation passes. The scripts need only the Python standard library.
 
 ## Versioning and citation
