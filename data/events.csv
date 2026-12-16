@@ -134,7 +134,7 @@ t1849chol,pandemics,Cholera epidemic,1849,1849-12,epidemic,,,public-health,,unso
 t1866chol,pandemics,Cholera epidemic,1866,,epidemic,,,public-health,NY Metropolitan Board of Health's first test,unsourced,,FALSE,,,high
 t1821tarboro,tragedies,Tarboro smallpox incident,1821-11,,disaster,,s1822rep,public-health,Smallpox matter sent in place of cowpox vaccine,unsourced,,FALSE,,,medium
 w01,wars,Bleeding Kansas,1854,1859,unrest,,,,,unsourced,,FALSE,,,high
-w02,wars,Indian Wars (western),1850,1890,war,,,,Many distinct conflicts; shown as one band,unsourced,,FALSE,,,medium
+w02,wars,Indian Wars,1817-01-01,1898-12-31,war,,,,"Official federal period of the Indian Wars (38 CFR 3.2(a)): service with U.S. forces against Indian tribes or nations. Overlaps the Seminole Wars and Indian removal, which are drawn separately.",crs-rs21405,Indian Wars,TRUE,Cynthia Gibas,2026-12-16,high
 w03,wars,Civil War,1861-04-12,1865-05-26,war,,,,"Bombardment of Fort Sumter to the surrender of the last major trans-Mississippi force. Lee surrendered at Appomattox Apr 9, 1865; Johnston to Sherman Apr 26.",cmh-30-21,"pp. 202, 300-301",TRUE,Cynthia Gibas,2026-12-16,high
 w04,wars,New York draft riots,1863-07-13,1863-07-16,unrest,,,,,unsourced,,FALSE,,,high
 w05,wars,Spanish-American War,1898-04-21,1898-08-12,war,,,,"From the start of the regulation war period (war declared Apr 25, retroactive to Apr 21) to the armistice of Aug 12, 1898. Treaty of Paris signed Dec 10, 1898.",crs-rs21405,Spanish-American War,TRUE,Cynthia Gibas,2026-12-16,high
