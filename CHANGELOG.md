@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16: Civil violence and Indian Wars
+- Indian Wars bar set to the official federal period, 1817-1898 (CRS RS21405).
+- Verified against the Zinn Education Project: New York City draft riots (July 13-16, 1863), Wilmington coup (Nov 10, 1898), Tulsa massacre (May 31-June 1, 1921).
+- Red Summer spans late 1918 to late 1919 (Krugler), with dated marks for the Charleston, Longview, Chicago, Knoxville and Elaine outbreaks.
+- Viewer: events tracks can carry dated marks on a bar (milestones whose parent is a war or unrest row).
+- New source: zinn-ed.
+
 ## 2026-12-16: Verified federally recognized wars
 - Eleven war rows verified in all. Eight verified against CRS RS21405 (2024) by Cynthia Gibas: Spanish-American War, World War I, World War II, Korea, Vietnam, Gulf War, Afghanistan, Iraq.
 - Dates changed to the report's official dates: Spanish-American War ends at the Aug 12, 1898 armistice; Korea starts June 27, 1950; Vietnam runs from the Tonkin Gulf Resolution (Aug 10, 1964) to the Paris agreement (Jan 27, 1973) and is relabeled "Vietnam War (U.S.)"; Gulf War ends with the Apr 11, 1991 cease-fire; Afghanistan ends Sept 30, 2021; Iraq runs Mar 19, 2003 to Dec 15, 2011.

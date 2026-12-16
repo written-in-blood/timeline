@@ -182,6 +182,7 @@ The two pulldowns combine: the function view decides what is drawn, the session 
 ## Design decisions
 
 - Wars: bars run from the declaration or opening date to the armistice, surrender, cease-fire or official end listed in CRS RS21405, or in the Army's *American Military History* (CMH Pub 30-21) for the War of 1812, the Mexican War and the Civil War. A few days' difference from popular dates is accepted in favor of an official, citable date.
+- Civil violence: dated from the Zinn Education Project's event pages (URL in the locator). Diffuse waves such as Red Summer are drawn as a bar over the historian's span, with milestone marks for individually dated outbreaks.
 
 - **Genome-browser layout:** one shared time axis; agency lineages as lanes; named periods as segments along a lane, like exons along a gene.
 - **Bar color = parent department at that moment,** folded into eight color families plus gray. FSA, HEW and HHS share one family; Commerce and Labor counts as Commerce; State, DOT, DOE, DHS, VA and Education share "other cabinet."

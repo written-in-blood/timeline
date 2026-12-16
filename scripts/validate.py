@@ -29,6 +29,7 @@ strands = {e["id"] for e in T["events"] if e["kind"] == "strand"}
 dsdoms = {e["id"] for e in T["events"] if e["kind"] == "domain"}
 datasets = {e["id"] for e in T["events"] if e["kind"] == "dataset"}
 movements = {e["id"] for e in T["events"] if e["kind"] == "movement"}
+warbars = {e["id"] for e in T["events"] if e["track"] == "wars" and e["kind"] in ("war", "unrest")}
 tracks = {t["track_id"] for t in T["tracks"]}
 
 def check_row(table, r, key):
@@ -56,7 +57,7 @@ for e in T["events"]:
     for x in links:
         ok = x in lineages if e["track"] in ("statutes", "machinery", "datasets", "univlaw") else x in statutes
         if not ok: err(f"events {e['id']}: link '{x}' does not resolve")
-    if e["kind"] == "milestone" and e["parent"] not in movements | datasets: err(f"events {e['id']}: milestone parent not a movement or dataset")
+    if e["kind"] == "milestone" and e["parent"] not in movements | datasets | warbars: err(f"events {e['id']}: milestone parent not a movement, dataset or war/unrest bar")
     if e["kind"] == "dataset" and e["parent"] not in dsdoms: err(f"events {e['id']}: dataset parent not a domain")
     if e["track"] in ("machinery", "univlaw") and e["kind"] != "strand" and e["parent"] not in strands: err(f"events {e['id']}: parent not a strand")
 for k, n in ids.items():

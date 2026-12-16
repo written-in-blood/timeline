@@ -29,6 +29,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - U.S. National Science Foundation. (n.d.). *Regional Innovation Engines*. Retrieved December 15, 2026, from https://www.nsf.gov/funding/initiatives/regional-innovation-engines *(citation details unchecked)*
 - U.S. Office of Personnel Management. (n.d.). *Executive branch civilian employment since 1940* [Historical federal workforce tables]. Retrieved December 14, 2026, from https://www.opm.gov/policy-data-oversight/data-analysis-documentation/federal-employment-reports/historical-tables/executive-branch-civilian-employment-since-1940/ *(citation details unchecked)*
 - Wallis, J. J. (2006). Federal government employees, by government branch and location relative to the capital: 1816–1992 (Table Ea894-903). In S. B. Carter et al. (Eds.), *Historical statistics of the United States, millennial edition*. Cambridge University Press. https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEa894-903.html *(citation details unchecked)*
+- Zinn Education Project. (n.d.). *This day in history* [Website]. Rethinking Schools and Teaching for Change. Retrieved December 16, 2026, from https://www.zinnedproject.org/news/tdih/ *(citation details unchecked)*
 
 ## What each source supplies
 
@@ -57,3 +58,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `true-1937` | events.csv: 1862 USDA act (legislative history); U.S. Agricultural Society note | 2026-12-15 | Full scan at Internet Archive. 1862 act legislative history and U.S. Agricultural Society note: p. 40 (confirmed by Cynthia Gibas). |
 | `crs-rs21405` | events.csv: start and end dates of federally recognized wars (wars track) | 2026-12-16 | Combat-period convention: declaration or opening date to armistice, surrender, cease-fire or official end, as listed in the report; the regulation period is used where chosen (Korea start). Does not cover the War of 1812, the Mexican War or the Civil War. |
 | `cmh-30-21` | events.csv: start and end dates of the War of 1812, the Mexican War and the Civil War | 2026-12-16 | Printed page numbers (the PDF runs 19 pages ahead). Covers wars not in CRS RS21405. |
+| `zinn-ed` | events.csv: dates of civil-violence events (wars track); Red Summer span and individual outbreaks | 2026-12-16 | Locator column holds the URL of each event page. |
