@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .obsidian/
+
+# Source documents used for verification stay out of the repository
+*.pdf

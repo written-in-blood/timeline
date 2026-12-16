@@ -132,6 +132,8 @@ The two pulldowns combine: the function view decides what is drawn, the session 
 
 ## Verification
 
+- Source documents (PDFs, scans) used for verification stay out of the repository. Cite them in `sources/sources.csv` with a stable URL and locator; keep local copies in the owner's own source library.
+
 ### Verification levels
 
 | Level | Meaning |
@@ -179,7 +181,7 @@ The two pulldowns combine: the function view decides what is drawn, the session 
 
 ## Design decisions
 
-- Wars: bars run from the declaration or opening date to the armistice, surrender, cease-fire or official end listed in CRS RS21405. A few days' difference from popular dates is accepted in favor of an official, citable date.
+- Wars: bars run from the declaration or opening date to the armistice, surrender, cease-fire or official end listed in CRS RS21405, or in the Army's *American Military History* (CMH Pub 30-21) for the War of 1812, the Mexican War and the Civil War. A few days' difference from popular dates is accepted in favor of an official, citable date.
 
 - **Genome-browser layout:** one shared time axis; agency lineages as lanes; named periods as segments along a lane, like exons along a gene.
 - **Bar color = parent department at that moment,** folded into eight color families plus gray. FSA, HEW and HHS share one family; Commerce and Labor counts as Commerce; State, DOT, DOE, DHS, VA and Education share "other cabinet."

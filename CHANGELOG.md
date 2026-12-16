@@ -1,9 +1,11 @@
 # Changelog
 
 ## 2026-12-16: Verified federally recognized wars
-- Eight war rows verified against CRS RS21405 (2024) by Cynthia Gibas: Spanish-American War, World War I, World War II, Korea, Vietnam, Gulf War, Afghanistan, Iraq.
+- Eleven war rows verified in all. Eight verified against CRS RS21405 (2024) by Cynthia Gibas: Spanish-American War, World War I, World War II, Korea, Vietnam, Gulf War, Afghanistan, Iraq.
 - Dates changed to the report's official dates: Spanish-American War ends at the Aug 12, 1898 armistice; Korea starts June 27, 1950; Vietnam runs from the Tonkin Gulf Resolution (Aug 10, 1964) to the Paris agreement (Jan 27, 1973) and is relabeled "Vietnam War (U.S.)"; Gulf War ends with the Apr 11, 1991 cease-fire; Afghanistan ends Sept 30, 2021; Iraq runs Mar 19, 2003 to Dec 15, 2011.
 - New source: crs-rs21405.
+- War of 1812, Mexican War and Civil War verified against the Army's *American Military History*, vol. 1 (CMH Pub 30-21, 2009). War of 1812 now ends at the Treaty of Ghent signing (Dec 24, 1814); Civil War ends with the last trans-Mississippi surrender (May 26, 1865).
+- New source: cmh-30-21.
 
 ## 2026-12-16: v0.1.0 release
 - First tagged release, archived on Zenodo for a DOI. Draft before systematic verification.

@@ -135,7 +135,7 @@ t1866chol,pandemics,Cholera epidemic,1866,,epidemic,,,public-health,NY Metropoli
 t1821tarboro,tragedies,Tarboro smallpox incident,1821-11,,disaster,,s1822rep,public-health,Smallpox matter sent in place of cowpox vaccine,unsourced,,FALSE,,,medium
 w01,wars,Bleeding Kansas,1854,1859,unrest,,,,,unsourced,,FALSE,,,high
 w02,wars,Indian Wars (western),1850,1890,war,,,,Many distinct conflicts; shown as one band,unsourced,,FALSE,,,medium
-w03,wars,Civil War,1861-04-12,1865-05-09,war,,,,"~620,000-750,000 dead; disease killed more than combat",unsourced,,FALSE,,,high
+w03,wars,Civil War,1861-04-12,1865-05-26,war,,,,"Bombardment of Fort Sumter to the surrender of the last major trans-Mississippi force. Lee surrendered at Appomattox Apr 9, 1865; Johnston to Sherman Apr 26.",cmh-30-21,"pp. 202, 300-301",TRUE,Cynthia Gibas,2026-12-16,high
 w04,wars,New York draft riots,1863-07-13,1863-07-16,unrest,,,,,unsourced,,FALSE,,,high
 w05,wars,Spanish-American War,1898-04-21,1898-08-12,war,,,,"From the start of the regulation war period (war declared Apr 25, retroactive to Apr 21) to the armistice of Aug 12, 1898. Treaty of Paris signed Dec 10, 1898.",crs-rs21405,Spanish-American War,TRUE,Cynthia Gibas,2026-12-16,high
 w06,wars,Wilmington coup,1898-11-10,,unrest,,,,North Carolina,unsourced,,FALSE,,,high
@@ -152,11 +152,11 @@ w16,wars,Los Angeles uprising,1992-04-29,1992-05-04,unrest,,,,,unsourced,,FALSE,
 w17,wars,War in Afghanistan,2001-10-07,2021-09-30,war,,,,"Operation Enduring Freedom began Oct 7, 2001; its successor, Freedom's Sentinel, was terminated Sept 30, 2021 (final U.S. withdrawal Aug 30, 2021).",crs-rs21405,Afghanistan,TRUE,Cynthia Gibas,2026-12-16,high
 w18,wars,Iraq War,2003-03-19,2011-12-15,war,,,,"Operation Iraqi Freedom announced Mar 19, 2003, to the official end of the war, Dec 15, 2011.",crs-rs21405,Iraq,TRUE,Cynthia Gibas,2026-12-16,high
 w19,wars,January 6 Capitol attack,2021-01-06,,unrest,,,,,unsourced,,FALSE,,,high
-w20,wars,War of 1812,1812-06-18,1815-02-17,war,,,,,unsourced,,FALSE,,,high
+w20,wars,War of 1812,1812-06-18,1814-12-24,war,,,,"Declaration of war against Britain to the signing of the Treaty of Ghent. The Senate ratified the treaty in February 1815; the Battle of New Orleans (Jan 8, 1815) came after the signing.",cmh-30-21,"pp. 128, 155",TRUE,Cynthia Gibas,2026-12-16,high
 w21,wars,Seminole Wars,1816,1858,war,,,,Three wars; shown as one band,unsourced,,FALSE,,,medium
 w22,wars,Nat Turner's rebellion,1831-08-21,,unrest,,,,,unsourced,,FALSE,,,high
 w23,wars,Indian removal (Trail of Tears),1830,1850,war,,,,Indian Removal Act 1830; forced removals through the 1840s,unsourced,,FALSE,,,medium
-w24,wars,Mexican-American War,1846-04-25,1848-02-02,war,,,,,unsourced,,FALSE,,,high
+w24,wars,Mexican-American War,1846-04-25,1848-02-02,war,,,,"Attack on Capt. Seth Thornton's detachment, cited by Polk in declaring that a state of war existed, to the signing of the Treaty of Guadalupe Hidalgo (Senate ratification Mar 10, 1848).",cmh-30-21,"pp. 180, 192",TRUE,Cynthia Gibas,2026-12-16,high
 r01,crises,NBER recession,1857-06,1858-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
 r02,crises,NBER recession,1860-10,1861-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
 r03,crises,NBER recession,1865-04,1867-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
