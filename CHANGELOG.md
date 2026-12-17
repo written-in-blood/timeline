@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17: USDA lineages from the National Archives; links to enabling legislation
+- Verified against the NARA *Guide to Federal Records* (RGs 16, 17, 27, 95, 164): Patent Office agricultural division (start now Mar 3, 1839); USDA non-cabinet (1862) and Cabinet (1889) periods; Bureau of Animal Industry (end now Nov 2, 1953) and Agricultural Research Service (start Nov 2, 1953); Division of Forestry; Office of Experiment Stations (now Oct 1, 1888 - Nov 2, 1953); Weather Bureau in Commerce (1940-1965).
+- Statutes verified with Statutes at Large citations: 1839 Patent Office appropriation, 1884 BAI act, 1887 Hatch Act, 1870 weather resolution, 1890 Weather Bureau Organic Act.
+- Added: statute for the 1889 act making USDA a Cabinet department (25 Stat. 659); forestry special agent (1876-1881); State Experiment Stations Division in ARS (1953-1961). CSRS segment now starts Sept 1, 1961 as "CSESS / CSRS".
+- New `law_cite` column in events.csv. Hover cards show the citation; clicking a statute pins its card with a link to the official text on GovInfo. The Data table has a linked `law` column.
+
 ## 2026-12-17: Seminole Wars, Nat Turner, Philippine-American War
 - Seminole Wars split into three bars: First (Dec 26, 1817 - May 1818) and Second (Dec 28, 1835 - Aug 1842) from *American Military History*; Third (Dec 20, 1855 - May 1858) from Covington (1966). Verified by Cynthia Gibas.
 - Philippine-American War (Feb 4, 1899 - July 4, 1902) verified against *American Military History*, pp. 361, 365.

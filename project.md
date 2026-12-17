@@ -92,7 +92,9 @@ All tables are UTF-8 CSV with a header row. Rows that make a factual claim carry
 
 ### events.csv
 
-`id, track, label, start, end, kind, parent, links, tags, note` + provenance.
+`id, track, label, start, end, kind, parent, links, tags, note` + provenance (`source_id, locator, law_cite, verified, verified_by, verified_on, confidence`).
+
+`law_cite` holds the Statutes at Large citation of enabling legislation, in the form `12 Stat. 387` (several separated by `;`). The viewer links each to its official text through the GovInfo link service (`https://www.govinfo.gov/link/statute/{volume}/{page}`); clicking the item pins its card so the link can be followed. `scripts/validate.py` checks the format.
 
 | track | kinds | `links` point to |
 |---|---|---|
@@ -104,7 +106,7 @@ All tables are UTF-8 CSV with a header row. Rows that make a factual claim carry
 | machinery | strand (lane), statute, eo, plan, court (`parent` = strand ID) | lineage IDs |
 | univlaw | strand (lane), statute, program (`parent` = strand ID) | lineage IDs |
 | datasets | domain (group), dataset (bar; `parent` = domain ID), milestone (`parent` = dataset ID) | custodian lineage IDs |
-| wars | war, unrest | none |
+| wars | war, unrest, milestone (dated mark on a bar; `parent` = war or unrest ID) | none |
 | crises | recession (NBER), panic | none |
 
 The links let a click trace a chain: tragedy or movement, then statute, then agency.
@@ -217,6 +219,8 @@ The GitHub Actions workflow runs validation and the build on every push to `main
 - The Zenodo record carries CC BY 4.0 as its primary license; its description records that the code is MIT.
 
 ## Open items
+
+- USDA lineage questions deferred 2026-12-17: Forest Service start (NARA RG 95 gives both Feb 1, 1905, the Transfer Act, and July 1, 1905); Weather Bureau start in USDA (NARA RG 27 gives the act of Oct 1, 1890, not the 1891 effective date). Harding, *Two Blades of Grass*, or the USDA staff history may settle both.
 
 - Obtain *Historical Statistics of the United States*, Table Ea894-903 (library), for federal employment 1816–1900.
 - Candidate tracks not yet built: infectious-disease death rate (from 1900), motor-vehicle deaths per 100 million vehicle-miles (from 1921), coal-mining deaths (from 1900).

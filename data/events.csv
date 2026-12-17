@@ -1,439 +1,440 @@
-id,track,label,start,end,kind,parent,links,tags,note,source_id,locator,verified,verified_by,verified_on,confidence
-s1852steam,statutes,Steamboat Act,1852-08-30,,statute,,steam,transport,Licensed engineers and pilots; boiler inspection,unsourced,,FALSE,,,high
-s1862usda,statutes,Act establishing USDA,1862-05-15,,statute,,d_usda,land-grant,"Originated as H.R. 122, an Agricultural and Statistical Bureau, introduced Jan 7, 1862 by Owen Lovejoy (IL), chair of the House Committee on Agriculture. Reported Feb 11, 1862 as H.R. 269, a compromise: a separate department headed by a presidentially appointed commissioner, not a cabinet secretary. Committee member Calvert, backed by the U.S. Agricultural Society, shaped it. In the Senate, Wright's substitute (four bureaus) was rejected Apr 22; Foster (CT) proposed instead a bureau inside Interior. Passed May 13, 1862; signed by Lincoln May 15, 1862.",true-1937,p. 40,TRUE,Cynthia Gibas,2026-12-15,high
-s1862morrill,univlaw,Morrill Land-Grant Act,1862-07-02,,statute,u_landgrant,d_usda;oes,land-grant;extramural,,unsourced,,FALSE,,,high
-s1863nas,statutes,NAS charter,1863-03-03,,statute,,nas,research,,unsourced,,FALSE,,,high
-s1870weather,statutes,Joint resolution on storm warnings,1870-02-09,,statute,,weather,space-ocean,,unsourced,,FALSE,,,high
-s1878quar,statutes,National Quarantine Act,1878-04-29,,statute,,phs,public-health,,unsourced,,FALSE,,,high
-s1879nbh,statutes,National Board of Health Act,1879-03-03,,statute,,nbh,public-health,,unsourced,,FALSE,,,high
-s1884bai,statutes,Act creating Bureau of Animal Industry,1884-05-29,,statute,,bai,food-drug,,unsourced,,FALSE,,,high
-s1887hatch,univlaw,Hatch Act (experiment stations),1887-03-02,,statute,u_landgrant,oes,land-grant;research;extramural,,unsourced,,FALSE,,,high
-s1887ica,statutes,Interstate Commerce Act,1887-02-04,,statute,,icc,transport,,unsourced,,FALSE,,,high
-s1890morrill,univlaw,Second Morrill Act,1890-08-30,,statute,u_landgrant,d_usda,land-grant;extramural,Created 1890 institutions under a 'separate but equal' provision,unsourced,,FALSE,,,high
-s1890weather,statutes,Weather Bureau Organic Act,1890-10-01,,statute,,weather,space-ocean,,unsourced,,FALSE,,,high
-s1893quar,statutes,Quarantine Act of 1893,1893-02-15,,statute,,phs,public-health,,unsourced,,FALSE,,,high
-s1893safety,statutes,Railroad Safety Appliance Act,1893-03-02,,statute,,icc,transport;workplace-safety,"Air brakes, automatic couplers",unsourced,,FALSE,,,high
-s1901nbs,statutes,National Bureau of Standards Act,1901-03-03,,statute,,nbs,research,,unsourced,,FALSE,,,high
-s1902bio,statutes,Biologics Control Act,1902-07-01,,statute,,nih,food-drug;public-health,Hygienic Laboratory licenses vaccines and antitoxins,unsourced,,FALSE,,,high
-s1906pfda,statutes,Pure Food and Drug Act,1906-06-30,,statute,,fda,food-drug,,unsourced,,FALSE,,,high
-s1906meat,statutes,Federal Meat Inspection Act,1906-06-30,,statute,,bai,food-drug,,unsourced,,FALSE,,,high
-s1910mines,statutes,Bureau of Mines Organic Act,1910-05-16,,statute,,bom,workplace-safety,,unsourced,,FALSE,,,high
-s1912cb,statutes,Children's Bureau Act,1912-04-09,,statute,,children,public-health,,unsourced,,FALSE,,,high
-s1912phs,statutes,Public Health Service Act of 1912,1912-08-14,,statute,,phs,public-health,Renamed PHS; authorized research on diseases of 'man',unsourced,,FALSE,,,high
-s1914sl,univlaw,Smith-Lever Act,1914-05-08,,statute,u_landgrant,ext,land-grant;extramural,,unsourced,,FALSE,,,high
-s1914ftc,statutes,Federal Trade Commission Act,1914-09-26,,statute,,ftc,consumer,,unsourced,,FALSE,,,high
-s1915naca,statutes,NACA (naval appropriations rider),1915-03-03,,statute,,nasa,space-ocean;research,,unsourced,,FALSE,,,high
-s1921st,statutes,Sheppard-Towner Act,1921-11-23,,statute,,children,public-health,Maternal and infant health grants; lapsed 1929,unsourced,,FALSE,,,high
-s1921vb,statutes,Veterans Bureau Act,1921-08-09,,statute,,va,military-medicine;public-health,,unsourced,,FALSE,,,high
-s1972usuhs,statutes,Uniformed Services Health Professions Revitalization Act,1972-09-21,,statute,,usuhs,military-medicine,Created USUHS,unsourced,,FALSE,,,medium
-s1926air,statutes,Air Commerce Act,1926-05-20,,statute,,faa,transport,,unsourced,,FALSE,,,high
-s1930ransdell,statutes,Ransdell Act,1930-05-26,,statute,,nih,research,,unsourced,,FALSE,,,high
-s1935scs,statutes,Soil Conservation Act,1935-04-27,,statute,,scs,land-grant;environment,,unsourced,,FALSE,,,high
-s1937nci,statutes,National Cancer Institute Act,1937-08-05,,statute,,nci,research;extramural,,unsourced,,FALSE,,,high
-s1938fdca,statutes,"Food, Drug, and Cosmetic Act",1938-06-25,,statute,,fda,food-drug,Premarket safety (not efficacy) review,unsourced,,FALSE,,,high
-s1938wl,statutes,Wheeler-Lea Act,1938-03-21,,statute,,ftc,consumer;food-drug,FTC authority over false advertising,unsourced,,FALSE,,,high
-s1944phsa,statutes,Public Health Service Act,1944-07-01,,statute,,phs;nih,public-health;research;extramural,Extramural grant authority,unsourced,,FALSE,,,high
-s1946hb,statutes,Hill-Burton Act,1946-08-13,,statute,,phs,public-health,Hospital construction; permitted 'separate but equal' facilities,unsourced,,FALSE,,,high
-s1946aea,statutes,Atomic Energy Act,1946-08-01,,statute,,aec,nuclear,,unsourced,,FALSE,,,high
-s1950nsf,univlaw,National Science Foundation Act,1950-05-10,,statute,u_research,nsf,research;extramural,,unsourced,,FALSE,,,high
-s1955air,statutes,Air Pollution Control Act,1955-07-14,,statute,,phs,environment,,unsourced,,FALSE,,,high
-s1956nlm,statutes,National Library of Medicine Act,1956-08-03,,statute,,nlm,research;data,Lister Hill and John F. Kennedy sponsors,unsourced,,FALSE,,,high
-s1958fa,statutes,Food Additives Amendment (Delaney),1958-09-06,,statute,,fda,food-drug,,unsourced,,FALSE,,,high
-s1958space,statutes,National Aeronautics and Space Act,1958-07-29,,statute,,nasa,space-ocean,,unsourced,,FALSE,,,high
-s1958faa,statutes,Federal Aviation Act,1958-08-23,,statute,,faa,transport,,unsourced,,FALSE,,,high
-s1961fa,statutes,Foreign Assistance Act,1961-09-04,,statute,,usaid,international,,unsourced,,FALSE,,,high
-s1962kh,statutes,Kefauver-Harris Amendments,1962-10-10,,statute,,fda,food-drug,Proof of efficacy; informed consent,unsourced,,FALSE,,,high
-s1963caa,statutes,Clean Air Act,1963-12-17,,statute,,phs;epa,environment,,unsourced,,FALSE,,,high
-s1965ssa,statutes,Medicare and Medicaid,1965-07-30,,statute,,cms,public-health,Hospital desegregation leverage via Title VI,unsourced,,FALSE,,,high
-s1965wqa,statutes,Water Quality Act,1965-10-02,,statute,,fwpca,environment,,unsourced,,FALSE,,,high
-s1966mv,statutes,Natl Traffic and Motor Vehicle Safety Act,1966-09-09,,statute,,nhtsa,transport;consumer,,unsourced,,FALSE,,,high
-s1966dot,statutes,Department of Transportation Act,1966-10-15,,statute,,d_dot;fra;ntsb,transport,,unsourced,,FALSE,,,high
-s1969coal,statutes,Federal Coal Mine Health and Safety Act,1969-12-30,,statute,,bom;msha,workplace-safety,,unsourced,,FALSE,,,high
-s1970nepa,statutes,National Environmental Policy Act,1970-01-01,,statute,,epa,environment,,unsourced,,FALSE,,,high
-s1970osh,statutes,Occupational Safety and Health Act,1970-12-29,,statute,,osha;niosh,workplace-safety,,unsourced,,FALSE,,,high
-s1970caa,statutes,Clean Air Act Amendments,1970-12-31,,statute,,epa,environment,,unsourced,,FALSE,,,high
-s1971nca,statutes,National Cancer Act,1971-12-23,,statute,,nci,research,,unsourced,,FALSE,,,high
-s1972cwa,statutes,Clean Water Act,1972-10-18,,statute,,epa,environment,,unsourced,,FALSE,,,high
-s1972cpsa,statutes,Consumer Product Safety Act,1972-10-27,,statute,,cpsc,consumer,,unsourced,,FALSE,,,high
-s1972fifra,statutes,FEPCA (FIFRA amendments),1972-10-21,,statute,,epa,environment;food-drug,DDT cancellation same year by EPA order,unsourced,,FALSE,,,medium
-s1974nra,statutes,National Research Act,1974-07-12,,statute,,phs,research,Commission that wrote the Belmont Report (1979),unsourced,,FALSE,,,high
-s1974era,statutes,Energy Reorganization Act,1974-10-11,,statute,,aec;nrc;d_doe,nuclear,,unsourced,,FALSE,,,high
-s1976tsca,statutes,Toxic Substances Control Act,1976-10-11,,statute,,epa,environment,,unsourced,,FALSE,,,high
-s1976mda,statutes,Medical Device Amendments,1976-05-28,,statute,,fda,food-drug,Followed Dalkon Shield injuries,unsourced,,FALSE,,,high
-s1977mine,statutes,Federal Mine Safety and Health Act,1977-11-09,,statute,,msha,workplace-safety,,unsourced,,FALSE,,,high
-s1980cercla,statutes,CERCLA (Superfund),1980-12-11,,statute,,epa;atsdr,environment,,unsourced,,FALSE,,,high
-s1980bd,univlaw,Bayh-Dole Act,1980-12-12,,statute,u_research,nih;nsf,research;extramural,,unsourced,,FALSE,,,high
-s1983oda,statutes,Orphan Drug Act,1983-01-04,,statute,,fda,food-drug,,unsourced,,FALSE,,,high
-s1986epcra,statutes,EPCRA,1986-10-17,,statute,,epa,environment,Emergency planning and community right-to-know,unsourced,,FALSE,,,high
-s1986vic,statutes,National Childhood Vaccine Injury Act,1986-11-14,,statute,,fda;cdc,public-health,,unsourced,,FALSE,,,high
-s1987mp,statutes,Montreal Protocol (signed),1987-09-16,,statute,,epa,environment;international,"Treaty, not statute; Senate ratified 1988",unsourced,,FALSE,,,high
-s1988ncbi,statutes,Health Omnibus Programs Extension (NCBI),1988-11-04,,statute,,ncbi,data;research,,unsourced,,FALSE,,,high
-s1990caa,statutes,Clean Air Act Amendments of 1990,1990-11-15,,statute,,epa;csb,environment,Acid rain trading; authorized Chemical Safety Board,unsourced,,FALSE,,,high
-s1990opa,statutes,Oil Pollution Act,1990-08-18,,statute,,uscg;epa,environment,,unsourced,,FALSE,,,high
-s1992pdufa,statutes,PDUFA,1992-10-29,,statute,,fda,food-drug,Industry user fees,unsourced,,FALSE,,,high
-s1994dshea,statutes,DSHEA,1994-10-25,,statute,,fda,food-drug,Dietary supplements exempted from premarket approval,unsourced,,FALSE,,,high
-s1996fqpa,statutes,Food Quality Protection Act,1996-08-03,,statute,,epa,food-drug;environment,,unsourced,,FALSE,,,high
-s2002bt,statutes,Public Health Security and Bioterrorism Act,2002-06-12,,statute,,fda;cdc,public-health,,unsourced,,FALSE,,,high
-s2006pahpa,statutes,PAHPA,2006-12-19,,statute,,barda,public-health,,unsourced,,FALSE,,,high
-s2010aca,statutes,Affordable Care Act,2010-03-23,,statute,,cms,public-health,,unsourced,,FALSE,,,high
-s2011fsma,statutes,Food Safety Modernization Act,2011-01-04,,statute,,fda,food-drug,,unsourced,,FALSE,,,high
-s2016cures,statutes,21st Century Cures Act,2016-12-13,,statute,,fda;nih,research;food-drug,,unsourced,,FALSE,,,high
-s2022chips,univlaw,CHIPS and Science Act,2022-08-09,,statute,u_research,nsf;nbs,research,,unsourced,,FALSE,,,high
-s1798mhs,statutes,Act for the Relief of Sick and Disabled Seamen,1798-07-16,,statute,,phs,public-health,Marine Hospital Fund,unsourced,,FALSE,,,high
-s1807coast,statutes,Act for a Survey of the Coast,1807-02-10,,statute,,coast,space-ocean,,unsourced,,FALSE,,,high
-s1813vac,statutes,Vaccine Act,1813-02-27,,statute,,vaccine,public-health,First federal public health statute aimed at the general population,unsourced,,FALSE,,,high
-s1822rep,statutes,Repeal of the Vaccine Act,1822-05-04,,statute,,vaccine,public-health,Followed the 1821 Tarboro incident,unsourced,,FALSE,,,medium
-s1838steam,statutes,Steamboat Act of 1838,1838-07-07,,statute,,steam,transport,,unsourced,,FALSE,,,high
-s1839pat,statutes,Patent Office agricultural appropriation,1839-03-03,,statute,,d_usda,land-grant,"$1,000 for seeds and agricultural statistics",unsourced,,FALSE,,,medium
-s1848drug,statutes,Drug Importation Act,1848-06-26,,statute,,d_treas;fda,food-drug,Customs inspection of imported drugs; first federal drug law,unsourced,,FALSE,,,high
-s1992aa,statutes,FDA accelerated approval rule,1992-12-11,,statute,,fda,food-drug,"A regulation, not a statute; response to AIDS activism",unsourced,,FALSE,,,medium
-t1852steam,tragedies,"Steamboat disasters (Henry Clay, Reindeer)",1852-07,,disaster,,s1852steam,transport,,unsourced,,FALSE,,,medium
-t1865sultana,tragedies,Sultana explosion,1865-04-27,,disaster,,,transport,"~1,100+ dead, mostly paroled Union POWs",unsourced,,FALSE,,,high
-t1878yf,pandemics,Mississippi Valley yellow fever epidemic,1878-07,1878-11,epidemic,,s1878quar;s1879nbh,public-health,"~20,000 deaths",unsourced,,FALSE,,,high
-t1898beef,tragedies,'Embalmed beef' scandal,1898,1899,exposé,,s1906meat,food-drug,Spanish-American War rations,unsourced,,FALSE,,,medium
-t1898typhoid,pandemics,Typhoid in Spanish-American War camps,1898-05,1898-10,epidemic,,,military-medicine;public-health,Reed-Vaughan-Shakespeare typhoid board followed,unsourced,,FALSE,,,high
-t1900havana,pandemics,Yellow fever in occupied Havana,1900,,epidemic,,,military-medicine;public-health,Prompted the Reed Board; Jesse Lazear died of the disease,unsourced,,FALSE,,,high
-t1901tetanus,tragedies,St. Louis antitoxin / Camden vaccine deaths,1901-10,1901-11,disaster,,s1902bio,food-drug;public-health,Tetanus-contaminated biologics; children died,unsourced,,FALSE,,,high
-t1907monongah,tragedies,Monongah mine disaster,1907-12-06,,disaster,,s1910mines,workplace-safety,362 officially counted dead,unsourced,,FALSE,,,high
-t1911triangle,tragedies,Triangle Shirtwaist fire,1911-03-25,,disaster,,,workplace-safety,146 dead; NY state reforms,unsourced,,FALSE,,,high
-t1918flu,pandemics,Influenza pandemic,1918-03,1919-06,pandemic,,,public-health,"~675,000 U.S. deaths",unsourced,,FALSE,,,high
-t1920radium,tragedies,Radium dial painters,1917,1928,disaster,,,workplace-safety;consumer,Lawsuit settled 1928,unsourced,,FALSE,,,high
-t1932byers,tragedies,Death of Eben Byers (Radithor),1932-03-31,,disaster,,s1938fdca,food-drug;consumer,FTC had moved against Radithor,unsourced,,FALSE,,,high
-t1930dust,tragedies,Dust Bowl,1930,1936,disaster,,s1935scs,land-grant;environment;food-security,,unsourced,,FALSE,,,medium
-t1932tuskegee,tragedies,USPHS syphilis study at Tuskegee,1932,1972-11,ethics,,s1974nra,research;public-health,Exposed by AP July 1972,unsourced,,FALSE,,,high
-t1937elixir,tragedies,Elixir Sulfanilamide,1937-09,1937-10,disaster,,s1938fdca,food-drug,~105 deaths,unsourced,,FALSE,,,high
-t1948donora,tragedies,Donora smog,1948-10-27,,disaster,,s1955air,environment,,unsourced,,FALSE,,,high
-t1952polio,pandemics,Polio epidemic peak,1952,,epidemic,,,public-health,"~57,000 cases",unsourced,,FALSE,,,high
-t1955cutter,tragedies,Cutter incident,1955-04,,disaster,,,public-health;food-drug,Live poliovirus in vaccine lots,unsourced,,FALSE,,,high
-t1961thal,tragedies,Thalidomide,1961-11,1962-07,disaster,,s1962kh,food-drug,Frances Kelsey withheld approval,unsourced,,FALSE,,,high
-t1968farmington,tragedies,Farmington mine disaster,1968-11-20,,disaster,,s1969coal,workplace-safety,78 dead,unsourced,,FALSE,,,high
-t1969santa,tragedies,Santa Barbara oil spill,1969-01-28,,disaster,,s1970nepa,environment,,unsourced,,FALSE,,,high
-t1969cuya,tragedies,Cuyahoga River fire,1969-06-22,,disaster,,s1972cwa,environment,Not the river's first fire,unsourced,,FALSE,,,high
-t1974dalkon,tragedies,Dalkon Shield injuries,1971,1974,disaster,,s1976mda,food-drug,,unsourced,,FALSE,,,medium
-t1978love,tragedies,Love Canal,1978-08,,disaster,,s1980cercla,environment,,unsourced,,FALSE,,,high
-t1979tmi,tragedies,Three Mile Island,1979-03-28,,disaster,,,nuclear,,unsourced,,FALSE,,,high
-t1981aids,pandemics,First AIDS reports (MMWR),1981-06-05,,epidemic,,,public-health,,unsourced,,FALSE,,,high
-t1982tylenol,tragedies,Tylenol poisonings,1982-09,,disaster,,,food-drug;consumer,Tamper-evident packaging rules,unsourced,,FALSE,,,high
-t1984bhopal,tragedies,Bhopal (India),1984-12-03,,disaster,,s1986epcra,environment;international,Non-U.S. event with U.S. regulatory effect,unsourced,,FALSE,,,high
-t1985ozone,tragedies,Antarctic ozone hole reported,1985-05,,disaster,,s1987mp,environment;international,,unsourced,,FALSE,,,high
-t1986chall,tragedies,Challenger,1986-01-28,,disaster,,,space-ocean,,unsourced,,FALSE,,,high
-t1989valdez,tragedies,Exxon Valdez,1989-03-24,,disaster,,s1990opa,environment,,unsourced,,FALSE,,,high
-t1993jitb,tragedies,Jack in the Box E. coli O157:H7,1993-01,,epidemic,,,food-drug,Led to FSIS HACCP rule (1996),unsourced,,FALSE,,,high
-t2001anthrax,tragedies,Anthrax letters,2001-09,2001-11,disaster,,s2002bt;s2006pahpa,public-health,,unsourced,,FALSE,,,high
-t2003col,tragedies,Columbia,2003-02-01,,disaster,,,space-ocean,,unsourced,,FALSE,,,high
-t2005kat,tragedies,Hurricane Katrina,2005-08-29,,disaster,,s2006pahpa,environment;public-health,,unsourced,,FALSE,,,high
-t2006spinach,tragedies,E. coli in spinach; peanut Salmonella 2008-09,2006-09,2009,epidemic,,s2011fsma,food-drug,,unsourced,,FALSE,,,medium
-t2010dwh,tragedies,Deepwater Horizon,2010-04-20,,disaster,,,environment,,unsourced,,FALSE,,,high
-t2010ubb,tragedies,Upper Big Branch mine,2010-04-05,,disaster,,,workplace-safety,29 dead,unsourced,,FALSE,,,high
-t2014flint,tragedies,Flint water crisis,2014-04,2019,disaster,,,environment;public-health,,unsourced,,FALSE,,,medium
-t2014ebola,pandemics,West Africa Ebola,2014,2016,epidemic,,,public-health;international,,unsourced,,FALSE,,,high
-t2020covid,pandemics,COVID-19 pandemic,2020-01,2023-05,pandemic,,,public-health,U.S. public health emergency ended May 2023,unsourced,,FALSE,,,high
-t1832chol,pandemics,Cholera epidemic,1832-06,1832-10,epidemic,,,public-health,,unsourced,,FALSE,,,high
-t1838steam,tragedies,"Steamboat explosions (Moselle, Pulaski)",1838,,disaster,,s1838steam,transport,,unsourced,,FALSE,,,medium
-t1849chol,pandemics,Cholera epidemic,1849,1849-12,epidemic,,,public-health,,unsourced,,FALSE,,,high
-t1866chol,pandemics,Cholera epidemic,1866,,epidemic,,,public-health,NY Metropolitan Board of Health's first test,unsourced,,FALSE,,,high
-t1821tarboro,tragedies,Tarboro smallpox incident,1821-11,,disaster,,s1822rep,public-health,Smallpox matter sent in place of cowpox vaccine,unsourced,,FALSE,,,medium
-w01,wars,Bleeding Kansas,1854,1861-01-29,unrest,,,,"Violence over slavery in Kansas Territory, from the Kansas-Nebraska Act (1854) until Kansas entered the Union as a free state on January 29, 1861.",nps-bleedingks,https://www.nps.gov/articles/bleedingks.htm,TRUE,Cynthia Gibas,2026-12-17,high
-w02,wars,Indian Wars,1817-01-01,1898-12-31,war,,,,"Official federal period of the Indian Wars (38 CFR 3.2(a)): service with U.S. forces against Indian tribes or nations. Overlaps the Seminole Wars and Indian removal, which are drawn separately.",crs-rs21405,Indian Wars,TRUE,Cynthia Gibas,2026-12-16,high
-w03,wars,Civil War,1861-04-12,1865-05-26,war,,,,"Bombardment of Fort Sumter to the surrender of the last major trans-Mississippi force. Lee surrendered at Appomattox Apr 9, 1865; Johnston to Sherman Apr 26.",cmh-30-21,"pp. 202, 300-301",TRUE,Cynthia Gibas,2026-12-16,high
-w04,wars,New York draft riots,1863-07-13,1863-07-16,unrest,,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/draft-riots/,TRUE,Cynthia Gibas,2026-12-16,high
-w05,wars,Spanish-American War,1898-04-21,1898-08-12,war,,,,"From the start of the regulation war period (war declared Apr 25, retroactive to Apr 21) to the armistice of Aug 12, 1898. Treaty of Paris signed Dec 10, 1898.",crs-rs21405,Spanish-American War,TRUE,Cynthia Gibas,2026-12-16,high
-w06,wars,Wilmington coup,1898-11-10,,unrest,,,,North Carolina,zinn-ed,https://www.zinnedproject.org/news/tdih/wilmington-massacre-2/,TRUE,Cynthia Gibas,2026-12-16,high
-w07,wars,Philippine-American War,1899-02-04,1902-07-04,war,,,,"From the exchange of fire between Filipino and American patrols on the night of Feb 4, 1899, to the official U.S. proclamation that the insurrection was over (July 4, 1902). Scattered resistance continued.",cmh-30-21,"pp. 361, 365",TRUE,Cynthia Gibas,2026-12-17,high
-w08,wars,World War I (U.S.),1917-04-06,1918-11-11,war,,,,"Declaration against Germany to the Armistice. War formally terminated July 2, 1921.",crs-rs21405,World War I,TRUE,Cynthia Gibas,2026-12-16,high
-w09,wars,Red Summer,1918-11,1919-12,unrest,,,,"Wave of white mob violence and Black armed resistance after World War I. Span follows Krugler, 1919, The Year of Racial Violence: 'between late 1918 and later 1919', with ten major riots, dozens of smaller clashes and almost 100 lynchings. Month endpoints are approximate.",zinn-ed,https://www.zinnedproject.org/materials/1919-the-year-of-racial-violence/,TRUE,Cynthia Gibas,2026-12-16,medium
-w09_1,wars,Charleston riot,1919-05-10,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/charleston-sc-riot/,TRUE,Cynthia Gibas,2026-12-16,high
-w09_2,wars,Longview riot,1919-07-10,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/longview-texas-lynching-mob-violence/,TRUE,Cynthia Gibas,2026-12-16,high
-w09_3,wars,Chicago riot,1919-07-27,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/riot-in-chicago/,TRUE,Cynthia Gibas,2026-12-16,high
-w09_4,wars,Knoxville riot,1919-08-30,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/knoxville-riot/,TRUE,Cynthia Gibas,2026-12-16,high
-w09_5,wars,Elaine massacre,1919-09-30,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/elaine-massacre/,TRUE,Cynthia Gibas,2026-12-16,high
-w10,wars,Tulsa race massacre,1921-05-31,1921-06-01,unrest,,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/tulsa-race-riot/,TRUE,Cynthia Gibas,2026-12-16,high
-w11,wars,World War II (U.S.),1941-12-08,1945-09-02,war,,,,"Declaration against Japan to the signed surrender. Hostilities formally ceased Dec 31, 1946.",crs-rs21405,World War II,TRUE,Cynthia Gibas,2026-12-16,high
-w12,wars,Cold War,1947-03-12,1991-12-25,war,,,,"Context band. From the Truman Doctrine speech to a joint session of Congress (Mar 12, 1947) to Gorbachev's resignation, which completed the formal dissolution of the Soviet Union (Dec 25, 1991).",osh-milestones,https://history.state.gov/milestones/1945-1952/truman-doctrine; https://history.state.gov/countries/russia,TRUE,Cynthia Gibas,2026-12-17,high
-w13,wars,Korean War,1950-06-27,1953-07-27,war,,,,Start of the regulation war period to the Panmunjom armistice. No declaration of war or peace treaty.,crs-rs21405,Korean Conflict,TRUE,Cynthia Gibas,2026-12-16,high
-w14,wars,Vietnam War (U.S.),1964-08-10,1973-01-27,war,,,,Gulf of Tonkin Resolution to the Paris peace agreement.,crs-rs21405,Vietnam Era,TRUE,Cynthia Gibas,2026-12-16,high
-w15,wars,Gulf War,1990-08-02,1991-04-11,war,,,,"Iraqi invasion of Kuwait to the cease-fire taking effect (combat halted Feb 28, 1991).",crs-rs21405,Persian Gulf War,TRUE,Cynthia Gibas,2026-12-16,high
-w16,wars,Los Angeles uprising,1992-04-29,1992-05-04,unrest,,,,"Began April 29, 1992, minutes after the acquittal of four LAPD officers in the Rodney King beating case; lasted six days.",webster-1992,report subject (civil disorder of April 1992); six-day span per USC finding aid,TRUE,Cynthia Gibas,2026-12-17,high
-w17,wars,War in Afghanistan,2001-10-07,2021-09-30,war,,,,"Operation Enduring Freedom began Oct 7, 2001; its successor, Freedom's Sentinel, was terminated Sept 30, 2021 (final U.S. withdrawal Aug 30, 2021).",crs-rs21405,Afghanistan,TRUE,Cynthia Gibas,2026-12-16,high
-w18,wars,Iraq War,2003-03-19,2011-12-15,war,,,,"Operation Iraqi Freedom announced Mar 19, 2003, to the official end of the war, Dec 15, 2011.",crs-rs21405,Iraq,TRUE,Cynthia Gibas,2026-12-16,high
-w19,wars,January 6 Capitol attack,2021-01-06,,unrest,,,,Attack on the U.S. Capitol during the joint session of Congress counting the 2020 electoral votes.,house-j6-2022,report title and summary,TRUE,Cynthia Gibas,2026-12-17,high
-w20,wars,War of 1812,1812-06-18,1814-12-24,war,,,,"Declaration of war against Britain to the signing of the Treaty of Ghent. The Senate ratified the treaty in February 1815; the Battle of New Orleans (Jan 8, 1815) came after the signing.",cmh-30-21,"pp. 128, 155",TRUE,Cynthia Gibas,2026-12-16,high
-w21,wars,First Seminole War,1817-12-26,1818-05,war,,,,"From news of the attack reaching Washington (Dec 26, 1817) to Jackson's return to Nashville late in May 1818 after invading Spanish Florida. End at month precision.",cmh-30-21,pp. 162-163,TRUE,Cynthia Gibas,2026-12-17,medium
-w21b,wars,Second Seminole War,1835-12-28,1842-08,war,,,,"From the Dade ambush and the attack near Fort King (Dec 28, 1835) to the war's official end in August 1842; scattered bands held out in the Everglades.",cmh-30-21,pp. 168-172,TRUE,Cynthia Gibas,2026-12-17,high
-w21c,wars,Third Seminole War,1855-12-20,1858-05,war,,,,"Also called the Billy Bowlegs War. From the attack on Lt. Hartsuff's survey party (Dec 20, 1855) to the 'spring of 1858'. End at month precision.",covington-1966,"pp. 45, 49",TRUE,Cynthia Gibas,2026-12-17,medium
-w22,wars,Nat Turner's rebellion,1831-08-21,,unrest,,,,"Revolt against enslavement in Southampton County, Virginia; suppressed within about 48 hours.",zinn-ed,https://www.zinnedproject.org/news/tdih/nat-turner-launches-rebellion/,TRUE,Cynthia Gibas,2026-12-17,high
-w23,wars,Indian removal (Trail of Tears),1830-05-28,1839,war,,,,"From Jackson's signing of the Indian Removal Act (May 28, 1830) to the forced removal of the Cherokees west in the fall and winter of 1838-1839 (the Trail of Tears). Removals of some other nations continued into the 1840s.",loc-removal,https://guides.loc.gov/indian-removal-act,TRUE,Cynthia Gibas,2026-12-17,high
-w24,wars,Mexican-American War,1846-04-25,1848-02-02,war,,,,"Attack on Capt. Seth Thornton's detachment, cited by Polk in declaring that a state of war existed, to the signing of the Treaty of Guadalupe Hidalgo (Senate ratification Mar 10, 1848).",cmh-30-21,"pp. 180, 192",TRUE,Cynthia Gibas,2026-12-16,high
-r01,crises,NBER recession,1857-06,1858-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r02,crises,NBER recession,1860-10,1861-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r03,crises,NBER recession,1865-04,1867-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r04,crises,NBER recession,1869-06,1870-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r05,crises,NBER recession,1873-10,1879-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r06,crises,NBER recession,1882-03,1885-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r07,crises,NBER recession,1887-03,1888-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r08,crises,NBER recession,1890-07,1891-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r09,crises,NBER recession,1893-01,1894-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r10,crises,NBER recession,1895-12,1897-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r11,crises,NBER recession,1899-06,1900-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r12,crises,NBER recession,1902-09,1904-08,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r13,crises,NBER recession,1907-05,1908-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r14,crises,NBER recession,1910-01,1912-01,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r15,crises,NBER recession,1913-01,1914-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r16,crises,NBER recession,1918-08,1919-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r17,crises,NBER recession,1920-01,1921-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r18,crises,NBER recession,1923-05,1924-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r19,crises,NBER recession,1926-10,1927-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r20,crises,NBER recession,1929-08,1933-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r21,crises,NBER recession,1937-05,1938-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r22,crises,NBER recession,1945-02,1945-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r23,crises,NBER recession,1948-11,1949-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r24,crises,NBER recession,1953-07,1954-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r25,crises,NBER recession,1957-08,1958-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r26,crises,NBER recession,1960-04,1961-02,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r27,crises,NBER recession,1969-12,1970-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r28,crises,NBER recession,1973-11,1975-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r29,crises,NBER recession,1980-01,1980-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r30,crises,NBER recession,1981-07,1982-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r31,crises,NBER recession,1990-07,1991-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r32,crises,NBER recession,2001-03,2001-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r33,crises,NBER recession,2007-12,2009-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-r34,crises,NBER recession,2020-02,2020-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,transcribed,,,high
-f01,crises,Panic of 1857,1857-08-24,,panic,,,,Ohio Life Insurance and Trust failure,unsourced,,FALSE,,,high
-f02,crises,Panic of 1873,1873-09-18,,panic,,,,Jay Cooke & Co.; 'Long Depression',unsourced,,FALSE,,,high
-f03,crises,Panic of 1884,1884-05,,panic,,,,,unsourced,,FALSE,,,high
-f04,crises,Panic of 1893,1893-05-05,,panic,,,,,unsourced,,FALSE,,,high
-f05,crises,Panic of 1907,1907-10,,panic,,,,Led to Federal Reserve Act 1913,unsourced,,FALSE,,,high
-f06,crises,Exchange closure 1914,1914-07-31,1914-12-12,panic,,,,NYSE closed at WWI outbreak,unsourced,,FALSE,,,high
-f07,crises,Stock market crash,1929-10-24,1929-10-29,panic,,,,,unsourced,,FALSE,,,high
-f08,crises,Banking crises,1930-11,1933-03,panic,,,,Bank holiday March 1933,unsourced,,FALSE,,,high
-f09,crises,1970s stagflation / oil shocks,1973-10,1981,panic,,,,,unsourced,,FALSE,,,medium
-f10,crises,Black Monday,1987-10-19,,panic,,,,,unsourced,,FALSE,,,high
-f11,crises,Savings and loan crisis,1986,1995,panic,,,,,unsourced,,FALSE,,,medium
-f12,crises,Dot-com bust,2000-03,2002-10,panic,,,,,unsourced,,FALSE,,,high
-f13,crises,Global financial crisis,2007-08,2009-06,panic,,,,Lehman Brothers Sept 2008,unsourced,,FALSE,,,high
-f14,crises,COVID-19 market crash,2020-02-20,2020-03-23,panic,,,,,unsourced,,FALSE,,,high
-f15,crises,Regional bank failures (SVB),2023-03-10,2023-05-01,panic,,,,,unsourced,,FALSE,,,high
-f16,crises,Panic of 1819,1819,,panic,,,,,unsourced,,FALSE,,,high
-f17,crises,Panic of 1837,1837-05-10,,panic,,,,,unsourced,,FALSE,,,high
-m_agref,movements,Agricultural reform movement,1831,1862,movement,,s1862usda;s1862morrill;s1839pat,land-grant,"Ron, Grassroots Leviathan: a mass, state-building movement of northern farmers, editors, and rural businessmen. Starts with the 1830s-40s rise of a popular farm press (Genesee Farmer, 1831) and the revival of state-funded agricultural societies; the earlier fairs and the 1819 journals were the patrician precursor. Ends with the 1862 USDA and Morrill Acts.",ron-2020,"ch. 2, pp. 44-46, 49",TRUE,Cynthia Gibas,2026-12-15,high
-m_agref_2,movements,United States Agricultural Society founded,1852,,milestone,m_agref,,land-grant,"National lobby for a federal agricultural department. Still active in January 1862, when its president, W. B. Hubbard, urged farmers to keep petitioning Congress for a Secretary of Agriculture in the Cabinet (True 1937, p. 40). Founding year unverified.",unsourced,,FALSE,,,medium
-m_abol,movements,Abolition,1831,1865,movement,,,,,unsourced,,FALSE,,,high
-m_abol_1,movements,The Liberator first published,1831-01-01,,milestone,m_abol,,,,unsourced,,FALSE,,,high
-m_abol_2,movements,American Anti-Slavery Society,1833-12,,milestone,m_abol,,,,unsourced,,FALSE,,,high
-m_temp,movements,Temperance & Prohibition,1826,1933,movement,,,,,unsourced,,FALSE,,,medium
-m_temp_1,movements,WCTU founded,1874,,milestone,m_temp,,,,unsourced,,FALSE,,,high
-m_temp_2,movements,Anti-Saloon League,1893,,milestone,m_temp,,,,unsourced,,FALSE,,,high
-m_temp_3,movements,18th Amendment in force,1920-01-17,,milestone,m_temp,,,,unsourced,,FALSE,,,high
-m_temp_4,movements,Repeal (21st Amendment),1933-12-05,,milestone,m_temp,,,,unsourced,,FALSE,,,high
-m_sanit,movements,Sanitary reform movement,1842,1910,movement,,s1878quar;s1879nbh,public-health;environment,Largely municipal and state actors; made clean water and sewerage a public rather than private responsibility,unsourced,,FALSE,,,medium
-m_sanit_1,movements,Croton Aqueduct opens (NYC),1842-07-04,,milestone,m_sanit,,public-health;environment,,unsourced,,FALSE,,,high
-m_sanit_3,movements,Central Park Greensward plan,1858,,milestone,m_sanit,,public-health;environment,Olmsted and Vaux,unsourced,,FALSE,,,high
-m_sanit_4,movements,U.S. Sanitary Commission,1861-06-18,,milestone,m_sanit,,public-health;environment,Olmsted executive secretary 1861-63; dissolved 1866,unsourced,,FALSE,,,high
-m_sanit_5,movements,NY Metropolitan Board of Health,1866-02,,milestone,m_sanit,,public-health;environment,,unsourced,,FALSE,,,high
-m_sanit_6,movements,Massachusetts State Board of Health,1869,,milestone,m_sanit,,public-health;environment,First effective state board,unsourced,,FALSE,,,high
-m_sanit_7,movements,Waring's Memphis sewer system,1880,,milestone,m_sanit,,public-health;environment,After the 1878-79 yellow fever epidemics,unsourced,,FALSE,,,medium
-m_sanit_8,movements,Lawrence Experiment Station,1887,,milestone,m_sanit,,public-health;environment,State board + MIT engineers; water filtration science,unsourced,,FALSE,,,high
-m_suff,movements,Women's suffrage,1848,1920,movement,,,,,unsourced,,FALSE,,,high
-m_suff_1,movements,Seneca Falls Convention,1848-07-19,,milestone,m_suff,,,,unsourced,,FALSE,,,high
-m_suff_2,movements,NAWSA formed,1890,,milestone,m_suff,,,,unsourced,,FALSE,,,high
-m_suff_3,movements,19th Amendment ratified,1920-08-18,,milestone,m_suff,,,,unsourced,,FALSE,,,high
-m_labor,movements,Labor movement,1866,,movement,,s1893safety;s1969coal;s1970osh,workplace-safety,,unsourced,,FALSE,,,medium
-m_labor_1,movements,Great Railroad Strike,1877-07,,milestone,m_labor,,workplace-safety,,unsourced,,FALSE,,,high
-m_labor_2,movements,Haymarket affair,1886-05-04,,milestone,m_labor,,workplace-safety,,unsourced,,FALSE,,,high
-m_labor_3,movements,AFL founded,1886-12,,milestone,m_labor,,workplace-safety,,unsourced,,FALSE,,,high
-m_labor_4,movements,Homestead strike,1892-07,,milestone,m_labor,,workplace-safety,,unsourced,,FALSE,,,high
-m_labor_5,movements,Pullman strike,1894-05,,milestone,m_labor,,workplace-safety,,unsourced,,FALSE,,,high
-m_labor_6,movements,Wagner Act,1935-07-05,,milestone,m_labor,,workplace-safety,,unsourced,,FALSE,,,high
-m_agrar,movements,Granger & Populist movements,1867,1896,movement,,s1887ica,land-grant,Railroad-rate regulation drove the Interstate Commerce Act,unsourced,,FALSE,,,medium
-m_agrar_1,movements,National Grange founded,1867,,milestone,m_agrar,,land-grant,,unsourced,,FALSE,,,high
-m_agrar_2,movements,People's Party Omaha Platform,1892-07,,milestone,m_agrar,,land-grant,,unsourced,,FALSE,,,high
-m_prog,movements,Progressive reform & muckraking,1900,1917,movement,,s1906pfda;s1906meat,food-drug;workplace-safety,,unsourced,,FALSE,,,medium
-m_prog_1,movements,The Jungle published,1906-02,,milestone,m_prog,s1906meat;s1906pfda,food-drug;workplace-safety,Moved from tragedies & exposés,unsourced,,FALSE,,,high
-m_vet,movements,Veterans' bonus movement,1924,1936,movement,,,military-medicine,,unsourced,,FALSE,,,medium
-m_vet_1,movements,Bonus Army,1932-07-28,,milestone,m_vet,,military-medicine,,unsourced,,FALSE,,,high
-m_civil,movements,Civil rights movement,1954,1968,movement,,s1965ssa,public-health,Medicare's Title VI leverage desegregated hospitals,unsourced,,FALSE,,,medium
-m_civil_1,movements,Montgomery bus boycott,1955-12,,milestone,m_civil,,public-health,,unsourced,,FALSE,,,high
-m_civil_2,movements,March on Washington,1963-08-28,,milestone,m_civil,,public-health,,unsourced,,FALSE,,,high
-m_civil_3,movements,Watts uprising,1965-08-11,,milestone,m_civil,,public-health,,unsourced,,FALSE,,,high
-m_civil_4,movements,Detroit and Newark uprisings,1967-07,,milestone,m_civil,,public-health,,unsourced,,FALSE,,,high
-m_civil_5,movements,Uprisings after King assassination,1968-04,,milestone,m_civil,,public-health,,unsourced,,FALSE,,,high
-m_anti,movements,Antiwar movement,1965,1973,movement,,,,,unsourced,,FALSE,,,medium
-m_anti_1,movements,Kent State shootings,1970-05-04,,milestone,m_anti,,,,unsourced,,FALSE,,,high
-m_cons,movements,Consumer movement,1965,1980,movement,,s1966mv;s1972cpsa,consumer;transport;food-drug,,unsourced,,FALSE,,,medium
-m_cons_1,movements,Unsafe at Any Speed published,1965-11,,milestone,m_cons,s1966mv,consumer;transport;food-drug,Moved from tragedies & exposés,unsourced,,FALSE,,,high
-m_env,movements,Environmental movement,1962,,movement,,s1970nepa;s1970caa;s1972cwa;s1972fifra,environment,,unsourced,,FALSE,,,medium
-m_env_1,movements,Silent Spring published,1962-09-27,,milestone,m_env,s1972fifra,environment,Moved from tragedies & exposés,unsourced,,FALSE,,,high
-m_env_2,movements,First Earth Day,1970-04-22,,milestone,m_env,,environment,,unsourced,,FALSE,,,high
-m_dis,movements,Disability rights movement,1970,1990,movement,,,public-health,,unsourced,,FALSE,,,medium
-m_dis_1,movements,Section 504 sit-in,1977-04,,milestone,m_dis,,public-health,HEW regulations signed after 25-day occupation,unsourced,,FALSE,,,high
-m_dis_2,movements,Americans with Disabilities Act,1990-07-26,,milestone,m_dis,,public-health,,unsourced,,FALSE,,,high
-m_aids,movements,AIDS activism,1987,1996,movement,,s1992aa;s1992pdufa,public-health;food-drug;research,,unsourced,,FALSE,,,medium
-m_aids_1,movements,ACT UP founded,1987-03,,milestone,m_aids,,public-health;food-drug;research,,unsourced,,FALSE,,,high
-m_aids_2,movements,'Seize Control of the FDA' protest,1988-10-11,,milestone,m_aids,s1992aa,public-health;food-drug;research,,unsourced,,FALSE,,,high
-m_blm,movements,Black Lives Matter,2013,,movement,,,,,unsourced,,FALSE,,,medium
-m_blm_1,movements,George Floyd protests,2020-05,,milestone,m_blm,,,,unsourced,,FALSE,,,high
-s1935sec32,statutes,Section 32 (AAA amendments),1935-08-24,,statute,,d_usda,food-security;land-grant,Customs revenue to buy farm surpluses; legal basis for the 1939 Food Stamp Plan and early school-lunch purchases,unsourced,,FALSE,,,medium
-s1939fsp,statutes,Food Stamp Plan (program),1939-05-16,,program,,d_usda,food-security;land-grant,"Not a statute: USDA program under Section 32, first stamps in Rochester, NY; ended 1943",unsourced,,FALSE,,,medium
-s1946nsla,statutes,National School Lunch Act,1946-06-04,,statute,,d_usda;fns,food-security;public-health,Renamed for Richard B. Russell in 1998,unsourced,,FALSE,,,high
-s1964fsa,statutes,Food Stamp Act,1964-08-31,,statute,,d_usda;fns,food-security;public-health,Permanent food stamp program; renamed SNAP in 2008,unsourced,,FALSE,,,high
-t1957sputnik,tragedies,Sputnik launched,1957-10-04,,crisis,,s1958space;s1958ndea,space-ocean;research;extramural,Soviet satellite; also prompted ARPA and the National Defense Education Act (1958),unsourced,,FALSE,,,high
-m_mededu,movements,Medical education reform,1893,1930,movement,,,public-health;research,Professionalization of American medicine around laboratory science and university-based training,unsourced,,FALSE,,,medium
-m_mededu_1,movements,Johns Hopkins School of Medicine opens,1893-10,,milestone,m_mededu,,public-health;research,"Model for university, laboratory-based medical training",unsourced,,FALSE,,,high
-m_mededu_2,movements,AMA Council on Medical Education,1904,,milestone,m_mededu,,public-health;research,Began rating medical schools,unsourced,,FALSE,,,medium
-s1958ndea,univlaw,National Defense Education Act,1958-09-02,,statute,u_access,d_hhs,extramural;research,Graduate fellowships and student loans via the Office of Education (HEW),unsourced,,FALSE,,,high
-s1965fclaa,statutes,Federal Cigarette Labeling and Advertising Act,1965-07-27,,statute,,ftc,public-health;consumer,First required health warning on cigarette packages,unsourced,,FALSE,,,high
-s1991common,statutes,Common Rule (federal human-subjects policy),1991-06-18,,rule,,phs;nih;nsf,research;public-health,"A regulation, not a statute: shared policy adopted by federal agencies",unsourced,,FALSE,,,medium
-r1850shattuck,reports,Shattuck Report,1850,,report,,,public-health,Report of the Sanitary Commission of Massachusetts; blueprint for state and local boards of health,unsourced,,FALSE,,,high
-r1909country,reports,Report of the Country Life Commission,1909-02,,report,,s1914sl,land-grant;extramural,Roosevelt's commission on rural life; argued for national extension work,unsourced,,FALSE,,,high
-r1910flexner,reports,Flexner Report,1910,,report,,,public-health;research,"Medical Education in the United States and Canada (Carnegie Foundation, Bulletin No. 4). Many schools closed in its wake, including all but two Black medical schools (Howard, Meharry)",unsourced,,FALSE,,,high
-r1912wisc,reports,"McCarthy, The Wisconsin Idea",1912,,book,,,land-grant;research,Charles McCarthy's account of university-state collaboration in Wisconsin under La Follette and Van Hise; McCarthy ran the Legislative Reference Library,unsourced,,FALSE,,,high
-r1914lippmann,reports,"Lippmann, Drift and Mastery",1914,,book,,,research,Argued that democratic self-government must master drift through science and expertise,unsourced,,FALSE,,,high
-r1945ef,reports,"Science, the Endless Frontier",1945-07,,report,,s1950nsf,research;extramural,Vannevar Bush's report to the President; blueprint for federal funding of university research,unsourced,,FALSE,,,high
-r1947steelman,reports,"Steelman Report, Science and Public Policy",1947-08,,report,,s1950nsf,research;extramural,President's Scientific Research Board; recommended NSF and doubling federal research spending,unsourced,,FALSE,,,medium
-r1964smoking,reports,Smoking and Health (Surgeon General),1964-01-11,,report,,s1965fclaa,public-health;consumer,Report of the Advisory Committee to the Surgeon General,unsourced,,FALSE,,,high
-r1979belmont,reports,Belmont Report,1979-04-18,,report,,s1991common,research;public-health,"National Commission for the Protection of Human Subjects, created by the National Research Act (1974)",unsourced,,FALSE,,,high
-r1988nrc,reports,"NRC, Mapping and Sequencing the Human Genome",1988,,report,,,research;data,National Research Council report that shaped the Human Genome Project (1990-2003),unsourced,,FALSE,,,high
-g_personnel,machinery,Who staffs government,,,strand,,,governance,"Civil service: hiring, pay, protection, politics",unsourced,,FALSE,,,
-g_org,machinery,Organization & budget,,,strand,,,governance,How the executive branch is structured and funded,unsourced,,FALSE,,,
-g_proc,machinery,How agencies act,,,strand,,,governance,"Rulemaking, transparency, review; see Mettler, The Submerged State",unsourced,,FALSE,,,
-g1853class,machinery,Classification Act (clerk examinations),1853-03-03,,statute,g_personnel,,governance,Pass examinations for clerks in four classes,unsourced,,FALSE,,,medium
-g1871csc,machinery,Civil Service Commission rider,1871-03-03,,statute,g_personnel,csc,governance,Authorized the president to set rules for admission to the civil service,unsourced,,FALSE,,,medium
-g1883pend,machinery,Pendleton Civil Service Reform Act,1883-01-16,,statute,g_personnel,csc,governance,Competitive examinations; protection from political assessments; Civil Service Commission,unsourced,,FALSE,,,high
-g1920ret,machinery,Civil Service Retirement Act,1920-05-22,,statute,g_personnel,csc,governance,,unsourced,,FALSE,,,high
-g1923class,machinery,Classification Act of 1923,1923-03-04,,statute,g_personnel,csc,governance,Pay by position classification,unsourced,,FALSE,,,high
-g1939hatch,machinery,Hatch Act,1939-08-02,,statute,g_personnel,csc,governance,Limits partisan political activity by federal employees,unsourced,,FALSE,,,high
-g1940ramspeck,machinery,Ramspeck Act,1940-11-26,,statute,g_personnel,csc,governance,Extended the merit system to many more positions,unsourced,,FALSE,,,medium
-g1944vp,machinery,Veterans' Preference Act,1944-06-27,,statute,g_personnel,csc,governance,,unsourced,,FALSE,,,medium
-g1949class,machinery,Classification Act of 1949 (General Schedule),1949-10-28,,statute,g_personnel,csc,governance,,unsourced,,FALSE,,,high
-g1962eo10988,machinery,EO 10988 (federal employee unions),1962-01-17,,eo,g_personnel,csc,governance,Executive order recognizing collective bargaining by federal employee unions,unsourced,,FALSE,,,high
-g1978csra,machinery,Civil Service Reform Act,1978-10-13,,statute,g_personnel,csc;mspb,governance,"Replaced the Civil Service Commission with OPM, MSPB and FLRA; created the Senior Executive Service",unsourced,,FALSE,,,high
-g1993hatch,machinery,Hatch Act Reform Amendments,1993-10-06,,statute,g_personnel,csc,governance,,unsourced,,FALSE,,,medium
-g2020schedf,machinery,EO 13957 creates Schedule F excepted service,2020-10-21,,eo,g_personnel,csc,governance,Executive order; revoked January 2021 (EO 14003),unsourced,,FALSE,,,high
-g2025schedf,machinery,EO 14171 reinstates Schedule F,2025-01-20,,eo,g_personnel,csc,governance,Executive order,unsourced,,FALSE,,,medium
-g1921baa,machinery,Budget and Accounting Act,1921-06-10,,statute,g_org,bob;gao,governance,Created the Bureau of the Budget and the General Accounting Office,unsourced,,FALSE,,,high
-g1939reorg,machinery,Reorganization Act of 1939,1939-04-03,,statute,g_org,bob;d_hhs,governance,Plan No. 1 created the Executive Office of the President and the Federal Security Agency,unsourced,,FALSE,,,high
-g1970rp2,machinery,Reorganization Plan No. 2 (OMB),1970-07-01,,plan,g_org,bob,governance,,unsourced,,FALSE,,,high
-g1974cba,machinery,Congressional Budget and Impoundment Control Act,1974-07-12,,statute,g_org,,governance,Created the congressional budget process and CBO,unsourced,,FALSE,,,high
-g1935fra,machinery,Federal Register Act,1935-07-26,,statute,g_proc,ofr,governance,,unsourced,,FALSE,,,high
-g1946apa,machinery,Administrative Procedure Act,1946-06-11,,statute,g_proc,,governance,Notice-and-comment rulemaking; judicial review of agency action,unsourced,,FALSE,,,high
-g1966foia,machinery,Freedom of Information Act,1966-07-04,,statute,g_proc,,governance,,unsourced,,FALSE,,,high
-g1972faca,machinery,Federal Advisory Committee Act,1972-10-06,,statute,g_proc,,governance,,unsourced,,FALSE,,,high
-g1980pra,machinery,Paperwork Reduction Act (creates OIRA),1980-12-11,,statute,g_proc,oira,governance,,unsourced,,FALSE,,,high
-g1981eo12291,machinery,EO 12291 (OIRA regulatory review),1981-02-17,,eo,g_proc,oira,governance,Cost-benefit review of major rules by OMB,unsourced,,FALSE,,,high
-g1993eo12866,machinery,EO 12866 (regulatory planning and review),1993-09-30,,eo,g_proc,oira,governance,,unsourced,,FALSE,,,high
-g1996cra,machinery,Congressional Review Act,1996-03-29,,statute,g_proc,,governance,Expedited procedure for Congress to disapprove agency rules,unsourced,,FALSE,,,high
-g2019evid,machinery,Foundations for Evidence-Based Policymaking Act,2019-01-14,,statute,g_proc,,governance,"Agency evaluation plans, open data, chief data officers",unsourced,,FALSE,,,high
-g2024loper,machinery,Loper Bright v. Raimondo (Chevron overruled),2024-06-28,,court,g_proc,,governance,Supreme Court decision ending Chevron deference to agency interpretations,unsourced,,FALSE,,,high
-t1881garfield,tragedies,Garfield assassinated by a disappointed office-seeker,1881-07-02,,disaster,,g1883pend,governance,"Shot July 2, died September 19, 1881",unsourced,,FALSE,,,high
-m_csr,movements,Civil service reform movement,1865,1920,movement,,g1883pend,governance,,unsourced,,FALSE,,,medium
-m_csr_1,movements,Jenckes civil service bill,1865-12,,milestone,m_csr,,governance,Rep. Thomas Jenckes's early merit-system bills,unsourced,,FALSE,,,medium
-m_csr_2,movements,NY Civil Service Reform Association,1877,,milestone,m_csr,,governance,,unsourced,,FALSE,,,medium
-m_csr_3,movements,National Civil Service Reform League,1881-08,,milestone,m_csr,,governance,,unsourced,,FALSE,,,high
-r1937brownlow,reports,Brownlow Committee report,1937-01,,report,,g1939reorg,governance,President's Committee on Administrative Management: 'The President needs help',unsourced,,FALSE,,,high
-r1949hoover,reports,First Hoover Commission,1949,,report,,,governance,Commission on Organization of the Executive Branch,unsourced,,FALSE,,,high
-r1955hoover,reports,Second Hoover Commission,1955,,report,,,governance,,unsourced,,FALSE,,,high
-r2011mettler,reports,"Mettler, The Submerged State",2011,,book,,,governance,How tax expenditures and policies delivered through private actors obscure government's role from citizens,unsourced,,FALSE,,,high
-dom_pop,datasets,Population & vital statistics,,,domain,,,data,,unsourced,,FALSE,,,
-dom_health,datasets,Health surveys & surveillance,,,domain,,,data;public-health,,unsourced,,FALSE,,,
-dom_sci,datasets,Science & genomics,,,domain,,,data;research,,unsourced,,FALSE,,,
-dom_env,datasets,Earth & environment,,,domain,,,data;environment;space-ocean,,unsourced,,FALSE,,,
-dom_econ,datasets,"Economy, agriculture & food",,,domain,,,data;land-grant;food-security,,unsourced,,FALSE,,,
-dom_edu,datasets,Education,,,domain,,,data;research,,unsourced,,FALSE,,,
-ds_census,datasets,Decennial census,1790,,dataset,dom_pop,census,data,Constitutionally mandated count every ten years,unsourced,,FALSE,,,high
-ds_census_1,datasets,Every person named on schedules,1850,,milestone,ds_census,,data,,unsourced,,FALSE,,,high
-ds_census_2,datasets,Punch-card tabulation (Hollerith),1890,,milestone,ds_census,,data,,unsourced,,FALSE,,,high
-ds_census_3,datasets,Sampling introduced,1940,,milestone,ds_census,,data,,unsourced,,FALSE,,,high
-ds_longform,datasets,Census long form (sample questions),1940,2000,dataset,dom_pop,census,data,Ended after 2000; replaced by the American Community Survey,unsourced,,FALSE,,,medium
-ds_acs,datasets,American Community Survey,2005,,dataset,dom_pop,census,data,Continuous successor to the long form,unsourced,,FALSE,,,high
-ds_dra,datasets,Death Registration Area,1900,1933,dataset,dom_pop,census,data;public-health,Ended by design when all states qualified (1933),unsourced,,FALSE,,,high
-ds_bra,datasets,Birth Registration Area,1915,1933,dataset,dom_pop,census,data;public-health,Ended by design when all states qualified (1933),unsourced,,FALSE,,,high
-ds_nvss,datasets,National vital statistics,1933,,dataset,dom_pop,census;nchs,data;public-health,National births and deaths; at NCHS from 1960,unsourced,,FALSE,,,medium
-ds_cps,datasets,Current Population Survey,1940,,dataset,dom_pop,census;bls,data;workplace-safety,Began as the WPA's Monthly Report on the Labor Force,unsourced,,FALSE,,,high
-ds_notif,datasets,Notifiable disease reporting,1878,,dataset,dom_health,phs;cdc,data;public-health,Weekly reports authorized by the 1878 Quarantine Act,unsourced,,FALSE,,,medium
-ds_notif_1,datasets,Morbidity and Mortality Weekly Report,1952,,milestone,ds_notif,,data;public-health,,unsourced,,FALSE,,,medium
-ds_nhis,datasets,National Health Interview Survey,1957,,dataset,dom_health,nchs,data;public-health,Authorized by the National Health Survey Act (1956),unsourced,,FALSE,,,high
-ds_nhes,datasets,National Health Examination Survey,1959,1970,dataset,dom_health,nchs,data;public-health,Ended by design; succeeded by NHANES,unsourced,,FALSE,,,high
-ds_nhanes,datasets,NHANES,1971,,dataset,dom_health,nchs,data;public-health;food-security,National Health and Nutrition Examination Survey,unsourced,,FALSE,,,high
-ds_nhanes_1,datasets,Becomes continuous,1999,,milestone,ds_nhanes,,data;public-health;food-security,,unsourced,,FALSE,,,high
-ds_seer,datasets,SEER cancer registries,1973,,dataset,dom_health,nci,data;public-health;research,"Surveillance, Epidemiology, and End Results",unsourced,,FALSE,,,high
-ds_brfss,datasets,BRFSS,1984,,dataset,dom_health,cdc,data;public-health,Behavioral Risk Factor Surveillance System,unsourced,,FALSE,,,high
-ds_prams,datasets,PRAMS,1987,,dataset,dom_health,cdc,data;public-health,Pregnancy Risk Assessment Monitoring System,unsourced,,FALSE,,,high
-ds_wonder,datasets,CDC WONDER,1989,,dataset,dom_health,cdc,data;public-health,Wide-ranging Online Data for Epidemiologic Research; start date uncertain,unsourced,,FALSE,,,low
-ds_vaers,datasets,VAERS,1990,,dataset,dom_health,cdc;fda,data;public-health;food-drug,"Vaccine Adverse Event Reporting System, under the 1986 Vaccine Injury Act",unsourced,,FALSE,,,high
-ds_yrbss,datasets,Youth Risk Behavior Survey,1991,,dataset,dom_health,cdc,data;public-health,,unsourced,,FALSE,,,high
-ds_foodnet,datasets,FoodNet,1996,,dataset,dom_health,cdc;fsis;fda,data;public-health;food-drug,Foodborne Diseases Active Surveillance Network,unsourced,,FALSE,,,high
-ds_medline,datasets,Index Medicus to PubMed,1879,,dataset,dom_sci,nlm,data;research,Biomedical literature index,unsourced,,FALSE,,,high
-ds_medline_1,datasets,MEDLARS,1964,,milestone,ds_medline,,data;research,,unsourced,,FALSE,,,high
-ds_medline_2,datasets,MEDLINE online,1971,,milestone,ds_medline,,data;research,,unsourced,,FALSE,,,high
-ds_medline_3,datasets,PubMed,1996,,milestone,ds_medline,,data;research,,unsourced,,FALSE,,,high
-ds_pdb,datasets,Protein Data Bank,1971,,dataset,dom_sci,d_doe;nsf,data;research,Founded at Brookhaven National Laboratory,unsourced,,FALSE,,,high
-ds_pdb_1,datasets,RCSB assumes management,1998,,milestone,ds_pdb,,data;research,,unsourced,,FALSE,,,medium
-ds_genbank,datasets,GenBank,1982,,dataset,dom_sci,ncbi;d_doe,data;research,Began at Los Alamos National Laboratory,unsourced,,FALSE,,,high
-ds_genbank_1,datasets,Moves to NCBI,1992,,milestone,ds_genbank,,data;research,,unsourced,,FALSE,,,high
-ds_hgp,datasets,Human Genome Project,1990,2003,dataset,dom_sci,nhgri;d_doe,data;research;extramural,Ended by design on completion,unsourced,,FALSE,,,high
-ds_hgp_1,datasets,Bermuda Principles (rapid data release),1996,,milestone,ds_hgp,,data;research;extramural,,unsourced,,FALSE,,,high
-ds_hgp_2,datasets,Working draft published,2001-02,,milestone,ds_hgp,,data;research;extramural,,unsourced,,FALSE,,,high
-ds_hgp_3,datasets,Completion announced,2003-04,,milestone,ds_hgp,,data;research;extramural,,unsourced,,FALSE,,,high
-ds_weather,datasets,National weather observations,1870,,dataset,dom_env,weather,data;space-ocean,,unsourced,,FALSE,,,high
-ds_weather_1,datasets,Cooperative Observer Program,1890,,milestone,ds_weather,,data;space-ocean,,unsourced,,FALSE,,,medium
-ds_keeling,datasets,Mauna Loa CO2 record,1958,,dataset,dom_env,weather,data;environment,Begun by C. D. Keeling (Scripps); continued with NOAA,unsourced,,FALSE,,,high
-ds_landsat,datasets,Landsat,1972,,dataset,dom_env,nasa;usgs,data;environment;space-ocean,Earth-observing satellites,unsourced,,FALSE,,,high
-ds_landsat_1,datasets,Archive made free,2008,,milestone,ds_landsat,,data;environment;space-ocean,,unsourced,,FALSE,,,high
-ds_tri,datasets,Toxics Release Inventory,1987,,dataset,dom_env,epa,data;environment,Required by EPCRA (1986),unsourced,,FALSE,,,high
-ds_bdd,datasets,NOAA billion-dollar disasters database,1980,,dataset,dom_env,weather,data;environment,Covers events from 1980; status after 2024 not recorded here,unsourced,,FALSE,,,medium
-ds_ghgrp,datasets,Greenhouse Gas Reporting Program,2010,,dataset,dom_env,epa,data;environment,Status after 2024 not recorded here,unsourced,,FALSE,,,high
-ds_crop,datasets,USDA crop reports,1863,,dataset,dom_econ,d_usda,data;land-grant,,unsourced,,FALSE,,,medium
-ds_agcensus,datasets,Census of Agriculture,1840,,dataset,dom_econ,census;d_usda,data;land-grant,,unsourced,,FALSE,,,high
-ds_agcensus_1,datasets,Transferred to USDA,1997,,milestone,ds_agcensus,,data;land-grant,,unsourced,,FALSE,,,high
-ds_cpi,datasets,Consumer Price Index,1919,,dataset,dom_econ,bls,data,"First published 1919, with data from 1913",unsourced,,FALSE,,,medium
-ds_foodsec,datasets,Household food security reports,1995,,dataset,dom_econ,d_usda,data;food-security,Status after 2024 not recorded here,unsourced,,FALSE,,,high
-ds_naep,datasets,NAEP,1969,,dataset,dom_edu,d_hhs;d_ed,data,National Assessment of Educational Progress,unsourced,,FALSE,,,medium
-ds_digest,datasets,Digest of Education Statistics,1962,,dataset,dom_edu,d_hhs;d_ed,data,,unsourced,,FALSE,,,high
-s1956nhsa,statutes,National Health Survey Act,1956-07-03,,statute,,phs;nchs,data;public-health,Authorized continuing national health surveys,unsourced,,FALSE,,,high
-t1889flu,pandemics,Russian flu pandemic,1889-12,1890-03,pandemic,,,public-health,,unsourced,,FALSE,,,medium
-t1916polio,pandemics,Polio epidemic (Northeast),1916-06,1916-11,epidemic,,,public-health,New York City at its center,unsourced,,FALSE,,,high
-t1957flu,pandemics,Asian flu pandemic (H2N2),1957-09,1958-03,pandemic,,,public-health,,unsourced,,FALSE,,,high
-t1968flu,pandemics,Hong Kong flu pandemic (H3N2),1968-09,1969-03,pandemic,,,public-health,,unsourced,,FALSE,,,high
-t2009flu,pandemics,H1N1 influenza pandemic,2009-04,2010-08,pandemic,,,public-health,WHO pandemic declaration June 2009 to August 2010,unsourced,,FALSE,,,high
-t2016zika,pandemics,Zika virus,2015,2016,epidemic,,,public-health;international,,unsourced,,FALSE,,,high
-t2022mpox,pandemics,Mpox outbreak,2022-05,2023-05,epidemic,,,public-health,U.S. public health emergency August 2022 to January 2023,unsourced,,FALSE,,,medium
-e1800water,pandemics,Waterhouse introduces vaccination in the U.S.,1800,,landmark,,,public-health,"Benjamin Waterhouse, Boston",unsourced,,FALSE,,,high
-e1949pox,pandemics,Last smallpox case in the U.S.,1949,,landmark,,,public-health,Texas outbreak,unsourced,,FALSE,,,high
-e1967pox,pandemics,Intensified Smallpox Eradication Programme,1967-01,1980-05-08,campaign,,,public-health;international,"WHO program, led by D. A. Henderson, with CDC support; WHO had resolved on eradication in 1959",unsourced,,FALSE,,,high
-e1971pox,pandemics,U.S. ends routine smallpox vaccination,1971,,landmark,,,public-health,Public Health Service recommendation,unsourced,,FALSE,,,medium
-e1977pox,pandemics,Last natural smallpox case (Somalia),1977-10,,landmark,,,public-health;international,Ali Maow Maalin,unsourced,,FALSE,,,high
-e1980pox,pandemics,WHO declares smallpox eradicated,1980-05-08,,landmark,,,public-health;international,,unsourced,,FALSE,,,high
-e1938nfip,pandemics,National Foundation for Infantile Paralysis founded,1938-01-03,,landmark,,,public-health;research,Later the March of Dimes; funded Salk's and Sabin's work,unsourced,,FALSE,,,high
-e1954salk,pandemics,Salk vaccine field trial (Francis),1954-04,1955-04-12,campaign,,,public-health;research,"Largest public health experiment of its time; results announced April 12, 1955",unsourced,,FALSE,,,high
-e1961sabin,pandemics,Sabin oral polio vaccine licensed,1961-08,,landmark,,,public-health,Types licensed 1961-1962,unsourced,,FALSE,,,medium
-e1979polio,pandemics,Last wild polio case in the U.S.,1979,,landmark,,,public-health,,unsourced,,FALSE,,,high
-e1988gpei,pandemics,Global Polio Eradication Initiative,1988-05,,campaign,,,public-health;international,"WHO, Rotary, CDC, UNICEF; ongoing",unsourced,,FALSE,,,high
-e1994polio,pandemics,Americas certified polio-free,1994-09,,landmark,,,public-health;international,,unsourced,,FALSE,,,high
-e1963measles,pandemics,Measles vaccine licensed,1963-03,,landmark,,,public-health,,unsourced,,FALSE,,,high
-e2000measles,pandemics,Measles declared eliminated in the U.S.,2000,,landmark,,,public-health,No continuous endemic transmission for 12 months,unsourced,,FALSE,,,high
-e1901gorgas,pandemics,"Gorgas yellow fever campaigns (Havana, Panama)",1901-02,1906,campaign,,,public-health;military-medicine,Mosquito control after the Reed Board's findings,unsourced,,FALSE,,,high
-e1909hook,pandemics,Rockefeller Sanitary Commission (hookworm),1909-10,1914-12,campaign,,,public-health,"Southern states, with state boards of health",unsourced,,FALSE,,,high
-e1917btb,pandemics,Bovine tuberculosis eradication program,1917,,campaign,,,public-health;land-grant;food-drug,"USDA Bureau of Animal Industry, with the states",unsourced,,FALSE,,,high
-e1947malaria,pandemics,National Malaria Eradication Program,1947-07,1951,campaign,,,public-health,CDC; the United States was considered malaria-free by about 1951,unsourced,,FALSE,,,high
-e1955malaria,pandemics,WHO Global Malaria Eradication Programme,1955,1969,campaign,,,public-health;international,Abandoned as a goal in 1969,unsourced,,FALSE,,,high
-e1986guinea,pandemics,Guinea worm eradication campaign,1986,,campaign,,,public-health;international,Carter Center with CDC and WHO; ongoing,unsourced,,FALSE,,,high
-e2011rinder,pandemics,Rinderpest declared eradicated,2011-06,,landmark,,,public-health;international;land-grant,Second disease ever eradicated; an animal disease,unsourced,,FALSE,,,high
-u_landgrant,univlaw,Land-grant system,,,strand,,,land-grant;extramural,"1862, 1890 and 1994 institutions and their funding acts",unsourced,,FALSE,,,
-u_grantcoll,univlaw,Grant-college programs,,,strand,,,land-grant;extramural,Programs modeled on the land-grant idea,unsourced,,FALSE,,,
-u_access,univlaw,Students & access,,,strand,,,research;extramural,Federal investment in students,unsourced,,FALSE,,,
-u_research,univlaw,Research capacity,,,strand,,,research;extramural,Federal investment in university research,unsourced,,FALSE,,,
-u1935bj,univlaw,Bankhead-Jones Act,1935-06-29,,statute,u_landgrant,oes;ext,land-grant;extramural,Added funding for land-grant research and teaching,unsourced,,FALSE,,,medium
-u1962ms,univlaw,McIntire-Stennis Act,1962-10-10,,statute,u_landgrant,oes,land-grant;extramural,Cooperative forestry research at state forestry schools,unsourced,,FALSE,,,medium
-u1972terr,univlaw,Land-grant status for Guam and the Virgin Islands,1972-06-23,,statute,u_landgrant,oes,land-grant,Education Amendments of 1972; D.C. and other territories also gained status around this period. Check dates,unsourced,,FALSE,,,low
-u1977ea,univlaw,Evans-Allen research funding (1890 institutions),1977-09-29,,statute,u_landgrant,oes,land-grant;extramural,"Food and Agriculture Act of 1977, sec. 1445; research funds for the 1890 institutions",unsourced,,FALSE,,,medium
-u1994eq,univlaw,Equity in Educational Land-Grant Status Act,1994-10-20,,statute,u_landgrant,oes;d_usda,land-grant;extramural,Land-grant status for 29 tribal colleges (36 today); part of the Improving America's Schools Act,usda-1994-pr,"Press release, para. 1",TRUE,Claude (web source),2026-12-15,high
-u1966sea,univlaw,National Sea Grant College and Program Act,1966-10-15,,statute,u_grantcoll,nsf;weather,land-grant;extramural;space-ocean,Began under NSF; moved to NOAA in 1970,unsourced,,FALSE,,,high
-u1980urban,univlaw,Urban Grant University Program,1980-10-03,,statute,u_grantcoll,d_ed,extramural,"Education Amendments of 1980, Title XI; appropriations authorized for FY1981-1985, program later rewritten; little evidence it was substantially funded",pl-96-374,Title XI,TRUE,Claude (web source),2026-12-15,medium
-u1988space,univlaw,National Space Grant College and Fellowship Program,1988,,statute,u_grantcoll,nasa,extramural;space-ocean,Authorized in NASA's FY1988 authorization; check whether enactment was 1987 or 1988,unsourced,,FALSE,,,low
-u2003sun,univlaw,Sun Grant Research Initiative Act,2003,,statute,u_grantcoll,oes,land-grant;extramural,"Bioenergy research through land-grant regional centers; reauthorized in the 2008, 2014 and 2018 farm bills",sungrant-auth,Sec. 778 short title,transcribed,,,medium
-u1944gi,univlaw,Servicemen's Readjustment Act (GI Bill),1944-06-22,,statute,u_access,va,research;extramural,Tuition and stipends for veterans,unsourced,,FALSE,,,high
-u1965hea,univlaw,Higher Education Act,1965-11-08,,statute,u_access,d_hhs;d_ed,research,,unsourced,,FALSE,,,high
-u1972pell,univlaw,Basic Educational Opportunity Grants (later Pell Grants),1972-06-23,,statute,u_access,d_hhs;d_ed,research,"Education Amendments of 1972, which also enacted Title IX",unsourced,,FALSE,,,high
-u1978tcc,univlaw,Tribally Controlled Community College Assistance Act,1978-10-17,,statute,u_access,d_int,research,,unsourced,,FALSE,,,medium
-u1979epscor,univlaw,NSF EPSCoR,1979,,program,u_research,nsf,research;extramural,Steers research funding to states that receive little of it,unsourced,,FALSE,,,medium
-u2024engines,univlaw,NSF Regional Innovation Engines: first awards,2024-01-29,,program,u_research,nsf,research;extramural,Ten engines; NSF called it the broadest place-based S&T investment since the Morrill Act,nsf-engines,Cohort 1 announcement,TRUE,Claude (web source),2026-12-15,high
+id,track,label,start,end,kind,parent,links,tags,note,source_id,locator,law_cite,verified,verified_by,verified_on,confidence
+s1852steam,statutes,Steamboat Act,1852-08-30,,statute,,steam,transport,Licensed engineers and pilots; boiler inspection,unsourced,,,FALSE,,,high
+s1862usda,statutes,Act establishing USDA,1862-05-15,,statute,,d_usda,land-grant,"Originated as H.R. 122, an Agricultural and Statistical Bureau, introduced Jan 7, 1862 by Owen Lovejoy (IL), chair of the House Committee on Agriculture. Reported Feb 11, 1862 as H.R. 269, a compromise: a separate department headed by a presidentially appointed commissioner, not a cabinet secretary. Committee member Calvert, backed by the U.S. Agricultural Society, shaped it. In the Senate, Wright's substitute (four bureaus) was rejected Apr 22; Foster (CT) proposed instead a bureau inside Interior. Passed May 13, 1862; signed by Lincoln May 15, 1862.",true-1937,p. 40,12 Stat. 387,TRUE,Cynthia Gibas,2026-12-15,high
+s1889usda,statutes,Act making USDA an executive department,1889-02-09,,statute,,d_usda,land-grant,Raised the Department of Agriculture to Cabinet rank under a Secretary of Agriculture.,nara-guide,"RG 16, secs. 16.1, 16.3",25 Stat. 659,TRUE,Cynthia Gibas,2026-12-17,high
+s1862morrill,univlaw,Morrill Land-Grant Act,1862-07-02,,statute,u_landgrant,d_usda;oes,land-grant;extramural,,unsourced,,,FALSE,,,high
+s1863nas,statutes,NAS charter,1863-03-03,,statute,,nas,research,,unsourced,,,FALSE,,,high
+s1870weather,statutes,Joint resolution on storm warnings,1870-02-09,,statute,,weather,space-ocean,"NARA describes it as an act establishing regular weather reporting stations, assigned to the Signal Corps by War Department General Order 29 (Mar 15, 1870).",nara-guide,"RG 27, secs. 27.1, 27.4",16 Stat. 369,TRUE,Cynthia Gibas,2026-12-17,high
+s1878quar,statutes,National Quarantine Act,1878-04-29,,statute,,phs,public-health,,unsourced,,,FALSE,,,high
+s1879nbh,statutes,National Board of Health Act,1879-03-03,,statute,,nbh,public-health,,unsourced,,,FALSE,,,high
+s1884bai,statutes,Act creating Bureau of Animal Industry,1884-05-29,,statute,,bai,food-drug,,nara-guide,"RG 17, sec. 17.1",23 Stat. 31,TRUE,Cynthia Gibas,2026-12-17,high
+s1887hatch,univlaw,Hatch Act (experiment stations),1887-03-02,,statute,u_landgrant,oes,land-grant;research;extramural,,nara-guide,"RG 164, sec. 164.2",24 Stat. 440,TRUE,Cynthia Gibas,2026-12-17,high
+s1887ica,statutes,Interstate Commerce Act,1887-02-04,,statute,,icc,transport,,unsourced,,,FALSE,,,high
+s1890morrill,univlaw,Second Morrill Act,1890-08-30,,statute,u_landgrant,d_usda,land-grant;extramural,Created 1890 institutions under a 'separate but equal' provision,unsourced,,,FALSE,,,high
+s1890weather,statutes,Weather Bureau Organic Act,1890-10-01,,statute,,weather,space-ocean,,nara-guide,"RG 27, sec. 27.1",26 Stat. 653,TRUE,Cynthia Gibas,2026-12-17,high
+s1893quar,statutes,Quarantine Act of 1893,1893-02-15,,statute,,phs,public-health,,unsourced,,,FALSE,,,high
+s1893safety,statutes,Railroad Safety Appliance Act,1893-03-02,,statute,,icc,transport;workplace-safety,"Air brakes, automatic couplers",unsourced,,,FALSE,,,high
+s1901nbs,statutes,National Bureau of Standards Act,1901-03-03,,statute,,nbs,research,,unsourced,,,FALSE,,,high
+s1902bio,statutes,Biologics Control Act,1902-07-01,,statute,,nih,food-drug;public-health,Hygienic Laboratory licenses vaccines and antitoxins,unsourced,,,FALSE,,,high
+s1906pfda,statutes,Pure Food and Drug Act,1906-06-30,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
+s1906meat,statutes,Federal Meat Inspection Act,1906-06-30,,statute,,bai,food-drug,,unsourced,,,FALSE,,,high
+s1910mines,statutes,Bureau of Mines Organic Act,1910-05-16,,statute,,bom,workplace-safety,,unsourced,,,FALSE,,,high
+s1912cb,statutes,Children's Bureau Act,1912-04-09,,statute,,children,public-health,,unsourced,,,FALSE,,,high
+s1912phs,statutes,Public Health Service Act of 1912,1912-08-14,,statute,,phs,public-health,Renamed PHS; authorized research on diseases of 'man',unsourced,,,FALSE,,,high
+s1914sl,univlaw,Smith-Lever Act,1914-05-08,,statute,u_landgrant,ext,land-grant;extramural,,unsourced,,,FALSE,,,high
+s1914ftc,statutes,Federal Trade Commission Act,1914-09-26,,statute,,ftc,consumer,,unsourced,,,FALSE,,,high
+s1915naca,statutes,NACA (naval appropriations rider),1915-03-03,,statute,,nasa,space-ocean;research,,unsourced,,,FALSE,,,high
+s1921st,statutes,Sheppard-Towner Act,1921-11-23,,statute,,children,public-health,Maternal and infant health grants; lapsed 1929,unsourced,,,FALSE,,,high
+s1921vb,statutes,Veterans Bureau Act,1921-08-09,,statute,,va,military-medicine;public-health,,unsourced,,,FALSE,,,high
+s1972usuhs,statutes,Uniformed Services Health Professions Revitalization Act,1972-09-21,,statute,,usuhs,military-medicine,Created USUHS,unsourced,,,FALSE,,,medium
+s1926air,statutes,Air Commerce Act,1926-05-20,,statute,,faa,transport,,unsourced,,,FALSE,,,high
+s1930ransdell,statutes,Ransdell Act,1930-05-26,,statute,,nih,research,,unsourced,,,FALSE,,,high
+s1935scs,statutes,Soil Conservation Act,1935-04-27,,statute,,scs,land-grant;environment,,unsourced,,,FALSE,,,high
+s1937nci,statutes,National Cancer Institute Act,1937-08-05,,statute,,nci,research;extramural,,unsourced,,,FALSE,,,high
+s1938fdca,statutes,"Food, Drug, and Cosmetic Act",1938-06-25,,statute,,fda,food-drug,Premarket safety (not efficacy) review,unsourced,,,FALSE,,,high
+s1938wl,statutes,Wheeler-Lea Act,1938-03-21,,statute,,ftc,consumer;food-drug,FTC authority over false advertising,unsourced,,,FALSE,,,high
+s1944phsa,statutes,Public Health Service Act,1944-07-01,,statute,,phs;nih,public-health;research;extramural,Extramural grant authority,unsourced,,,FALSE,,,high
+s1946hb,statutes,Hill-Burton Act,1946-08-13,,statute,,phs,public-health,Hospital construction; permitted 'separate but equal' facilities,unsourced,,,FALSE,,,high
+s1946aea,statutes,Atomic Energy Act,1946-08-01,,statute,,aec,nuclear,,unsourced,,,FALSE,,,high
+s1950nsf,univlaw,National Science Foundation Act,1950-05-10,,statute,u_research,nsf,research;extramural,,unsourced,,,FALSE,,,high
+s1955air,statutes,Air Pollution Control Act,1955-07-14,,statute,,phs,environment,,unsourced,,,FALSE,,,high
+s1956nlm,statutes,National Library of Medicine Act,1956-08-03,,statute,,nlm,research;data,Lister Hill and John F. Kennedy sponsors,unsourced,,,FALSE,,,high
+s1958fa,statutes,Food Additives Amendment (Delaney),1958-09-06,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
+s1958space,statutes,National Aeronautics and Space Act,1958-07-29,,statute,,nasa,space-ocean,,unsourced,,,FALSE,,,high
+s1958faa,statutes,Federal Aviation Act,1958-08-23,,statute,,faa,transport,,unsourced,,,FALSE,,,high
+s1961fa,statutes,Foreign Assistance Act,1961-09-04,,statute,,usaid,international,,unsourced,,,FALSE,,,high
+s1962kh,statutes,Kefauver-Harris Amendments,1962-10-10,,statute,,fda,food-drug,Proof of efficacy; informed consent,unsourced,,,FALSE,,,high
+s1963caa,statutes,Clean Air Act,1963-12-17,,statute,,phs;epa,environment,,unsourced,,,FALSE,,,high
+s1965ssa,statutes,Medicare and Medicaid,1965-07-30,,statute,,cms,public-health,Hospital desegregation leverage via Title VI,unsourced,,,FALSE,,,high
+s1965wqa,statutes,Water Quality Act,1965-10-02,,statute,,fwpca,environment,,unsourced,,,FALSE,,,high
+s1966mv,statutes,Natl Traffic and Motor Vehicle Safety Act,1966-09-09,,statute,,nhtsa,transport;consumer,,unsourced,,,FALSE,,,high
+s1966dot,statutes,Department of Transportation Act,1966-10-15,,statute,,d_dot;fra;ntsb,transport,,unsourced,,,FALSE,,,high
+s1969coal,statutes,Federal Coal Mine Health and Safety Act,1969-12-30,,statute,,bom;msha,workplace-safety,,unsourced,,,FALSE,,,high
+s1970nepa,statutes,National Environmental Policy Act,1970-01-01,,statute,,epa,environment,,unsourced,,,FALSE,,,high
+s1970osh,statutes,Occupational Safety and Health Act,1970-12-29,,statute,,osha;niosh,workplace-safety,,unsourced,,,FALSE,,,high
+s1970caa,statutes,Clean Air Act Amendments,1970-12-31,,statute,,epa,environment,,unsourced,,,FALSE,,,high
+s1971nca,statutes,National Cancer Act,1971-12-23,,statute,,nci,research,,unsourced,,,FALSE,,,high
+s1972cwa,statutes,Clean Water Act,1972-10-18,,statute,,epa,environment,,unsourced,,,FALSE,,,high
+s1972cpsa,statutes,Consumer Product Safety Act,1972-10-27,,statute,,cpsc,consumer,,unsourced,,,FALSE,,,high
+s1972fifra,statutes,FEPCA (FIFRA amendments),1972-10-21,,statute,,epa,environment;food-drug,DDT cancellation same year by EPA order,unsourced,,,FALSE,,,medium
+s1974nra,statutes,National Research Act,1974-07-12,,statute,,phs,research,Commission that wrote the Belmont Report (1979),unsourced,,,FALSE,,,high
+s1974era,statutes,Energy Reorganization Act,1974-10-11,,statute,,aec;nrc;d_doe,nuclear,,unsourced,,,FALSE,,,high
+s1976tsca,statutes,Toxic Substances Control Act,1976-10-11,,statute,,epa,environment,,unsourced,,,FALSE,,,high
+s1976mda,statutes,Medical Device Amendments,1976-05-28,,statute,,fda,food-drug,Followed Dalkon Shield injuries,unsourced,,,FALSE,,,high
+s1977mine,statutes,Federal Mine Safety and Health Act,1977-11-09,,statute,,msha,workplace-safety,,unsourced,,,FALSE,,,high
+s1980cercla,statutes,CERCLA (Superfund),1980-12-11,,statute,,epa;atsdr,environment,,unsourced,,,FALSE,,,high
+s1980bd,univlaw,Bayh-Dole Act,1980-12-12,,statute,u_research,nih;nsf,research;extramural,,unsourced,,,FALSE,,,high
+s1983oda,statutes,Orphan Drug Act,1983-01-04,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
+s1986epcra,statutes,EPCRA,1986-10-17,,statute,,epa,environment,Emergency planning and community right-to-know,unsourced,,,FALSE,,,high
+s1986vic,statutes,National Childhood Vaccine Injury Act,1986-11-14,,statute,,fda;cdc,public-health,,unsourced,,,FALSE,,,high
+s1987mp,statutes,Montreal Protocol (signed),1987-09-16,,statute,,epa,environment;international,"Treaty, not statute; Senate ratified 1988",unsourced,,,FALSE,,,high
+s1988ncbi,statutes,Health Omnibus Programs Extension (NCBI),1988-11-04,,statute,,ncbi,data;research,,unsourced,,,FALSE,,,high
+s1990caa,statutes,Clean Air Act Amendments of 1990,1990-11-15,,statute,,epa;csb,environment,Acid rain trading; authorized Chemical Safety Board,unsourced,,,FALSE,,,high
+s1990opa,statutes,Oil Pollution Act,1990-08-18,,statute,,uscg;epa,environment,,unsourced,,,FALSE,,,high
+s1992pdufa,statutes,PDUFA,1992-10-29,,statute,,fda,food-drug,Industry user fees,unsourced,,,FALSE,,,high
+s1994dshea,statutes,DSHEA,1994-10-25,,statute,,fda,food-drug,Dietary supplements exempted from premarket approval,unsourced,,,FALSE,,,high
+s1996fqpa,statutes,Food Quality Protection Act,1996-08-03,,statute,,epa,food-drug;environment,,unsourced,,,FALSE,,,high
+s2002bt,statutes,Public Health Security and Bioterrorism Act,2002-06-12,,statute,,fda;cdc,public-health,,unsourced,,,FALSE,,,high
+s2006pahpa,statutes,PAHPA,2006-12-19,,statute,,barda,public-health,,unsourced,,,FALSE,,,high
+s2010aca,statutes,Affordable Care Act,2010-03-23,,statute,,cms,public-health,,unsourced,,,FALSE,,,high
+s2011fsma,statutes,Food Safety Modernization Act,2011-01-04,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
+s2016cures,statutes,21st Century Cures Act,2016-12-13,,statute,,fda;nih,research;food-drug,,unsourced,,,FALSE,,,high
+s2022chips,univlaw,CHIPS and Science Act,2022-08-09,,statute,u_research,nsf;nbs,research,,unsourced,,,FALSE,,,high
+s1798mhs,statutes,Act for the Relief of Sick and Disabled Seamen,1798-07-16,,statute,,phs,public-health,Marine Hospital Fund,unsourced,,,FALSE,,,high
+s1807coast,statutes,Act for a Survey of the Coast,1807-02-10,,statute,,coast,space-ocean,,unsourced,,,FALSE,,,high
+s1813vac,statutes,Vaccine Act,1813-02-27,,statute,,vaccine,public-health,First federal public health statute aimed at the general population,unsourced,,,FALSE,,,high
+s1822rep,statutes,Repeal of the Vaccine Act,1822-05-04,,statute,,vaccine,public-health,Followed the 1821 Tarboro incident,unsourced,,,FALSE,,,medium
+s1838steam,statutes,Steamboat Act of 1838,1838-07-07,,statute,,steam,transport,,unsourced,,,FALSE,,,high
+s1839pat,statutes,Patent Office agricultural appropriation,1839-03-03,,statute,,d_usda,land-grant,"$1,000 for seeds and agricultural statistics",nara-guide,"RG 16, sec. 16.2",5 Stat. 354,TRUE,Cynthia Gibas,2026-12-17,high
+s1848drug,statutes,Drug Importation Act,1848-06-26,,statute,,d_treas;fda,food-drug,Customs inspection of imported drugs; first federal drug law,unsourced,,,FALSE,,,high
+s1992aa,statutes,FDA accelerated approval rule,1992-12-11,,statute,,fda,food-drug,"A regulation, not a statute; response to AIDS activism",unsourced,,,FALSE,,,medium
+t1852steam,tragedies,"Steamboat disasters (Henry Clay, Reindeer)",1852-07,,disaster,,s1852steam,transport,,unsourced,,,FALSE,,,medium
+t1865sultana,tragedies,Sultana explosion,1865-04-27,,disaster,,,transport,"~1,100+ dead, mostly paroled Union POWs",unsourced,,,FALSE,,,high
+t1878yf,pandemics,Mississippi Valley yellow fever epidemic,1878-07,1878-11,epidemic,,s1878quar;s1879nbh,public-health,"~20,000 deaths",unsourced,,,FALSE,,,high
+t1898beef,tragedies,'Embalmed beef' scandal,1898,1899,exposé,,s1906meat,food-drug,Spanish-American War rations,unsourced,,,FALSE,,,medium
+t1898typhoid,pandemics,Typhoid in Spanish-American War camps,1898-05,1898-10,epidemic,,,military-medicine;public-health,Reed-Vaughan-Shakespeare typhoid board followed,unsourced,,,FALSE,,,high
+t1900havana,pandemics,Yellow fever in occupied Havana,1900,,epidemic,,,military-medicine;public-health,Prompted the Reed Board; Jesse Lazear died of the disease,unsourced,,,FALSE,,,high
+t1901tetanus,tragedies,St. Louis antitoxin / Camden vaccine deaths,1901-10,1901-11,disaster,,s1902bio,food-drug;public-health,Tetanus-contaminated biologics; children died,unsourced,,,FALSE,,,high
+t1907monongah,tragedies,Monongah mine disaster,1907-12-06,,disaster,,s1910mines,workplace-safety,362 officially counted dead,unsourced,,,FALSE,,,high
+t1911triangle,tragedies,Triangle Shirtwaist fire,1911-03-25,,disaster,,,workplace-safety,146 dead; NY state reforms,unsourced,,,FALSE,,,high
+t1918flu,pandemics,Influenza pandemic,1918-03,1919-06,pandemic,,,public-health,"~675,000 U.S. deaths",unsourced,,,FALSE,,,high
+t1920radium,tragedies,Radium dial painters,1917,1928,disaster,,,workplace-safety;consumer,Lawsuit settled 1928,unsourced,,,FALSE,,,high
+t1932byers,tragedies,Death of Eben Byers (Radithor),1932-03-31,,disaster,,s1938fdca,food-drug;consumer,FTC had moved against Radithor,unsourced,,,FALSE,,,high
+t1930dust,tragedies,Dust Bowl,1930,1936,disaster,,s1935scs,land-grant;environment;food-security,,unsourced,,,FALSE,,,medium
+t1932tuskegee,tragedies,USPHS syphilis study at Tuskegee,1932,1972-11,ethics,,s1974nra,research;public-health,Exposed by AP July 1972,unsourced,,,FALSE,,,high
+t1937elixir,tragedies,Elixir Sulfanilamide,1937-09,1937-10,disaster,,s1938fdca,food-drug,~105 deaths,unsourced,,,FALSE,,,high
+t1948donora,tragedies,Donora smog,1948-10-27,,disaster,,s1955air,environment,,unsourced,,,FALSE,,,high
+t1952polio,pandemics,Polio epidemic peak,1952,,epidemic,,,public-health,"~57,000 cases",unsourced,,,FALSE,,,high
+t1955cutter,tragedies,Cutter incident,1955-04,,disaster,,,public-health;food-drug,Live poliovirus in vaccine lots,unsourced,,,FALSE,,,high
+t1961thal,tragedies,Thalidomide,1961-11,1962-07,disaster,,s1962kh,food-drug,Frances Kelsey withheld approval,unsourced,,,FALSE,,,high
+t1968farmington,tragedies,Farmington mine disaster,1968-11-20,,disaster,,s1969coal,workplace-safety,78 dead,unsourced,,,FALSE,,,high
+t1969santa,tragedies,Santa Barbara oil spill,1969-01-28,,disaster,,s1970nepa,environment,,unsourced,,,FALSE,,,high
+t1969cuya,tragedies,Cuyahoga River fire,1969-06-22,,disaster,,s1972cwa,environment,Not the river's first fire,unsourced,,,FALSE,,,high
+t1974dalkon,tragedies,Dalkon Shield injuries,1971,1974,disaster,,s1976mda,food-drug,,unsourced,,,FALSE,,,medium
+t1978love,tragedies,Love Canal,1978-08,,disaster,,s1980cercla,environment,,unsourced,,,FALSE,,,high
+t1979tmi,tragedies,Three Mile Island,1979-03-28,,disaster,,,nuclear,,unsourced,,,FALSE,,,high
+t1981aids,pandemics,First AIDS reports (MMWR),1981-06-05,,epidemic,,,public-health,,unsourced,,,FALSE,,,high
+t1982tylenol,tragedies,Tylenol poisonings,1982-09,,disaster,,,food-drug;consumer,Tamper-evident packaging rules,unsourced,,,FALSE,,,high
+t1984bhopal,tragedies,Bhopal (India),1984-12-03,,disaster,,s1986epcra,environment;international,Non-U.S. event with U.S. regulatory effect,unsourced,,,FALSE,,,high
+t1985ozone,tragedies,Antarctic ozone hole reported,1985-05,,disaster,,s1987mp,environment;international,,unsourced,,,FALSE,,,high
+t1986chall,tragedies,Challenger,1986-01-28,,disaster,,,space-ocean,,unsourced,,,FALSE,,,high
+t1989valdez,tragedies,Exxon Valdez,1989-03-24,,disaster,,s1990opa,environment,,unsourced,,,FALSE,,,high
+t1993jitb,tragedies,Jack in the Box E. coli O157:H7,1993-01,,epidemic,,,food-drug,Led to FSIS HACCP rule (1996),unsourced,,,FALSE,,,high
+t2001anthrax,tragedies,Anthrax letters,2001-09,2001-11,disaster,,s2002bt;s2006pahpa,public-health,,unsourced,,,FALSE,,,high
+t2003col,tragedies,Columbia,2003-02-01,,disaster,,,space-ocean,,unsourced,,,FALSE,,,high
+t2005kat,tragedies,Hurricane Katrina,2005-08-29,,disaster,,s2006pahpa,environment;public-health,,unsourced,,,FALSE,,,high
+t2006spinach,tragedies,E. coli in spinach; peanut Salmonella 2008-09,2006-09,2009,epidemic,,s2011fsma,food-drug,,unsourced,,,FALSE,,,medium
+t2010dwh,tragedies,Deepwater Horizon,2010-04-20,,disaster,,,environment,,unsourced,,,FALSE,,,high
+t2010ubb,tragedies,Upper Big Branch mine,2010-04-05,,disaster,,,workplace-safety,29 dead,unsourced,,,FALSE,,,high
+t2014flint,tragedies,Flint water crisis,2014-04,2019,disaster,,,environment;public-health,,unsourced,,,FALSE,,,medium
+t2014ebola,pandemics,West Africa Ebola,2014,2016,epidemic,,,public-health;international,,unsourced,,,FALSE,,,high
+t2020covid,pandemics,COVID-19 pandemic,2020-01,2023-05,pandemic,,,public-health,U.S. public health emergency ended May 2023,unsourced,,,FALSE,,,high
+t1832chol,pandemics,Cholera epidemic,1832-06,1832-10,epidemic,,,public-health,,unsourced,,,FALSE,,,high
+t1838steam,tragedies,"Steamboat explosions (Moselle, Pulaski)",1838,,disaster,,s1838steam,transport,,unsourced,,,FALSE,,,medium
+t1849chol,pandemics,Cholera epidemic,1849,1849-12,epidemic,,,public-health,,unsourced,,,FALSE,,,high
+t1866chol,pandemics,Cholera epidemic,1866,,epidemic,,,public-health,NY Metropolitan Board of Health's first test,unsourced,,,FALSE,,,high
+t1821tarboro,tragedies,Tarboro smallpox incident,1821-11,,disaster,,s1822rep,public-health,Smallpox matter sent in place of cowpox vaccine,unsourced,,,FALSE,,,medium
+w01,wars,Bleeding Kansas,1854,1861-01-29,unrest,,,,"Violence over slavery in Kansas Territory, from the Kansas-Nebraska Act (1854) until Kansas entered the Union as a free state on January 29, 1861.",nps-bleedingks,https://www.nps.gov/articles/bleedingks.htm,,TRUE,Cynthia Gibas,2026-12-17,high
+w02,wars,Indian Wars,1817-01-01,1898-12-31,war,,,,"Official federal period of the Indian Wars (38 CFR 3.2(a)): service with U.S. forces against Indian tribes or nations. Overlaps the Seminole Wars and Indian removal, which are drawn separately.",crs-rs21405,Indian Wars,,TRUE,Cynthia Gibas,2026-12-16,high
+w03,wars,Civil War,1861-04-12,1865-05-26,war,,,,"Bombardment of Fort Sumter to the surrender of the last major trans-Mississippi force. Lee surrendered at Appomattox Apr 9, 1865; Johnston to Sherman Apr 26.",cmh-30-21,"pp. 202, 300-301",,TRUE,Cynthia Gibas,2026-12-16,high
+w04,wars,New York draft riots,1863-07-13,1863-07-16,unrest,,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/draft-riots/,,TRUE,Cynthia Gibas,2026-12-16,high
+w05,wars,Spanish-American War,1898-04-21,1898-08-12,war,,,,"From the start of the regulation war period (war declared Apr 25, retroactive to Apr 21) to the armistice of Aug 12, 1898. Treaty of Paris signed Dec 10, 1898.",crs-rs21405,Spanish-American War,,TRUE,Cynthia Gibas,2026-12-16,high
+w06,wars,Wilmington coup,1898-11-10,,unrest,,,,North Carolina,zinn-ed,https://www.zinnedproject.org/news/tdih/wilmington-massacre-2/,,TRUE,Cynthia Gibas,2026-12-16,high
+w07,wars,Philippine-American War,1899-02-04,1902-07-04,war,,,,"From the exchange of fire between Filipino and American patrols on the night of Feb 4, 1899, to the official U.S. proclamation that the insurrection was over (July 4, 1902). Scattered resistance continued.",cmh-30-21,"pp. 361, 365",,TRUE,Cynthia Gibas,2026-12-17,high
+w08,wars,World War I (U.S.),1917-04-06,1918-11-11,war,,,,"Declaration against Germany to the Armistice. War formally terminated July 2, 1921.",crs-rs21405,World War I,,TRUE,Cynthia Gibas,2026-12-16,high
+w09,wars,Red Summer,1918-11,1919-12,unrest,,,,"Wave of white mob violence and Black armed resistance after World War I. Span follows Krugler, 1919, The Year of Racial Violence: 'between late 1918 and later 1919', with ten major riots, dozens of smaller clashes and almost 100 lynchings. Month endpoints are approximate.",zinn-ed,https://www.zinnedproject.org/materials/1919-the-year-of-racial-violence/,,TRUE,Cynthia Gibas,2026-12-16,medium
+w09_1,wars,Charleston riot,1919-05-10,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/charleston-sc-riot/,,TRUE,Cynthia Gibas,2026-12-16,high
+w09_2,wars,Longview riot,1919-07-10,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/longview-texas-lynching-mob-violence/,,TRUE,Cynthia Gibas,2026-12-16,high
+w09_3,wars,Chicago riot,1919-07-27,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/riot-in-chicago/,,TRUE,Cynthia Gibas,2026-12-16,high
+w09_4,wars,Knoxville riot,1919-08-30,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/knoxville-riot/,,TRUE,Cynthia Gibas,2026-12-16,high
+w09_5,wars,Elaine massacre,1919-09-30,,milestone,w09,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/elaine-massacre/,,TRUE,Cynthia Gibas,2026-12-16,high
+w10,wars,Tulsa race massacre,1921-05-31,1921-06-01,unrest,,,,,zinn-ed,https://www.zinnedproject.org/news/tdih/tulsa-race-riot/,,TRUE,Cynthia Gibas,2026-12-16,high
+w11,wars,World War II (U.S.),1941-12-08,1945-09-02,war,,,,"Declaration against Japan to the signed surrender. Hostilities formally ceased Dec 31, 1946.",crs-rs21405,World War II,,TRUE,Cynthia Gibas,2026-12-16,high
+w12,wars,Cold War,1947-03-12,1991-12-25,war,,,,"Context band. From the Truman Doctrine speech to a joint session of Congress (Mar 12, 1947) to Gorbachev's resignation, which completed the formal dissolution of the Soviet Union (Dec 25, 1991).",osh-milestones,https://history.state.gov/milestones/1945-1952/truman-doctrine; https://history.state.gov/countries/russia,,TRUE,Cynthia Gibas,2026-12-17,high
+w13,wars,Korean War,1950-06-27,1953-07-27,war,,,,Start of the regulation war period to the Panmunjom armistice. No declaration of war or peace treaty.,crs-rs21405,Korean Conflict,,TRUE,Cynthia Gibas,2026-12-16,high
+w14,wars,Vietnam War (U.S.),1964-08-10,1973-01-27,war,,,,Gulf of Tonkin Resolution to the Paris peace agreement.,crs-rs21405,Vietnam Era,,TRUE,Cynthia Gibas,2026-12-16,high
+w15,wars,Gulf War,1990-08-02,1991-04-11,war,,,,"Iraqi invasion of Kuwait to the cease-fire taking effect (combat halted Feb 28, 1991).",crs-rs21405,Persian Gulf War,,TRUE,Cynthia Gibas,2026-12-16,high
+w16,wars,Los Angeles uprising,1992-04-29,1992-05-04,unrest,,,,"Began April 29, 1992, minutes after the acquittal of four LAPD officers in the Rodney King beating case; lasted six days.",webster-1992,report subject (civil disorder of April 1992); six-day span per USC finding aid,,TRUE,Cynthia Gibas,2026-12-17,high
+w17,wars,War in Afghanistan,2001-10-07,2021-09-30,war,,,,"Operation Enduring Freedom began Oct 7, 2001; its successor, Freedom's Sentinel, was terminated Sept 30, 2021 (final U.S. withdrawal Aug 30, 2021).",crs-rs21405,Afghanistan,,TRUE,Cynthia Gibas,2026-12-16,high
+w18,wars,Iraq War,2003-03-19,2011-12-15,war,,,,"Operation Iraqi Freedom announced Mar 19, 2003, to the official end of the war, Dec 15, 2011.",crs-rs21405,Iraq,,TRUE,Cynthia Gibas,2026-12-16,high
+w19,wars,January 6 Capitol attack,2021-01-06,,unrest,,,,Attack on the U.S. Capitol during the joint session of Congress counting the 2020 electoral votes.,house-j6-2022,report title and summary,,TRUE,Cynthia Gibas,2026-12-17,high
+w20,wars,War of 1812,1812-06-18,1814-12-24,war,,,,"Declaration of war against Britain to the signing of the Treaty of Ghent. The Senate ratified the treaty in February 1815; the Battle of New Orleans (Jan 8, 1815) came after the signing.",cmh-30-21,"pp. 128, 155",,TRUE,Cynthia Gibas,2026-12-16,high
+w21,wars,First Seminole War,1817-12-26,1818-05,war,,,,"From news of the attack reaching Washington (Dec 26, 1817) to Jackson's return to Nashville late in May 1818 after invading Spanish Florida. End at month precision.",cmh-30-21,pp. 162-163,,TRUE,Cynthia Gibas,2026-12-17,medium
+w21b,wars,Second Seminole War,1835-12-28,1842-08,war,,,,"From the Dade ambush and the attack near Fort King (Dec 28, 1835) to the war's official end in August 1842; scattered bands held out in the Everglades.",cmh-30-21,pp. 168-172,,TRUE,Cynthia Gibas,2026-12-17,high
+w21c,wars,Third Seminole War,1855-12-20,1858-05,war,,,,"Also called the Billy Bowlegs War. From the attack on Lt. Hartsuff's survey party (Dec 20, 1855) to the 'spring of 1858'. End at month precision.",covington-1966,"pp. 45, 49",,TRUE,Cynthia Gibas,2026-12-17,medium
+w22,wars,Nat Turner's rebellion,1831-08-21,,unrest,,,,"Revolt against enslavement in Southampton County, Virginia; suppressed within about 48 hours.",zinn-ed,https://www.zinnedproject.org/news/tdih/nat-turner-launches-rebellion/,,TRUE,Cynthia Gibas,2026-12-17,high
+w23,wars,Indian removal (Trail of Tears),1830-05-28,1839,war,,,,"From Jackson's signing of the Indian Removal Act (May 28, 1830) to the forced removal of the Cherokees west in the fall and winter of 1838-1839 (the Trail of Tears). Removals of some other nations continued into the 1840s.",loc-removal,https://guides.loc.gov/indian-removal-act,,TRUE,Cynthia Gibas,2026-12-17,high
+w24,wars,Mexican-American War,1846-04-25,1848-02-02,war,,,,"Attack on Capt. Seth Thornton's detachment, cited by Polk in declaring that a state of war existed, to the signing of the Treaty of Guadalupe Hidalgo (Senate ratification Mar 10, 1848).",cmh-30-21,"pp. 180, 192",,TRUE,Cynthia Gibas,2026-12-16,high
+r01,crises,NBER recession,1857-06,1858-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r02,crises,NBER recession,1860-10,1861-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r03,crises,NBER recession,1865-04,1867-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r04,crises,NBER recession,1869-06,1870-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r05,crises,NBER recession,1873-10,1879-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r06,crises,NBER recession,1882-03,1885-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r07,crises,NBER recession,1887-03,1888-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r08,crises,NBER recession,1890-07,1891-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r09,crises,NBER recession,1893-01,1894-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r10,crises,NBER recession,1895-12,1897-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r11,crises,NBER recession,1899-06,1900-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r12,crises,NBER recession,1902-09,1904-08,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r13,crises,NBER recession,1907-05,1908-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r14,crises,NBER recession,1910-01,1912-01,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r15,crises,NBER recession,1913-01,1914-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r16,crises,NBER recession,1918-08,1919-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r17,crises,NBER recession,1920-01,1921-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r18,crises,NBER recession,1923-05,1924-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r19,crises,NBER recession,1926-10,1927-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r20,crises,NBER recession,1929-08,1933-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r21,crises,NBER recession,1937-05,1938-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r22,crises,NBER recession,1945-02,1945-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r23,crises,NBER recession,1948-11,1949-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r24,crises,NBER recession,1953-07,1954-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r25,crises,NBER recession,1957-08,1958-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r26,crises,NBER recession,1960-04,1961-02,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r27,crises,NBER recession,1969-12,1970-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r28,crises,NBER recession,1973-11,1975-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r29,crises,NBER recession,1980-01,1980-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r30,crises,NBER recession,1981-07,1982-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r31,crises,NBER recession,1990-07,1991-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r32,crises,NBER recession,2001-03,2001-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r33,crises,NBER recession,2007-12,2009-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r34,crises,NBER recession,2020-02,2020-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+f01,crises,Panic of 1857,1857-08-24,,panic,,,,Ohio Life Insurance and Trust failure,unsourced,,,FALSE,,,high
+f02,crises,Panic of 1873,1873-09-18,,panic,,,,Jay Cooke & Co.; 'Long Depression',unsourced,,,FALSE,,,high
+f03,crises,Panic of 1884,1884-05,,panic,,,,,unsourced,,,FALSE,,,high
+f04,crises,Panic of 1893,1893-05-05,,panic,,,,,unsourced,,,FALSE,,,high
+f05,crises,Panic of 1907,1907-10,,panic,,,,Led to Federal Reserve Act 1913,unsourced,,,FALSE,,,high
+f06,crises,Exchange closure 1914,1914-07-31,1914-12-12,panic,,,,NYSE closed at WWI outbreak,unsourced,,,FALSE,,,high
+f07,crises,Stock market crash,1929-10-24,1929-10-29,panic,,,,,unsourced,,,FALSE,,,high
+f08,crises,Banking crises,1930-11,1933-03,panic,,,,Bank holiday March 1933,unsourced,,,FALSE,,,high
+f09,crises,1970s stagflation / oil shocks,1973-10,1981,panic,,,,,unsourced,,,FALSE,,,medium
+f10,crises,Black Monday,1987-10-19,,panic,,,,,unsourced,,,FALSE,,,high
+f11,crises,Savings and loan crisis,1986,1995,panic,,,,,unsourced,,,FALSE,,,medium
+f12,crises,Dot-com bust,2000-03,2002-10,panic,,,,,unsourced,,,FALSE,,,high
+f13,crises,Global financial crisis,2007-08,2009-06,panic,,,,Lehman Brothers Sept 2008,unsourced,,,FALSE,,,high
+f14,crises,COVID-19 market crash,2020-02-20,2020-03-23,panic,,,,,unsourced,,,FALSE,,,high
+f15,crises,Regional bank failures (SVB),2023-03-10,2023-05-01,panic,,,,,unsourced,,,FALSE,,,high
+f16,crises,Panic of 1819,1819,,panic,,,,,unsourced,,,FALSE,,,high
+f17,crises,Panic of 1837,1837-05-10,,panic,,,,,unsourced,,,FALSE,,,high
+m_agref,movements,Agricultural reform movement,1831,1862,movement,,s1862usda;s1862morrill;s1839pat,land-grant,"Ron, Grassroots Leviathan: a mass, state-building movement of northern farmers, editors, and rural businessmen. Starts with the 1830s-40s rise of a popular farm press (Genesee Farmer, 1831) and the revival of state-funded agricultural societies; the earlier fairs and the 1819 journals were the patrician precursor. Ends with the 1862 USDA and Morrill Acts.",ron-2020,"ch. 2, pp. 44-46, 49",,TRUE,Cynthia Gibas,2026-12-15,high
+m_agref_2,movements,United States Agricultural Society founded,1852,,milestone,m_agref,,land-grant,"National lobby for a federal agricultural department. Still active in January 1862, when its president, W. B. Hubbard, urged farmers to keep petitioning Congress for a Secretary of Agriculture in the Cabinet (True 1937, p. 40). Founding year unverified.",unsourced,,,FALSE,,,medium
+m_abol,movements,Abolition,1831,1865,movement,,,,,unsourced,,,FALSE,,,high
+m_abol_1,movements,The Liberator first published,1831-01-01,,milestone,m_abol,,,,unsourced,,,FALSE,,,high
+m_abol_2,movements,American Anti-Slavery Society,1833-12,,milestone,m_abol,,,,unsourced,,,FALSE,,,high
+m_temp,movements,Temperance & Prohibition,1826,1933,movement,,,,,unsourced,,,FALSE,,,medium
+m_temp_1,movements,WCTU founded,1874,,milestone,m_temp,,,,unsourced,,,FALSE,,,high
+m_temp_2,movements,Anti-Saloon League,1893,,milestone,m_temp,,,,unsourced,,,FALSE,,,high
+m_temp_3,movements,18th Amendment in force,1920-01-17,,milestone,m_temp,,,,unsourced,,,FALSE,,,high
+m_temp_4,movements,Repeal (21st Amendment),1933-12-05,,milestone,m_temp,,,,unsourced,,,FALSE,,,high
+m_sanit,movements,Sanitary reform movement,1842,1910,movement,,s1878quar;s1879nbh,public-health;environment,Largely municipal and state actors; made clean water and sewerage a public rather than private responsibility,unsourced,,,FALSE,,,medium
+m_sanit_1,movements,Croton Aqueduct opens (NYC),1842-07-04,,milestone,m_sanit,,public-health;environment,,unsourced,,,FALSE,,,high
+m_sanit_3,movements,Central Park Greensward plan,1858,,milestone,m_sanit,,public-health;environment,Olmsted and Vaux,unsourced,,,FALSE,,,high
+m_sanit_4,movements,U.S. Sanitary Commission,1861-06-18,,milestone,m_sanit,,public-health;environment,Olmsted executive secretary 1861-63; dissolved 1866,unsourced,,,FALSE,,,high
+m_sanit_5,movements,NY Metropolitan Board of Health,1866-02,,milestone,m_sanit,,public-health;environment,,unsourced,,,FALSE,,,high
+m_sanit_6,movements,Massachusetts State Board of Health,1869,,milestone,m_sanit,,public-health;environment,First effective state board,unsourced,,,FALSE,,,high
+m_sanit_7,movements,Waring's Memphis sewer system,1880,,milestone,m_sanit,,public-health;environment,After the 1878-79 yellow fever epidemics,unsourced,,,FALSE,,,medium
+m_sanit_8,movements,Lawrence Experiment Station,1887,,milestone,m_sanit,,public-health;environment,State board + MIT engineers; water filtration science,unsourced,,,FALSE,,,high
+m_suff,movements,Women's suffrage,1848,1920,movement,,,,,unsourced,,,FALSE,,,high
+m_suff_1,movements,Seneca Falls Convention,1848-07-19,,milestone,m_suff,,,,unsourced,,,FALSE,,,high
+m_suff_2,movements,NAWSA formed,1890,,milestone,m_suff,,,,unsourced,,,FALSE,,,high
+m_suff_3,movements,19th Amendment ratified,1920-08-18,,milestone,m_suff,,,,unsourced,,,FALSE,,,high
+m_labor,movements,Labor movement,1866,,movement,,s1893safety;s1969coal;s1970osh,workplace-safety,,unsourced,,,FALSE,,,medium
+m_labor_1,movements,Great Railroad Strike,1877-07,,milestone,m_labor,,workplace-safety,,unsourced,,,FALSE,,,high
+m_labor_2,movements,Haymarket affair,1886-05-04,,milestone,m_labor,,workplace-safety,,unsourced,,,FALSE,,,high
+m_labor_3,movements,AFL founded,1886-12,,milestone,m_labor,,workplace-safety,,unsourced,,,FALSE,,,high
+m_labor_4,movements,Homestead strike,1892-07,,milestone,m_labor,,workplace-safety,,unsourced,,,FALSE,,,high
+m_labor_5,movements,Pullman strike,1894-05,,milestone,m_labor,,workplace-safety,,unsourced,,,FALSE,,,high
+m_labor_6,movements,Wagner Act,1935-07-05,,milestone,m_labor,,workplace-safety,,unsourced,,,FALSE,,,high
+m_agrar,movements,Granger & Populist movements,1867,1896,movement,,s1887ica,land-grant,Railroad-rate regulation drove the Interstate Commerce Act,unsourced,,,FALSE,,,medium
+m_agrar_1,movements,National Grange founded,1867,,milestone,m_agrar,,land-grant,,unsourced,,,FALSE,,,high
+m_agrar_2,movements,People's Party Omaha Platform,1892-07,,milestone,m_agrar,,land-grant,,unsourced,,,FALSE,,,high
+m_prog,movements,Progressive reform & muckraking,1900,1917,movement,,s1906pfda;s1906meat,food-drug;workplace-safety,,unsourced,,,FALSE,,,medium
+m_prog_1,movements,The Jungle published,1906-02,,milestone,m_prog,s1906meat;s1906pfda,food-drug;workplace-safety,Moved from tragedies & exposés,unsourced,,,FALSE,,,high
+m_vet,movements,Veterans' bonus movement,1924,1936,movement,,,military-medicine,,unsourced,,,FALSE,,,medium
+m_vet_1,movements,Bonus Army,1932-07-28,,milestone,m_vet,,military-medicine,,unsourced,,,FALSE,,,high
+m_civil,movements,Civil rights movement,1954,1968,movement,,s1965ssa,public-health,Medicare's Title VI leverage desegregated hospitals,unsourced,,,FALSE,,,medium
+m_civil_1,movements,Montgomery bus boycott,1955-12,,milestone,m_civil,,public-health,,unsourced,,,FALSE,,,high
+m_civil_2,movements,March on Washington,1963-08-28,,milestone,m_civil,,public-health,,unsourced,,,FALSE,,,high
+m_civil_3,movements,Watts uprising,1965-08-11,,milestone,m_civil,,public-health,,unsourced,,,FALSE,,,high
+m_civil_4,movements,Detroit and Newark uprisings,1967-07,,milestone,m_civil,,public-health,,unsourced,,,FALSE,,,high
+m_civil_5,movements,Uprisings after King assassination,1968-04,,milestone,m_civil,,public-health,,unsourced,,,FALSE,,,high
+m_anti,movements,Antiwar movement,1965,1973,movement,,,,,unsourced,,,FALSE,,,medium
+m_anti_1,movements,Kent State shootings,1970-05-04,,milestone,m_anti,,,,unsourced,,,FALSE,,,high
+m_cons,movements,Consumer movement,1965,1980,movement,,s1966mv;s1972cpsa,consumer;transport;food-drug,,unsourced,,,FALSE,,,medium
+m_cons_1,movements,Unsafe at Any Speed published,1965-11,,milestone,m_cons,s1966mv,consumer;transport;food-drug,Moved from tragedies & exposés,unsourced,,,FALSE,,,high
+m_env,movements,Environmental movement,1962,,movement,,s1970nepa;s1970caa;s1972cwa;s1972fifra,environment,,unsourced,,,FALSE,,,medium
+m_env_1,movements,Silent Spring published,1962-09-27,,milestone,m_env,s1972fifra,environment,Moved from tragedies & exposés,unsourced,,,FALSE,,,high
+m_env_2,movements,First Earth Day,1970-04-22,,milestone,m_env,,environment,,unsourced,,,FALSE,,,high
+m_dis,movements,Disability rights movement,1970,1990,movement,,,public-health,,unsourced,,,FALSE,,,medium
+m_dis_1,movements,Section 504 sit-in,1977-04,,milestone,m_dis,,public-health,HEW regulations signed after 25-day occupation,unsourced,,,FALSE,,,high
+m_dis_2,movements,Americans with Disabilities Act,1990-07-26,,milestone,m_dis,,public-health,,unsourced,,,FALSE,,,high
+m_aids,movements,AIDS activism,1987,1996,movement,,s1992aa;s1992pdufa,public-health;food-drug;research,,unsourced,,,FALSE,,,medium
+m_aids_1,movements,ACT UP founded,1987-03,,milestone,m_aids,,public-health;food-drug;research,,unsourced,,,FALSE,,,high
+m_aids_2,movements,'Seize Control of the FDA' protest,1988-10-11,,milestone,m_aids,s1992aa,public-health;food-drug;research,,unsourced,,,FALSE,,,high
+m_blm,movements,Black Lives Matter,2013,,movement,,,,,unsourced,,,FALSE,,,medium
+m_blm_1,movements,George Floyd protests,2020-05,,milestone,m_blm,,,,unsourced,,,FALSE,,,high
+s1935sec32,statutes,Section 32 (AAA amendments),1935-08-24,,statute,,d_usda,food-security;land-grant,Customs revenue to buy farm surpluses; legal basis for the 1939 Food Stamp Plan and early school-lunch purchases,unsourced,,,FALSE,,,medium
+s1939fsp,statutes,Food Stamp Plan (program),1939-05-16,,program,,d_usda,food-security;land-grant,"Not a statute: USDA program under Section 32, first stamps in Rochester, NY; ended 1943",unsourced,,,FALSE,,,medium
+s1946nsla,statutes,National School Lunch Act,1946-06-04,,statute,,d_usda;fns,food-security;public-health,Renamed for Richard B. Russell in 1998,unsourced,,,FALSE,,,high
+s1964fsa,statutes,Food Stamp Act,1964-08-31,,statute,,d_usda;fns,food-security;public-health,Permanent food stamp program; renamed SNAP in 2008,unsourced,,,FALSE,,,high
+t1957sputnik,tragedies,Sputnik launched,1957-10-04,,crisis,,s1958space;s1958ndea,space-ocean;research;extramural,Soviet satellite; also prompted ARPA and the National Defense Education Act (1958),unsourced,,,FALSE,,,high
+m_mededu,movements,Medical education reform,1893,1930,movement,,,public-health;research,Professionalization of American medicine around laboratory science and university-based training,unsourced,,,FALSE,,,medium
+m_mededu_1,movements,Johns Hopkins School of Medicine opens,1893-10,,milestone,m_mededu,,public-health;research,"Model for university, laboratory-based medical training",unsourced,,,FALSE,,,high
+m_mededu_2,movements,AMA Council on Medical Education,1904,,milestone,m_mededu,,public-health;research,Began rating medical schools,unsourced,,,FALSE,,,medium
+s1958ndea,univlaw,National Defense Education Act,1958-09-02,,statute,u_access,d_hhs,extramural;research,Graduate fellowships and student loans via the Office of Education (HEW),unsourced,,,FALSE,,,high
+s1965fclaa,statutes,Federal Cigarette Labeling and Advertising Act,1965-07-27,,statute,,ftc,public-health;consumer,First required health warning on cigarette packages,unsourced,,,FALSE,,,high
+s1991common,statutes,Common Rule (federal human-subjects policy),1991-06-18,,rule,,phs;nih;nsf,research;public-health,"A regulation, not a statute: shared policy adopted by federal agencies",unsourced,,,FALSE,,,medium
+r1850shattuck,reports,Shattuck Report,1850,,report,,,public-health,Report of the Sanitary Commission of Massachusetts; blueprint for state and local boards of health,unsourced,,,FALSE,,,high
+r1909country,reports,Report of the Country Life Commission,1909-02,,report,,s1914sl,land-grant;extramural,Roosevelt's commission on rural life; argued for national extension work,unsourced,,,FALSE,,,high
+r1910flexner,reports,Flexner Report,1910,,report,,,public-health;research,"Medical Education in the United States and Canada (Carnegie Foundation, Bulletin No. 4). Many schools closed in its wake, including all but two Black medical schools (Howard, Meharry)",unsourced,,,FALSE,,,high
+r1912wisc,reports,"McCarthy, The Wisconsin Idea",1912,,book,,,land-grant;research,Charles McCarthy's account of university-state collaboration in Wisconsin under La Follette and Van Hise; McCarthy ran the Legislative Reference Library,unsourced,,,FALSE,,,high
+r1914lippmann,reports,"Lippmann, Drift and Mastery",1914,,book,,,research,Argued that democratic self-government must master drift through science and expertise,unsourced,,,FALSE,,,high
+r1945ef,reports,"Science, the Endless Frontier",1945-07,,report,,s1950nsf,research;extramural,Vannevar Bush's report to the President; blueprint for federal funding of university research,unsourced,,,FALSE,,,high
+r1947steelman,reports,"Steelman Report, Science and Public Policy",1947-08,,report,,s1950nsf,research;extramural,President's Scientific Research Board; recommended NSF and doubling federal research spending,unsourced,,,FALSE,,,medium
+r1964smoking,reports,Smoking and Health (Surgeon General),1964-01-11,,report,,s1965fclaa,public-health;consumer,Report of the Advisory Committee to the Surgeon General,unsourced,,,FALSE,,,high
+r1979belmont,reports,Belmont Report,1979-04-18,,report,,s1991common,research;public-health,"National Commission for the Protection of Human Subjects, created by the National Research Act (1974)",unsourced,,,FALSE,,,high
+r1988nrc,reports,"NRC, Mapping and Sequencing the Human Genome",1988,,report,,,research;data,National Research Council report that shaped the Human Genome Project (1990-2003),unsourced,,,FALSE,,,high
+g_personnel,machinery,Who staffs government,,,strand,,,governance,"Civil service: hiring, pay, protection, politics",unsourced,,,FALSE,,,
+g_org,machinery,Organization & budget,,,strand,,,governance,How the executive branch is structured and funded,unsourced,,,FALSE,,,
+g_proc,machinery,How agencies act,,,strand,,,governance,"Rulemaking, transparency, review; see Mettler, The Submerged State",unsourced,,,FALSE,,,
+g1853class,machinery,Classification Act (clerk examinations),1853-03-03,,statute,g_personnel,,governance,Pass examinations for clerks in four classes,unsourced,,,FALSE,,,medium
+g1871csc,machinery,Civil Service Commission rider,1871-03-03,,statute,g_personnel,csc,governance,Authorized the president to set rules for admission to the civil service,unsourced,,,FALSE,,,medium
+g1883pend,machinery,Pendleton Civil Service Reform Act,1883-01-16,,statute,g_personnel,csc,governance,Competitive examinations; protection from political assessments; Civil Service Commission,unsourced,,,FALSE,,,high
+g1920ret,machinery,Civil Service Retirement Act,1920-05-22,,statute,g_personnel,csc,governance,,unsourced,,,FALSE,,,high
+g1923class,machinery,Classification Act of 1923,1923-03-04,,statute,g_personnel,csc,governance,Pay by position classification,unsourced,,,FALSE,,,high
+g1939hatch,machinery,Hatch Act,1939-08-02,,statute,g_personnel,csc,governance,Limits partisan political activity by federal employees,unsourced,,,FALSE,,,high
+g1940ramspeck,machinery,Ramspeck Act,1940-11-26,,statute,g_personnel,csc,governance,Extended the merit system to many more positions,unsourced,,,FALSE,,,medium
+g1944vp,machinery,Veterans' Preference Act,1944-06-27,,statute,g_personnel,csc,governance,,unsourced,,,FALSE,,,medium
+g1949class,machinery,Classification Act of 1949 (General Schedule),1949-10-28,,statute,g_personnel,csc,governance,,unsourced,,,FALSE,,,high
+g1962eo10988,machinery,EO 10988 (federal employee unions),1962-01-17,,eo,g_personnel,csc,governance,Executive order recognizing collective bargaining by federal employee unions,unsourced,,,FALSE,,,high
+g1978csra,machinery,Civil Service Reform Act,1978-10-13,,statute,g_personnel,csc;mspb,governance,"Replaced the Civil Service Commission with OPM, MSPB and FLRA; created the Senior Executive Service",unsourced,,,FALSE,,,high
+g1993hatch,machinery,Hatch Act Reform Amendments,1993-10-06,,statute,g_personnel,csc,governance,,unsourced,,,FALSE,,,medium
+g2020schedf,machinery,EO 13957 creates Schedule F excepted service,2020-10-21,,eo,g_personnel,csc,governance,Executive order; revoked January 2021 (EO 14003),unsourced,,,FALSE,,,high
+g2025schedf,machinery,EO 14171 reinstates Schedule F,2025-01-20,,eo,g_personnel,csc,governance,Executive order,unsourced,,,FALSE,,,medium
+g1921baa,machinery,Budget and Accounting Act,1921-06-10,,statute,g_org,bob;gao,governance,Created the Bureau of the Budget and the General Accounting Office,unsourced,,,FALSE,,,high
+g1939reorg,machinery,Reorganization Act of 1939,1939-04-03,,statute,g_org,bob;d_hhs,governance,Plan No. 1 created the Executive Office of the President and the Federal Security Agency,unsourced,,,FALSE,,,high
+g1970rp2,machinery,Reorganization Plan No. 2 (OMB),1970-07-01,,plan,g_org,bob,governance,,unsourced,,,FALSE,,,high
+g1974cba,machinery,Congressional Budget and Impoundment Control Act,1974-07-12,,statute,g_org,,governance,Created the congressional budget process and CBO,unsourced,,,FALSE,,,high
+g1935fra,machinery,Federal Register Act,1935-07-26,,statute,g_proc,ofr,governance,,unsourced,,,FALSE,,,high
+g1946apa,machinery,Administrative Procedure Act,1946-06-11,,statute,g_proc,,governance,Notice-and-comment rulemaking; judicial review of agency action,unsourced,,,FALSE,,,high
+g1966foia,machinery,Freedom of Information Act,1966-07-04,,statute,g_proc,,governance,,unsourced,,,FALSE,,,high
+g1972faca,machinery,Federal Advisory Committee Act,1972-10-06,,statute,g_proc,,governance,,unsourced,,,FALSE,,,high
+g1980pra,machinery,Paperwork Reduction Act (creates OIRA),1980-12-11,,statute,g_proc,oira,governance,,unsourced,,,FALSE,,,high
+g1981eo12291,machinery,EO 12291 (OIRA regulatory review),1981-02-17,,eo,g_proc,oira,governance,Cost-benefit review of major rules by OMB,unsourced,,,FALSE,,,high
+g1993eo12866,machinery,EO 12866 (regulatory planning and review),1993-09-30,,eo,g_proc,oira,governance,,unsourced,,,FALSE,,,high
+g1996cra,machinery,Congressional Review Act,1996-03-29,,statute,g_proc,,governance,Expedited procedure for Congress to disapprove agency rules,unsourced,,,FALSE,,,high
+g2019evid,machinery,Foundations for Evidence-Based Policymaking Act,2019-01-14,,statute,g_proc,,governance,"Agency evaluation plans, open data, chief data officers",unsourced,,,FALSE,,,high
+g2024loper,machinery,Loper Bright v. Raimondo (Chevron overruled),2024-06-28,,court,g_proc,,governance,Supreme Court decision ending Chevron deference to agency interpretations,unsourced,,,FALSE,,,high
+t1881garfield,tragedies,Garfield assassinated by a disappointed office-seeker,1881-07-02,,disaster,,g1883pend,governance,"Shot July 2, died September 19, 1881",unsourced,,,FALSE,,,high
+m_csr,movements,Civil service reform movement,1865,1920,movement,,g1883pend,governance,,unsourced,,,FALSE,,,medium
+m_csr_1,movements,Jenckes civil service bill,1865-12,,milestone,m_csr,,governance,Rep. Thomas Jenckes's early merit-system bills,unsourced,,,FALSE,,,medium
+m_csr_2,movements,NY Civil Service Reform Association,1877,,milestone,m_csr,,governance,,unsourced,,,FALSE,,,medium
+m_csr_3,movements,National Civil Service Reform League,1881-08,,milestone,m_csr,,governance,,unsourced,,,FALSE,,,high
+r1937brownlow,reports,Brownlow Committee report,1937-01,,report,,g1939reorg,governance,President's Committee on Administrative Management: 'The President needs help',unsourced,,,FALSE,,,high
+r1949hoover,reports,First Hoover Commission,1949,,report,,,governance,Commission on Organization of the Executive Branch,unsourced,,,FALSE,,,high
+r1955hoover,reports,Second Hoover Commission,1955,,report,,,governance,,unsourced,,,FALSE,,,high
+r2011mettler,reports,"Mettler, The Submerged State",2011,,book,,,governance,How tax expenditures and policies delivered through private actors obscure government's role from citizens,unsourced,,,FALSE,,,high
+dom_pop,datasets,Population & vital statistics,,,domain,,,data,,unsourced,,,FALSE,,,
+dom_health,datasets,Health surveys & surveillance,,,domain,,,data;public-health,,unsourced,,,FALSE,,,
+dom_sci,datasets,Science & genomics,,,domain,,,data;research,,unsourced,,,FALSE,,,
+dom_env,datasets,Earth & environment,,,domain,,,data;environment;space-ocean,,unsourced,,,FALSE,,,
+dom_econ,datasets,"Economy, agriculture & food",,,domain,,,data;land-grant;food-security,,unsourced,,,FALSE,,,
+dom_edu,datasets,Education,,,domain,,,data;research,,unsourced,,,FALSE,,,
+ds_census,datasets,Decennial census,1790,,dataset,dom_pop,census,data,Constitutionally mandated count every ten years,unsourced,,,FALSE,,,high
+ds_census_1,datasets,Every person named on schedules,1850,,milestone,ds_census,,data,,unsourced,,,FALSE,,,high
+ds_census_2,datasets,Punch-card tabulation (Hollerith),1890,,milestone,ds_census,,data,,unsourced,,,FALSE,,,high
+ds_census_3,datasets,Sampling introduced,1940,,milestone,ds_census,,data,,unsourced,,,FALSE,,,high
+ds_longform,datasets,Census long form (sample questions),1940,2000,dataset,dom_pop,census,data,Ended after 2000; replaced by the American Community Survey,unsourced,,,FALSE,,,medium
+ds_acs,datasets,American Community Survey,2005,,dataset,dom_pop,census,data,Continuous successor to the long form,unsourced,,,FALSE,,,high
+ds_dra,datasets,Death Registration Area,1900,1933,dataset,dom_pop,census,data;public-health,Ended by design when all states qualified (1933),unsourced,,,FALSE,,,high
+ds_bra,datasets,Birth Registration Area,1915,1933,dataset,dom_pop,census,data;public-health,Ended by design when all states qualified (1933),unsourced,,,FALSE,,,high
+ds_nvss,datasets,National vital statistics,1933,,dataset,dom_pop,census;nchs,data;public-health,National births and deaths; at NCHS from 1960,unsourced,,,FALSE,,,medium
+ds_cps,datasets,Current Population Survey,1940,,dataset,dom_pop,census;bls,data;workplace-safety,Began as the WPA's Monthly Report on the Labor Force,unsourced,,,FALSE,,,high
+ds_notif,datasets,Notifiable disease reporting,1878,,dataset,dom_health,phs;cdc,data;public-health,Weekly reports authorized by the 1878 Quarantine Act,unsourced,,,FALSE,,,medium
+ds_notif_1,datasets,Morbidity and Mortality Weekly Report,1952,,milestone,ds_notif,,data;public-health,,unsourced,,,FALSE,,,medium
+ds_nhis,datasets,National Health Interview Survey,1957,,dataset,dom_health,nchs,data;public-health,Authorized by the National Health Survey Act (1956),unsourced,,,FALSE,,,high
+ds_nhes,datasets,National Health Examination Survey,1959,1970,dataset,dom_health,nchs,data;public-health,Ended by design; succeeded by NHANES,unsourced,,,FALSE,,,high
+ds_nhanes,datasets,NHANES,1971,,dataset,dom_health,nchs,data;public-health;food-security,National Health and Nutrition Examination Survey,unsourced,,,FALSE,,,high
+ds_nhanes_1,datasets,Becomes continuous,1999,,milestone,ds_nhanes,,data;public-health;food-security,,unsourced,,,FALSE,,,high
+ds_seer,datasets,SEER cancer registries,1973,,dataset,dom_health,nci,data;public-health;research,"Surveillance, Epidemiology, and End Results",unsourced,,,FALSE,,,high
+ds_brfss,datasets,BRFSS,1984,,dataset,dom_health,cdc,data;public-health,Behavioral Risk Factor Surveillance System,unsourced,,,FALSE,,,high
+ds_prams,datasets,PRAMS,1987,,dataset,dom_health,cdc,data;public-health,Pregnancy Risk Assessment Monitoring System,unsourced,,,FALSE,,,high
+ds_wonder,datasets,CDC WONDER,1989,,dataset,dom_health,cdc,data;public-health,Wide-ranging Online Data for Epidemiologic Research; start date uncertain,unsourced,,,FALSE,,,low
+ds_vaers,datasets,VAERS,1990,,dataset,dom_health,cdc;fda,data;public-health;food-drug,"Vaccine Adverse Event Reporting System, under the 1986 Vaccine Injury Act",unsourced,,,FALSE,,,high
+ds_yrbss,datasets,Youth Risk Behavior Survey,1991,,dataset,dom_health,cdc,data;public-health,,unsourced,,,FALSE,,,high
+ds_foodnet,datasets,FoodNet,1996,,dataset,dom_health,cdc;fsis;fda,data;public-health;food-drug,Foodborne Diseases Active Surveillance Network,unsourced,,,FALSE,,,high
+ds_medline,datasets,Index Medicus to PubMed,1879,,dataset,dom_sci,nlm,data;research,Biomedical literature index,unsourced,,,FALSE,,,high
+ds_medline_1,datasets,MEDLARS,1964,,milestone,ds_medline,,data;research,,unsourced,,,FALSE,,,high
+ds_medline_2,datasets,MEDLINE online,1971,,milestone,ds_medline,,data;research,,unsourced,,,FALSE,,,high
+ds_medline_3,datasets,PubMed,1996,,milestone,ds_medline,,data;research,,unsourced,,,FALSE,,,high
+ds_pdb,datasets,Protein Data Bank,1971,,dataset,dom_sci,d_doe;nsf,data;research,Founded at Brookhaven National Laboratory,unsourced,,,FALSE,,,high
+ds_pdb_1,datasets,RCSB assumes management,1998,,milestone,ds_pdb,,data;research,,unsourced,,,FALSE,,,medium
+ds_genbank,datasets,GenBank,1982,,dataset,dom_sci,ncbi;d_doe,data;research,Began at Los Alamos National Laboratory,unsourced,,,FALSE,,,high
+ds_genbank_1,datasets,Moves to NCBI,1992,,milestone,ds_genbank,,data;research,,unsourced,,,FALSE,,,high
+ds_hgp,datasets,Human Genome Project,1990,2003,dataset,dom_sci,nhgri;d_doe,data;research;extramural,Ended by design on completion,unsourced,,,FALSE,,,high
+ds_hgp_1,datasets,Bermuda Principles (rapid data release),1996,,milestone,ds_hgp,,data;research;extramural,,unsourced,,,FALSE,,,high
+ds_hgp_2,datasets,Working draft published,2001-02,,milestone,ds_hgp,,data;research;extramural,,unsourced,,,FALSE,,,high
+ds_hgp_3,datasets,Completion announced,2003-04,,milestone,ds_hgp,,data;research;extramural,,unsourced,,,FALSE,,,high
+ds_weather,datasets,National weather observations,1870,,dataset,dom_env,weather,data;space-ocean,,unsourced,,,FALSE,,,high
+ds_weather_1,datasets,Cooperative Observer Program,1890,,milestone,ds_weather,,data;space-ocean,,unsourced,,,FALSE,,,medium
+ds_keeling,datasets,Mauna Loa CO2 record,1958,,dataset,dom_env,weather,data;environment,Begun by C. D. Keeling (Scripps); continued with NOAA,unsourced,,,FALSE,,,high
+ds_landsat,datasets,Landsat,1972,,dataset,dom_env,nasa;usgs,data;environment;space-ocean,Earth-observing satellites,unsourced,,,FALSE,,,high
+ds_landsat_1,datasets,Archive made free,2008,,milestone,ds_landsat,,data;environment;space-ocean,,unsourced,,,FALSE,,,high
+ds_tri,datasets,Toxics Release Inventory,1987,,dataset,dom_env,epa,data;environment,Required by EPCRA (1986),unsourced,,,FALSE,,,high
+ds_bdd,datasets,NOAA billion-dollar disasters database,1980,,dataset,dom_env,weather,data;environment,Covers events from 1980; status after 2024 not recorded here,unsourced,,,FALSE,,,medium
+ds_ghgrp,datasets,Greenhouse Gas Reporting Program,2010,,dataset,dom_env,epa,data;environment,Status after 2024 not recorded here,unsourced,,,FALSE,,,high
+ds_crop,datasets,USDA crop reports,1863,,dataset,dom_econ,d_usda,data;land-grant,,unsourced,,,FALSE,,,medium
+ds_agcensus,datasets,Census of Agriculture,1840,,dataset,dom_econ,census;d_usda,data;land-grant,,unsourced,,,FALSE,,,high
+ds_agcensus_1,datasets,Transferred to USDA,1997,,milestone,ds_agcensus,,data;land-grant,,unsourced,,,FALSE,,,high
+ds_cpi,datasets,Consumer Price Index,1919,,dataset,dom_econ,bls,data,"First published 1919, with data from 1913",unsourced,,,FALSE,,,medium
+ds_foodsec,datasets,Household food security reports,1995,,dataset,dom_econ,d_usda,data;food-security,Status after 2024 not recorded here,unsourced,,,FALSE,,,high
+ds_naep,datasets,NAEP,1969,,dataset,dom_edu,d_hhs;d_ed,data,National Assessment of Educational Progress,unsourced,,,FALSE,,,medium
+ds_digest,datasets,Digest of Education Statistics,1962,,dataset,dom_edu,d_hhs;d_ed,data,,unsourced,,,FALSE,,,high
+s1956nhsa,statutes,National Health Survey Act,1956-07-03,,statute,,phs;nchs,data;public-health,Authorized continuing national health surveys,unsourced,,,FALSE,,,high
+t1889flu,pandemics,Russian flu pandemic,1889-12,1890-03,pandemic,,,public-health,,unsourced,,,FALSE,,,medium
+t1916polio,pandemics,Polio epidemic (Northeast),1916-06,1916-11,epidemic,,,public-health,New York City at its center,unsourced,,,FALSE,,,high
+t1957flu,pandemics,Asian flu pandemic (H2N2),1957-09,1958-03,pandemic,,,public-health,,unsourced,,,FALSE,,,high
+t1968flu,pandemics,Hong Kong flu pandemic (H3N2),1968-09,1969-03,pandemic,,,public-health,,unsourced,,,FALSE,,,high
+t2009flu,pandemics,H1N1 influenza pandemic,2009-04,2010-08,pandemic,,,public-health,WHO pandemic declaration June 2009 to August 2010,unsourced,,,FALSE,,,high
+t2016zika,pandemics,Zika virus,2015,2016,epidemic,,,public-health;international,,unsourced,,,FALSE,,,high
+t2022mpox,pandemics,Mpox outbreak,2022-05,2023-05,epidemic,,,public-health,U.S. public health emergency August 2022 to January 2023,unsourced,,,FALSE,,,medium
+e1800water,pandemics,Waterhouse introduces vaccination in the U.S.,1800,,landmark,,,public-health,"Benjamin Waterhouse, Boston",unsourced,,,FALSE,,,high
+e1949pox,pandemics,Last smallpox case in the U.S.,1949,,landmark,,,public-health,Texas outbreak,unsourced,,,FALSE,,,high
+e1967pox,pandemics,Intensified Smallpox Eradication Programme,1967-01,1980-05-08,campaign,,,public-health;international,"WHO program, led by D. A. Henderson, with CDC support; WHO had resolved on eradication in 1959",unsourced,,,FALSE,,,high
+e1971pox,pandemics,U.S. ends routine smallpox vaccination,1971,,landmark,,,public-health,Public Health Service recommendation,unsourced,,,FALSE,,,medium
+e1977pox,pandemics,Last natural smallpox case (Somalia),1977-10,,landmark,,,public-health;international,Ali Maow Maalin,unsourced,,,FALSE,,,high
+e1980pox,pandemics,WHO declares smallpox eradicated,1980-05-08,,landmark,,,public-health;international,,unsourced,,,FALSE,,,high
+e1938nfip,pandemics,National Foundation for Infantile Paralysis founded,1938-01-03,,landmark,,,public-health;research,Later the March of Dimes; funded Salk's and Sabin's work,unsourced,,,FALSE,,,high
+e1954salk,pandemics,Salk vaccine field trial (Francis),1954-04,1955-04-12,campaign,,,public-health;research,"Largest public health experiment of its time; results announced April 12, 1955",unsourced,,,FALSE,,,high
+e1961sabin,pandemics,Sabin oral polio vaccine licensed,1961-08,,landmark,,,public-health,Types licensed 1961-1962,unsourced,,,FALSE,,,medium
+e1979polio,pandemics,Last wild polio case in the U.S.,1979,,landmark,,,public-health,,unsourced,,,FALSE,,,high
+e1988gpei,pandemics,Global Polio Eradication Initiative,1988-05,,campaign,,,public-health;international,"WHO, Rotary, CDC, UNICEF; ongoing",unsourced,,,FALSE,,,high
+e1994polio,pandemics,Americas certified polio-free,1994-09,,landmark,,,public-health;international,,unsourced,,,FALSE,,,high
+e1963measles,pandemics,Measles vaccine licensed,1963-03,,landmark,,,public-health,,unsourced,,,FALSE,,,high
+e2000measles,pandemics,Measles declared eliminated in the U.S.,2000,,landmark,,,public-health,No continuous endemic transmission for 12 months,unsourced,,,FALSE,,,high
+e1901gorgas,pandemics,"Gorgas yellow fever campaigns (Havana, Panama)",1901-02,1906,campaign,,,public-health;military-medicine,Mosquito control after the Reed Board's findings,unsourced,,,FALSE,,,high
+e1909hook,pandemics,Rockefeller Sanitary Commission (hookworm),1909-10,1914-12,campaign,,,public-health,"Southern states, with state boards of health",unsourced,,,FALSE,,,high
+e1917btb,pandemics,Bovine tuberculosis eradication program,1917,,campaign,,,public-health;land-grant;food-drug,"USDA Bureau of Animal Industry, with the states",unsourced,,,FALSE,,,high
+e1947malaria,pandemics,National Malaria Eradication Program,1947-07,1951,campaign,,,public-health,CDC; the United States was considered malaria-free by about 1951,unsourced,,,FALSE,,,high
+e1955malaria,pandemics,WHO Global Malaria Eradication Programme,1955,1969,campaign,,,public-health;international,Abandoned as a goal in 1969,unsourced,,,FALSE,,,high
+e1986guinea,pandemics,Guinea worm eradication campaign,1986,,campaign,,,public-health;international,Carter Center with CDC and WHO; ongoing,unsourced,,,FALSE,,,high
+e2011rinder,pandemics,Rinderpest declared eradicated,2011-06,,landmark,,,public-health;international;land-grant,Second disease ever eradicated; an animal disease,unsourced,,,FALSE,,,high
+u_landgrant,univlaw,Land-grant system,,,strand,,,land-grant;extramural,"1862, 1890 and 1994 institutions and their funding acts",unsourced,,,FALSE,,,
+u_grantcoll,univlaw,Grant-college programs,,,strand,,,land-grant;extramural,Programs modeled on the land-grant idea,unsourced,,,FALSE,,,
+u_access,univlaw,Students & access,,,strand,,,research;extramural,Federal investment in students,unsourced,,,FALSE,,,
+u_research,univlaw,Research capacity,,,strand,,,research;extramural,Federal investment in university research,unsourced,,,FALSE,,,
+u1935bj,univlaw,Bankhead-Jones Act,1935-06-29,,statute,u_landgrant,oes;ext,land-grant;extramural,Added funding for land-grant research and teaching,unsourced,,,FALSE,,,medium
+u1962ms,univlaw,McIntire-Stennis Act,1962-10-10,,statute,u_landgrant,oes,land-grant;extramural,Cooperative forestry research at state forestry schools,unsourced,,,FALSE,,,medium
+u1972terr,univlaw,Land-grant status for Guam and the Virgin Islands,1972-06-23,,statute,u_landgrant,oes,land-grant,Education Amendments of 1972; D.C. and other territories also gained status around this period. Check dates,unsourced,,,FALSE,,,low
+u1977ea,univlaw,Evans-Allen research funding (1890 institutions),1977-09-29,,statute,u_landgrant,oes,land-grant;extramural,"Food and Agriculture Act of 1977, sec. 1445; research funds for the 1890 institutions",unsourced,,,FALSE,,,medium
+u1994eq,univlaw,Equity in Educational Land-Grant Status Act,1994-10-20,,statute,u_landgrant,oes;d_usda,land-grant;extramural,Land-grant status for 29 tribal colleges (36 today); part of the Improving America's Schools Act,usda-1994-pr,"Press release, para. 1",,TRUE,Claude (web source),2026-12-15,high
+u1966sea,univlaw,National Sea Grant College and Program Act,1966-10-15,,statute,u_grantcoll,nsf;weather,land-grant;extramural;space-ocean,Began under NSF; moved to NOAA in 1970,unsourced,,,FALSE,,,high
+u1980urban,univlaw,Urban Grant University Program,1980-10-03,,statute,u_grantcoll,d_ed,extramural,"Education Amendments of 1980, Title XI; appropriations authorized for FY1981-1985, program later rewritten; little evidence it was substantially funded",pl-96-374,Title XI,,TRUE,Claude (web source),2026-12-15,medium
+u1988space,univlaw,National Space Grant College and Fellowship Program,1988,,statute,u_grantcoll,nasa,extramural;space-ocean,Authorized in NASA's FY1988 authorization; check whether enactment was 1987 or 1988,unsourced,,,FALSE,,,low
+u2003sun,univlaw,Sun Grant Research Initiative Act,2003,,statute,u_grantcoll,oes,land-grant;extramural,"Bioenergy research through land-grant regional centers; reauthorized in the 2008, 2014 and 2018 farm bills",sungrant-auth,Sec. 778 short title,,transcribed,,,medium
+u1944gi,univlaw,Servicemen's Readjustment Act (GI Bill),1944-06-22,,statute,u_access,va,research;extramural,Tuition and stipends for veterans,unsourced,,,FALSE,,,high
+u1965hea,univlaw,Higher Education Act,1965-11-08,,statute,u_access,d_hhs;d_ed,research,,unsourced,,,FALSE,,,high
+u1972pell,univlaw,Basic Educational Opportunity Grants (later Pell Grants),1972-06-23,,statute,u_access,d_hhs;d_ed,research,"Education Amendments of 1972, which also enacted Title IX",unsourced,,,FALSE,,,high
+u1978tcc,univlaw,Tribally Controlled Community College Assistance Act,1978-10-17,,statute,u_access,d_int,research,,unsourced,,,FALSE,,,medium
+u1979epscor,univlaw,NSF EPSCoR,1979,,program,u_research,nsf,research;extramural,Steers research funding to states that receive little of it,unsourced,,,FALSE,,,medium
+u2024engines,univlaw,NSF Regional Innovation Engines: first awards,2024-01-29,,program,u_research,nsf,research;extramural,Ten engines; NSF called it the broadest place-based S&T investment since the Morrill Act,nsf-engines,Cohort 1 announcement,,TRUE,Claude (web source),2026-12-15,high

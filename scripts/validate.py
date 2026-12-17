@@ -74,6 +74,11 @@ for s in T["sessions"]:
     for x in s["source_id"].split(";"):
         if x not in SRC: err(f"sessions {s['session_id']}: unknown source_id")
 
+# ---- enabling-legislation citations
+for e in T["events"]:
+    for c in [x.strip() for x in e.get("law_cite", "").split(";") if x.strip()]:
+        if not re.fullmatch(r"\d+ Stat\. \d+", c): err(f"events {e['id']}: law_cite '{c}' is not in the form 'N Stat. P'")
+
 # ---- verification queue
 def needs(r): return r.get("verified") != "TRUE"
 queue = []

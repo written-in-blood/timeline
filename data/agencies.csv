@@ -4,8 +4,8 @@ a002,d_war,National Military Establishment,1947-09-18,1949-08-10,DoD,,unsourced,
 a003,d_war,Department of Defense,1949-08-10,,DoD,Navy Department (1798) also merged in 1947,unsourced,,FALSE,,,high
 a004,d_treas,Department of the Treasury,1789,,Treasury,Home of PHS until 1939 and of the Coast Guard until 1967,unsourced,,FALSE,,,high
 a005,d_int,Department of the Interior,1849,,Interior,,unsourced,,FALSE,,,high
-a006,d_usda,Department of Agriculture (non-cabinet),1862-05-15,1889-02-09,USDA,Commissioner-led; elevated to cabinet 1889,unsourced,,FALSE,,,high
-a007,d_usda,Department of Agriculture,1889-02-09,,USDA,,unsourced,,FALSE,,,high
+a006,d_usda,Department of Agriculture (non-cabinet),1862-05-15,1889-02-09,USDA,"Created by the act of May 15, 1862 (12 Stat. 387); headed by a Commissioner of Agriculture without Cabinet rank.",nara-guide,"RG 16, secs. 16.1, 16.3",TRUE,Cynthia Gibas,2026-12-17,high
+a007,d_usda,Department of Agriculture,1889-02-09,,USDA,"Became a Cabinet department under a Secretary of Agriculture by the act of Feb 9, 1889 (25 Stat. 659).",nara-guide,"RG 16, secs. 16.1, 16.3",TRUE,Cynthia Gibas,2026-12-17,high
 a008,d_comm,Dept of Commerce and Labor,1903-02-14,1913-03-04,Commerce,,unsourced,,FALSE,,,high
 a009,d_comm,Department of Commerce,1913-03-04,,Commerce,,unsourced,,FALSE,,,high
 a010,d_labor,Bureau of Labor (Interior),1884,1888,Interior,,unsourced,,FALSE,,,medium
@@ -24,16 +24,18 @@ a022,fda,Bureau of Chemistry,1901-07-01,1927-07-01,USDA,"Redesignated from the D
 a023,fda,"Food, Drug, and Insecticide Admin.",1927-07-01,1930-07-01,USDA,,unsourced,,FALSE,,,high
 a024,fda,Food and Drug Administration,1930-07-01,1940-06-30,USDA,,unsourced,,FALSE,,,high
 a025,fda,Food and Drug Administration,1940-06-30,,HHS-line,FSA 1940; HEW 1953; within PHS from 1968; HHS 1980,unsourced,,FALSE,,,high
-a026,bai,Bureau of Animal Industry,1884-05-29,1953,USDA,Federal meat inspection from 1891/1906,unsourced,,FALSE,,,high
-a027,bai,Agricultural Research Service,1953,,USDA,"Absorbed BAI, Bureau of Plant Industry and others",unsourced,,FALSE,,,high
+a026,bai,Bureau of Animal Industry,1884-05-29,1953-11-02,USDA,"Established by the act of May 29, 1884 (23 Stat. 31), combining the Veterinary Division's research with the Treasury Cattle Commission's enforcement. Abolished by Secretary's Memorandum 1320, supp. 4 (Nov 2, 1953); successor: Agricultural Research Service.",nara-guide,"RG 17, secs. 17.1-17.2",TRUE,Cynthia Gibas,2026-12-17,high
+a027,bai,Agricultural Research Service,1953-11-02,,USDA,"Established by Secretary's Memorandum 1320, supp. 4 (Nov 2, 1953), succeeding the Bureau of Animal Industry and other research bureaus.",nara-guide,"RG 17, sec. 17.1",TRUE,Cynthia Gibas,2026-12-17,high
 a028,fsis,Food Safety and Quality Service,1977,1981,USDA,,unsourced,,FALSE,,,medium
 a029,fsis,Food Safety and Inspection Service,1981,,USDA,,unsourced,,FALSE,,,high
-a030,oes,Office of Experiment Stations,1888,1961,USDA,Coordinated Hatch Act stations,unsourced,,FALSE,,,high
-a031,oes,Cooperative State Research Service,1961,1994,USDA,,unsourced,,FALSE,,,medium
+a030,oes,Office of Experiment Stations,1888-10-01,1953-11-02,USDA,"Established Oct 1, 1888, pursuant to the Hatch Act (24 Stat. 440). Transferred to the Agricultural Research Service by Secretary's Memorandum 1320 (1953).",nara-guide,"RG 164, sec. 164.2",TRUE,Cynthia Gibas,2026-12-17,high
+a185,oes,State Experiment Stations Division (ARS),1953-11-02,1961-09-01,USDA,"Experiment station work inside the Agricultural Research Service until the division separated as the Cooperative State Experiment Station Service (Sept 1, 1961).",nara-guide,"RG 164, sec. 164.2",TRUE,Cynthia Gibas,2026-12-17,high
+a031,oes,CSESS / CSRS,1961-09-01,1994,USDA,"Cooperative State Experiment Station Service from Sept 1, 1961 (Secretary's Memorandum 1462); Cooperative State Research Service from 1963 (briefly the Cooperative Research staff of the Science and Education Administration, 1978-81). Start verified; 1994 end not yet checked.",unsourced,"RG 164, secs. 164.1-164.2",FALSE,,,medium
 a032,oes,CSREES,1994,2009-10-01,USDA,Absorbed Extension Service 1994,unsourced,,FALSE,,,high
 a033,oes,National Institute of Food and Agriculture,2009-10-01,,USDA,Created by 2008 Farm Bill,unsourced,,FALSE,,,high
 a034,ext,Extension Service,1914,1994,USDA,Smith-Lever cooperative extension; name varied (States Relations Service 1915-23),unsourced,,FALSE,,,medium
-a035,forest,Division of Forestry,1881,1901,USDA,Forestry agent position from 1876,unsourced,,FALSE,,,medium
+a184,forest,Forestry special agent,1876-08-30,1881,USDA,"Special agent appointed Aug 30, 1876, under the act of Aug 15, 1876 (19 Stat. 167), to study general forest conditions.",nara-guide,"RG 95, sec. 95.2",TRUE,Cynthia Gibas,2026-12-17,high
+a035,forest,Division of Forestry,1881,1901,USDA,"Established in USDA in 1881; superseded by the Bureau of Forestry, created by the act of Mar 2, 1901 (31 Stat. 929). Year precision.",nara-guide,"RG 95, secs. 95.1-95.2",TRUE,Cynthia Gibas,2026-12-17,high
 a036,forest,Bureau of Forestry,1901,1905-02-01,USDA,,unsourced,,FALSE,,,high
 a037,forest,Forest Service,1905-02-01,,USDA,Reserves transferred from Interior,unsourced,,FALSE,,,high
 a038,scs,Soil Erosion Service,1933,1935,Interior,Hugh Hammond Bennett,unsourced,,FALSE,,,high
@@ -104,7 +106,7 @@ a102,nrc,Nuclear Regulatory Commission,1975-01-19,,Independent,,unsourced,,FALSE
 a103,usaid,USAID,1961-11-03,2025-07-01,Independent,Wound down 2025; remaining functions moved to State. Verify end date,unsourced,,FALSE,,,medium
 a104,weather,Signal Service weather division,1870-02-09,1891,War,Army Signal Service storm warnings,unsourced,,FALSE,,,high
 a105,weather,Weather Bureau,1891,1940-06-30,USDA,"Organic Act 1890, operating July 1891",unsourced,,FALSE,,,high
-a106,weather,Weather Bureau,1940-06-30,1965-07-13,Commerce,,unsourced,,FALSE,,,high
+a106,weather,Weather Bureau,1940-06-30,1965-07-13,Commerce,"Moved to Commerce by Reorganization Plan No. IV of 1940 (effective June 30, 1940); transferred to ESSA by Reorganization Plan No. 2 of 1965 (effective July 13, 1965).",nara-guide,"RG 27, sec. 27.1",TRUE,Cynthia Gibas,2026-12-17,high
 a107,weather,ESSA,1965-07-13,1970-10-03,Commerce,Environmental Science Services Administration (absorbed Coast & Geodetic Survey),unsourced,,FALSE,,,high
 a108,weather,NOAA,1970-10-03,,Commerce,National Weather Service within NOAA,unsourced,,FALSE,,,high
 a109,coast,Survey of the Coast,1807-02-10,1836,Treasury,Ferdinand Hassler,unsourced,,FALSE,,,high
@@ -166,7 +168,7 @@ a164,afeb,Armed Forces Epidemiological Board,1941,2008,DoD-unit,Began as Board f
 a165,usamriid,USAMRIID,1969,,DoD,,unsourced,,FALSE,,,medium
 a166,usuhs,Uniformed Services University,1972,,DoD,,unsourced,,FALSE,,,high
 a167,dha,Defense Health Agency,2013-10-01,,DoD,,unsourced,,FALSE,,,high
-a168,d_usda,Patent Office agricultural work,1839,1862-05-15,State-Interior,Congress funded seed distribution and agricultural statistics via the Commissioner of Patents (Henry Ellsworth); Agricultural Division later. Patent Office moved from State to Interior 1849,unsourced,,FALSE,,,medium
+a168,d_usda,Patent Office agricultural work,1839-03-03,1862-05-15,State-Interior,"Agricultural Division of the Patent Office: in the Department of State from 1839 (act of Mar 3, 1839, 5 Stat. 354), in the Department of the Interior from 1849 (9 Stat. 325), until the Department of Agriculture took over its functions in 1862.",nara-guide,"RG 16, secs. 16.1-16.2",TRUE,Cynthia Gibas,2026-12-17,high
 a169,vaccine,U.S. Vaccine Agency,1813-02-27,1822-05-04,Independent,"Vaccine Act of 1813; agent James Smith distributed cowpox vaccine by mail; repealed after the 1821 Tarboro, NC smallpox mix-up",unsourced,,FALSE,,,medium
 a170,steam,Steamboat inspectors (1838 Act),1838-07-07,1852-08-30,Independent,Inspectors appointed by federal district judges; widely regarded as ineffective,unsourced,,FALSE,,,medium
 a171,d_state,Department of State,1789,,State,Home of the Patent Office until 1849,unsourced,,FALSE,,,high
