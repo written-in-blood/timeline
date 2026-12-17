@@ -10,6 +10,7 @@
 - Bleeding Kansas verified against the National Park Service and extended from 1854-1859 to 1854 - Jan 29, 1861 (Kansas statehood). New source: nps-bleedingks.
 - Indian removal verified against the Library of Congress guide: now May 28, 1830 (Removal Act) to 1839 (end of the Cherokee Trail of Tears), was 1830-1850. New source: loc-removal.
 - Cold War verified against the State Department's Office of the Historian: Mar 12, 1947 (Truman Doctrine) to Dec 25, 1991 (formal dissolution of the USSR; was Dec 26). New source: osh-milestones. All rows in the wars track are now verified.
+- Division of Chemistry (May 15, 1862 - July 1, 1901; start was year-only, low confidence) and Bureau of Chemistry (July 1, 1901 - July 1, 1927) verified against the National Archives Guide to Federal Records, RG 97. New source: nara-guide.
 
 ## 2026-12-17: Verification progress bar
 - Draft banner shows a progress bar: agency and event rows verified out of all curated rows (same rule as `scripts/validate.py`).

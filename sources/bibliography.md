@@ -13,6 +13,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - Drexler, K. (n.d.). *Indian Removal Act: Primary documents in American history* [Research guide]. Library of Congress. Retrieved December 17, 2026, from https://guides.loc.gov/indian-removal-act *(citation details unchecked)*
 - Education Amendments of 1980, Pub. L. No. 96-374, 94 Stat. 1367 (1980). Retrieved December 15, 2026, from https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg1367.pdf *(citation details unchecked)*
 - Gibas, C. (2027). *CTCM 2530-H71: Written in blood: How science and government collaborate to protect public safety* [Course syllabus]. University of North Carolina at Charlotte.
+- National Archives and Records Administration. (n.d.). *Guide to federal records in the National Archives of the United States*. Retrieved December 17, 2026, from https://www.archives.gov/research/guide-fed-records *(citation details unchecked)*
 - National Bureau of Economic Research. (n.d.). *US business cycle expansions and contractions* [Data set]. Retrieved December 14, 2026, from https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions *(citation details unchecked)*
 - National Center for Education Statistics. (2011). *Digest of education statistics, 2010* (Table 279). Retrieved December 15, 2026, from https://nces.ed.gov/programs/digest/d10/tables/dt10_279.asp *(citation details unchecked)*
 - National Center for Education Statistics. (2024). *Digest of education statistics, 2023* (Table 318.10). Retrieved December 14, 2026, from https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp *(citation details unchecked)*
@@ -71,3 +72,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `nps-bleedingks` | events.csv: Bleeding Kansas (span) | 2026-12-17 | Date is the page's last update. |
 | `loc-removal` | events.csv: Indian removal (Removal Act date; Trail of Tears years) | 2026-12-17 | Guide is updated continually; checked 2026-12-17. |
 | `osh-milestones` | events.csv: Cold War (start and end dates) | 2026-12-17 | Locator column holds the specific page URLs. |
+| `nara-guide` | agencies.csv: establishment, renaming, transfer and abolition dates of agencies, with statutory authority | 2026-12-17 | Locator gives record group and section, e.g. 'RG 97, sec. 97.2'. Each record group's administrative history cites the act or order behind each change. |

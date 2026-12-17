@@ -19,8 +19,8 @@ a017,d_dot,Department of Transportation,1967-04-01,,DOT,Act signed Oct 1966,unso
 a018,d_doe,Energy Research and Development Admin.,1975-01-19,1977-10-01,Independent,,unsourced,,FALSE,,,high
 a019,d_doe,Department of Energy,1977-10-01,,DOE,DOE launched the Human Genome Initiative 1986,unsourced,,FALSE,,,high
 a020,d_dhs,Dept of Homeland Security,2003-03-01,,DHS,Act Nov 2002,unsourced,,FALSE,,,high
-a021,fda,Division of Chemistry,1862,1901-07-01,USDA,USDA chemist appointed 1862; 'Division' naming date uncertain,unsourced,,FALSE,,,low
-a022,fda,Bureau of Chemistry,1901-07-01,1927-07-01,USDA,"Harvey W. Wiley, chief chemist 1883-1912; enforced the 1906 Act",unsourced,,FALSE,,,high
+a021,fda,Division of Chemistry,1862-05-15,1901-07-01,USDA,"Established under the act creating the Department of Agriculture (12 Stat. 387), May 15, 1862.",nara-guide,"RG 97, sec. 97.2",TRUE,Cynthia Gibas,2026-12-17,high
+a022,fda,Bureau of Chemistry,1901-07-01,1927-07-01,USDA,"Redesignated from the Division of Chemistry effective July 1, 1901 (31 Stat. 930, Mar 2, 1901). Consolidated with the Bureau of Soils effective July 1, 1927 (44 Stat. 991); its regulatory functions went to the new Food, Drug, and Insecticide Administration.",nara-guide,"RG 97, secs. 97.2-97.3",TRUE,Cynthia Gibas,2026-12-17,high
 a023,fda,"Food, Drug, and Insecticide Admin.",1927-07-01,1930-07-01,USDA,,unsourced,,FALSE,,,high
 a024,fda,Food and Drug Administration,1930-07-01,1940-06-30,USDA,,unsourced,,FALSE,,,high
 a025,fda,Food and Drug Administration,1940-06-30,,HHS-line,FSA 1940; HEW 1953; within PHS from 1968; HHS 1980,unsourced,,FALSE,,,high
