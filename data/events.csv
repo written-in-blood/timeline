@@ -165,40 +165,40 @@ w21c,wars,Third Seminole War,1855-12-20,1858-05,war,,,,"Also called the Billy Bo
 w22,wars,Nat Turner's rebellion,1831-08-21,,unrest,,,,"Revolt against enslavement in Southampton County, Virginia; suppressed within about 48 hours.",zinn-ed,https://www.zinnedproject.org/news/tdih/nat-turner-launches-rebellion/,,TRUE,Cynthia Gibas,2026-12-17,high
 w23,wars,Indian removal (Trail of Tears),1830-05-28,1839,war,,,,"From Jackson's signing of the Indian Removal Act (May 28, 1830) to the forced removal of the Cherokees west in the fall and winter of 1838-1839 (the Trail of Tears). Removals of some other nations continued into the 1840s.",loc-removal,https://guides.loc.gov/indian-removal-act,,TRUE,Cynthia Gibas,2026-12-17,high
 w24,wars,Mexican-American War,1846-04-25,1848-02-02,war,,,,"Attack on Capt. Seth Thornton's detachment, cited by Polk in declaring that a state of war existed, to the signing of the Treaty of Guadalupe Hidalgo (Senate ratification Mar 10, 1848).",cmh-30-21,"pp. 180, 192",,TRUE,Cynthia Gibas,2026-12-16,high
-r01,crises,NBER recession,1857-06,1858-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r02,crises,NBER recession,1860-10,1861-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r03,crises,NBER recession,1865-04,1867-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r04,crises,NBER recession,1869-06,1870-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r05,crises,NBER recession,1873-10,1879-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r06,crises,NBER recession,1882-03,1885-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r07,crises,NBER recession,1887-03,1888-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r08,crises,NBER recession,1890-07,1891-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r09,crises,NBER recession,1893-01,1894-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r10,crises,NBER recession,1895-12,1897-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r11,crises,NBER recession,1899-06,1900-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r12,crises,NBER recession,1902-09,1904-08,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r13,crises,NBER recession,1907-05,1908-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r14,crises,NBER recession,1910-01,1912-01,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r15,crises,NBER recession,1913-01,1914-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r16,crises,NBER recession,1918-08,1919-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r17,crises,NBER recession,1920-01,1921-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r18,crises,NBER recession,1923-05,1924-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r19,crises,NBER recession,1926-10,1927-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r20,crises,NBER recession,1929-08,1933-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r21,crises,NBER recession,1937-05,1938-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r22,crises,NBER recession,1945-02,1945-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r23,crises,NBER recession,1948-11,1949-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r24,crises,NBER recession,1953-07,1954-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r25,crises,NBER recession,1957-08,1958-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r26,crises,NBER recession,1960-04,1961-02,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r27,crises,NBER recession,1969-12,1970-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r28,crises,NBER recession,1973-11,1975-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r29,crises,NBER recession,1980-01,1980-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r30,crises,NBER recession,1981-07,1982-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r31,crises,NBER recession,1990-07,1991-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r32,crises,NBER recession,2001-03,2001-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r33,crises,NBER recession,2007-12,2009-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
-r34,crises,NBER recession,2020-02,2020-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,transcribed,,,high
+r01,crises,NBER recession,1857-06,1858-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r02,crises,NBER recession,1860-10,1861-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r03,crises,NBER recession,1865-04,1867-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r04,crises,NBER recession,1869-06,1870-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r05,crises,NBER recession,1873-10,1879-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r06,crises,NBER recession,1882-03,1885-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r07,crises,NBER recession,1887-03,1888-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r08,crises,NBER recession,1890-07,1891-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r09,crises,NBER recession,1893-01,1894-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r10,crises,NBER recession,1895-12,1897-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r11,crises,NBER recession,1899-06,1900-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r12,crises,NBER recession,1902-09,1904-08,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r13,crises,NBER recession,1907-05,1908-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r14,crises,NBER recession,1910-01,1912-01,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r15,crises,NBER recession,1913-01,1914-12,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r16,crises,NBER recession,1918-08,1919-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r17,crises,NBER recession,1920-01,1921-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r18,crises,NBER recession,1923-05,1924-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r19,crises,NBER recession,1926-10,1927-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r20,crises,NBER recession,1929-08,1933-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r21,crises,NBER recession,1937-05,1938-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r22,crises,NBER recession,1945-02,1945-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r23,crises,NBER recession,1948-11,1949-10,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r24,crises,NBER recession,1953-07,1954-05,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r25,crises,NBER recession,1957-08,1958-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r26,crises,NBER recession,1960-04,1961-02,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r27,crises,NBER recession,1969-12,1970-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r28,crises,NBER recession,1973-11,1975-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r29,crises,NBER recession,1980-01,1980-07,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r30,crises,NBER recession,1981-07,1982-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r31,crises,NBER recession,1990-07,1991-03,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r32,crises,NBER recession,2001-03,2001-11,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r33,crises,NBER recession,2007-12,2009-06,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
+r34,crises,NBER recession,2020-02,2020-04,recession,,,,Peak to trough,nber-cycles,Peak and trough months,,TRUE,Cynthia Gibas,2026-12-17,high
 f01,crises,Panic of 1857,1857-08-24,,panic,,,,Ohio Life Insurance and Trust failure,unsourced,,,FALSE,,,high
 f02,crises,Panic of 1873,1873-09-18,,panic,,,,Jay Cooke & Co.; 'Long Depression',unsourced,,,FALSE,,,high
 f03,crises,Panic of 1884,1884-05,,panic,,,,,unsourced,,,FALSE,,,high

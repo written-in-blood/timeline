@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17: NBER recessions verified
+- All 34 NBER recession rows marked verified after a spot-check against the NBER table (1882-85, 1920-21, 1929-33, 2020 all match).
+
 ## 2026-12-17: Editorial groupings not counted as unverified
 - Strand and domain rows (the project's own groupings) show as "editorial" in the Data table, no longer appear under the unverified filter, and are left out of the About-page counts, matching `scripts/validate.py`.
 

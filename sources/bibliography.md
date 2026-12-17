@@ -42,7 +42,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 
 | ID | Supplies | Accessed | Notes |
 |---|---|---|---|
-| `nber-cycles` | events.csv: NBER recession rows (crises track) | 2026-12-14 | Peak and trough months; cycles begin with the December 1854 trough. |
+| `nber-cycles` | events.csv: NBER recession rows (crises track) | 2026-12-14 | Peak and trough months; cycles begin with the December 1854 trough. Spot-checked against the NBER table 2026-12-17 by Cynthia Gibas (recessions 1882-85, 1920-21, 1929-33, 2020); all 34 marked verified. |
 | `maddison-2023` | raw/maddison_gdppc_usa.csv (original dataset) | not yet accessed | Original publication; values retrieved via Our World in Data (owid-maddison). Units: 2011 international dollars. Verify full citation details. |
 | `owid-maddison` | raw/maddison_gdppc_usa.csv | 2026-12-14 | 1850-2022 retrieved 2026-12-14; 1800-1849 retrieved 2026-12-15. CC BY 4.0. |
 | `census-decennial` | raw/census_population.csv; denominator for all per-1,000 series | not yet accessed | NOT YET ACCESSED for this project: counts drafted from general knowledge. 1870 count is the official (unadjusted) figure. |

@@ -19,7 +19,6 @@ Verify the raw extract in `data/raw/` against its source, then record it in `dat
 | `nsf-sed` | transcribed | 66 |
 | `opm-1940` | transcribed | 75 |
 | `owid-maddison` | transcribed | 223 |
-| `nber-cycles` (events) | transcribed | 34 |
 
 ## Curated rows, low confidence first
 
