@@ -5,6 +5,7 @@
 - Philippine-American War (Feb 4, 1899 - July 4, 1902) verified against *American Military History*, pp. 361, 365.
 - Nat Turner's rebellion (Aug 21, 1831) verified against the Zinn Education Project.
 - New source: covington-1966.
+- January 6 Capitol attack (Jan 6, 2021) verified; cites the House Select Committee's final report. New source: house-j6-2022.
 
 ## 2026-12-17: Verification progress bar
 - Draft banner shows a progress bar: agency and event rows verified out of all curated rows (same rule as `scripts/validate.py`).
