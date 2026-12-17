@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17: Verification progress bar
+- Draft banner shows a progress bar: agency and event rows verified out of all curated rows (same rule as `scripts/validate.py`).
+
 ## 2026-12-16: Civil violence and Indian Wars
 - Indian Wars bar set to the official federal period, 1817-1898 (CRS RS21405).
 - Verified against the Zinn Education Project: New York City draft riots (July 13-16, 1863), Wilmington coup (Nov 10, 1898), Tulsa massacre (May 31-June 1, 1921).
