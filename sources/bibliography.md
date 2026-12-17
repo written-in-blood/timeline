@@ -10,6 +10,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - Brookings Institution. (2017). *Vital statistics on Congress* (Table 6-5: Pages in the Federal Register, 1936–2016). Retrieved December 14, 2026, from https://www.brookings.edu/wp-content/uploads/2017/01/vitalstats_ch6_tbl5.pdf *(citation details unchecked)*
 - Congressional Research Service. (2024). *U.S. periods of war and dates of recent conflicts* (CRS Report No. RS21405; updated February 5, 2024). Retrieved December 16, 2026, from https://www.congress.gov/crs_external_products/RS/PDF/RS21405/RS21405.35.pdf *(citation details unchecked)*
 - Covington, J. W. (1966). An episode in the Third Seminole War. *Florida Historical Quarterly, 45*(1), 45–59. Retrieved December 17, 2026, from https://stars.library.ucf.edu/fhq/vol45/iss1/8 *(citation details unchecked)*
+- Drexler, K. (n.d.). *Indian Removal Act: Primary documents in American history* [Research guide]. Library of Congress. Retrieved December 17, 2026, from https://guides.loc.gov/indian-removal-act *(citation details unchecked)*
 - Education Amendments of 1980, Pub. L. No. 96-374, 94 Stat. 1367 (1980). Retrieved December 15, 2026, from https://www.govinfo.gov/content/pkg/STATUTE-94/pdf/STATUTE-94-Pg1367.pdf *(citation details unchecked)*
 - Gibas, C. (2027). *CTCM 2530-H71: Written in blood: How science and government collaborate to protect public safety* [Course syllabus]. University of North Carolina at Charlotte.
 - National Bureau of Economic Research. (n.d.). *US business cycle expansions and contractions* [Data set]. Retrieved December 14, 2026, from https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions *(citation details unchecked)*
@@ -67,3 +68,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `house-j6-2022` | events.csv: January 6 Capitol attack (date) | 2026-12-17 | Date also within the verifier's direct contemporaneous knowledge. |
 | `webster-1992` | events.csv: Los Angeles uprising (1992) | 2026-12-17 | Official city report (Webster Commission), presented Oct 21, 1992; NCJ 174014. Dates also within the verifier's direct contemporaneous knowledge. Six-day span: USC Libraries finding aid for the Webster Commission records. |
 | `nps-bleedingks` | events.csv: Bleeding Kansas (span) | 2026-12-17 | Date is the page's last update. |
+| `loc-removal` | events.csv: Indian removal (Removal Act date; Trail of Tears years) | 2026-12-17 | Guide is updated continually; checked 2026-12-17. |

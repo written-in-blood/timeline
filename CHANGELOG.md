@@ -8,6 +8,7 @@
 - January 6 Capitol attack (Jan 6, 2021) verified; cites the House Select Committee's final report. New source: house-j6-2022.
 - Los Angeles uprising (Apr 29 - May 4, 1992) verified; cites the Webster Commission report, *The City in Crisis*. New source: webster-1992.
 - Bleeding Kansas verified against the National Park Service and extended from 1854-1859 to 1854 - Jan 29, 1861 (Kansas statehood). New source: nps-bleedingks.
+- Indian removal verified against the Library of Congress guide: now May 28, 1830 (Removal Act) to 1839 (end of the Cherokee Trail of Tears), was 1830-1850. New source: loc-removal.
 
 ## 2026-12-17: Verification progress bar
 - Draft banner shows a progress bar: agency and event rows verified out of all curated rows (same rule as `scripts/validate.py`).
