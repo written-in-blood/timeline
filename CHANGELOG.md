@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17: Editorial groupings not counted as unverified
+- Strand and domain rows (the project's own groupings) show as "editorial" in the Data table, no longer appear under the unverified filter, and are left out of the About-page counts, matching `scripts/validate.py`.
+
 ## 2026-12-17: USDA lineages from the National Archives; links to enabling legislation
 - Verified against the NARA *Guide to Federal Records* (RGs 16, 17, 27, 95, 164): Patent Office agricultural division (start now Mar 3, 1839); USDA non-cabinet (1862) and Cabinet (1889) periods; Bureau of Animal Industry (end now Nov 2, 1953) and Agricultural Research Service (start Nov 2, 1953); Division of Forestry; Office of Experiment Stations (now Oct 1, 1888 - Nov 2, 1953); Weather Bureau in Commerce (1940-1965).
 - Statutes verified with Statutes at Large citations: 1839 Patent Office appropriation, 1884 BAI act, 1887 Hatch Act, 1870 weather resolution, 1890 Weather Bureau Organic Act.

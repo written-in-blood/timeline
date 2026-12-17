@@ -94,6 +94,8 @@ All tables are UTF-8 CSV with a header row. Rows that make a factual claim carry
 
 `id, track, label, start, end, kind, parent, links, tags, note` + provenance (`source_id, locator, law_cite, verified, verified_by, verified_on, confidence`).
 
+Strand and domain rows are editorial groupings defined for this project; they carry no source and are never queued for verification (the viewer labels them "editorial").
+
 `law_cite` holds the Statutes at Large citation of enabling legislation, in the form `12 Stat. 387` (several separated by `;`). The viewer links each to its official text through the GovInfo link service (`https://www.govinfo.gov/link/statute/{volume}/{page}`); clicking the item pins its card so the link can be followed. `scripts/validate.py` checks the format.
 
 | track | kinds | `links` point to |

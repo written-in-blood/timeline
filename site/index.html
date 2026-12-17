@@ -125,7 +125,9 @@ function dec(s, point){
 }
 const fmtDate = s => s ? String(s) : 'present';
 const conf = r => r.confidence || 'medium';
-const isUnv = r => String(r.verified).toUpperCase()!=='TRUE';
+// strands and domains are the project's own groupings, not external claims: never queued for verification
+const EDITORIAL = new Set(['strand','domain']);
+const isUnv = r => { const v=String(r.verified); return v!=='editorial' && v.toUpperCase()!=='TRUE'; };
 const SRC = new Map((D.sources||[]).map(s=>[s.source_id,s]));
 const plain = t => String(t||'').replace(/\*/g,'');
 function srcShort(id){ const s=SRC.get(id); if(!s) return id; if(id==='unsourced') return 'No citation yet (drafted from general knowledge)';
@@ -688,7 +690,7 @@ let sortK='start', sortDir=1;
 function allRows(){
   const rows=[];
   D.agencies.forEach(a=>{ const l=LIN.get(a.lineage); rows.push({track:'Agencies',label:a.label,start:a.start,end:a.end||'present',detail:a.unit+' · '+l.domain,confidence:a.confidence,verified:a.verified,note:a.note,source:a.source_id,locator:a.locator,_ok:tagOK(l.tagset)}); });
-  D.events.forEach(e=>{ rows.push({track:TRK.get(e.track).label,label:(e.kind==='milestone'?'↳ ':'')+e.label,start:e.start,end:e.end,detail:e.kind+(e.links?' → '+e.links:''),confidence:e.confidence,verified:e.verified,note:e.note,source:e.source_id,locator:e.locator,law:e.law_cite||'',_ok:e.track==='wars'||e.track==='crises'||tagOK(e.tagset), _t:e.track}); });
+  D.events.forEach(e=>{ const ed=EDITORIAL.has(e.kind); rows.push({track:TRK.get(e.track).label,label:(e.kind==='milestone'?'↳ ':'')+e.label,start:e.start,end:e.end,detail:e.kind+(e.links?' → '+e.links:''),confidence:ed?'':e.confidence,verified:ed?'editorial':e.verified,note:ed?(e.note||'Project grouping, defined for this timeline'):e.note,source:ed?'':e.source_id,locator:e.locator,law:e.law_cite||'',_ok:e.track==='wars'||e.track==='crises'||tagOK(e.tagset), _t:e.track}); });
   D.series.forEach(s=>{ rows.push({track:TRK.get(s.track).label,label:`${s.subseries?s.subseries+': ':''}${s.value===''?'NA':s.value} ${s.unit}`,start:String(s.year),end:'',detail:s.method||'series',confidence:s.confidence,verified:s.verified,note:'',source:s.source_id,locator:s.locator,_ok:true,_t:s.track}); });
   return rows;
 }
@@ -708,7 +710,7 @@ d3.selectAll('#q,#tview,#tunv').on('input change',renderTable);
 
 // ---------- about
 (function(){
-  const all=[...D.agencies,...D.events,...D.series];
+  const all=[...D.agencies,...D.events.filter(e=>!EDITORIAL.has(e.kind)),...D.series];
   const ver=all.filter(r=>r.verified==='TRUE').length, tra=all.filter(r=>r.verified==='transcribed').length;
   d3.select('#about').html(`
   <h2>What this shows</h2>
