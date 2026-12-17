@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17: Seminole Wars, Nat Turner, Philippine-American War
+- Seminole Wars split into three bars: First (Dec 26, 1817 - May 1818) and Second (Dec 28, 1835 - Aug 1842) from *American Military History*; Third (Dec 20, 1855 - May 1858) from Covington (1966). Verified by Cynthia Gibas.
+- Philippine-American War (Feb 4, 1899 - July 4, 1902) verified against *American Military History*, pp. 361, 365.
+- Nat Turner's rebellion (Aug 21, 1831) verified against the Zinn Education Project.
+- New source: covington-1966.
+
 ## 2026-12-17: Verification progress bar
 - Draft banner shows a progress bar: agency and event rows verified out of all curated rows (same rule as `scripts/validate.py`).
 
