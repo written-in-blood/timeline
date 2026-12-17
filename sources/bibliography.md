@@ -31,6 +31,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - U.S. National Science Foundation. (n.d.). *Regional Innovation Engines*. Retrieved December 15, 2026, from https://www.nsf.gov/funding/initiatives/regional-innovation-engines *(citation details unchecked)*
 - U.S. Office of Personnel Management. (n.d.). *Executive branch civilian employment since 1940* [Historical federal workforce tables]. Retrieved December 14, 2026, from https://www.opm.gov/policy-data-oversight/data-analysis-documentation/federal-employment-reports/historical-tables/executive-branch-civilian-employment-since-1940/ *(citation details unchecked)*
 - Wallis, J. J. (2006). Federal government employees, by government branch and location relative to the capital: 1816–1992 (Table Ea894-903). In S. B. Carter et al. (Eds.), *Historical statistics of the United States, millennial edition*. Cambridge University Press. https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEa894-903.html *(citation details unchecked)*
+- Webster, W. H., & Williams, H. (1992). *The city in crisis: A report by the Special Advisor to the Board of Police Commissioners on the civil disorder in Los Angeles*. Los Angeles Board of Police Commissioners. Retrieved December 17, 2026, from https://ojp.gov/ncjrs/virtual-library/abstracts/city-crisis *(citation details unchecked)*
 - Zinn Education Project. (n.d.). *This day in history* [Website]. Rethinking Schools and Teaching for Change. Retrieved December 16, 2026, from https://www.zinnedproject.org/news/tdih/ *(citation details unchecked)*
 
 ## What each source supplies
@@ -63,3 +64,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `zinn-ed` | events.csv: dates of civil-violence events (wars track); Red Summer span and individual outbreaks | 2026-12-16 | Locator column holds the URL of each event page. |
 | `covington-1966` | events.csv: Third Seminole War dates | 2026-12-17 | Open access via UCF STARS. |
 | `house-j6-2022` | events.csv: January 6 Capitol attack (date) | 2026-12-17 | Date also within the verifier's direct contemporaneous knowledge. |
+| `webster-1992` | events.csv: Los Angeles uprising (1992) | 2026-12-17 | Official city report (Webster Commission), presented Oct 21, 1992; NCJ 174014. Dates also within the verifier's direct contemporaneous knowledge. Six-day span: USC Libraries finding aid for the Webster Commission records. |
