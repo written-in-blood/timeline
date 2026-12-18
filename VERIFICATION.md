@@ -12,7 +12,6 @@ Verify the raw extract in `data/raw/` against its source, then record it in `dat
 
 | Source | Status | Rows |
 |---|---|---|
-| `nsf-sed` | transcribed | 66 |
 
 ## Curated rows, low confidence first
 
