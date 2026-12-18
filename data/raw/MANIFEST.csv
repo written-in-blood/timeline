@@ -1,6 +1,6 @@
 file,source_id,locator,verified,verified_by,verified_on,confidence,notes
 census_population.csv,census-wp104,Decennial counts 1800-2020,TRUE,Cynthia Gibas,2026-12-18,high,"Resident population, 1800-2020, from Census WP-104 Table 1 (revised counts; 1830, 1840 and 1970-2000 differ from the originally published counts by at most 0.04%)."
-maddison_gdppc_usa.csv,owid-maddison;maddison-2023,"USA, GDP per capita (2011 int'l $)",transcribed,,,high,Text extraction of OWID CSV; spot-check against the MPD 2023 file
+maddison_gdppc_usa.csv,owid-maddison;maddison-2023,"USA, GDP per capita (2011 int'l $)",TRUE,Cynthia Gibas,2026-12-18,high,"All 223 values (1800-2022) match the OWID full download of the Maddison Project Database 2023 (international-$ at 2011 prices), compared by script 2026-12-18."
 nchs_life_expectancy.csv,nchs-life-expectancy,"Total population, at birth",FALSE,,,medium,Drafted from general knowledge
 ofr_federal_register_pages.csv,ofr-pages;brookings-vs-6-5,Total pages per year,TRUE,Claude (cross-check),2026-12-14,high,OFR values match Brookings Table 6-5 for spot-checked years
 omb_fy2025_t1_2.csv,omb-fy2025,"Table 1.2: GDP, total outlays % GDP",TRUE,Claude (direct file read),2026-12-14,high,Read from the xlsx in the vault

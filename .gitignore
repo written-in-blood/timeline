@@ -5,3 +5,6 @@ __pycache__/
 
 # Source documents used for verification stay out of the repository
 *.pdf
+
+# Third-party source downloads kept in the local folder, not the repository
+gdp-per-capita-maddison-project-database/
