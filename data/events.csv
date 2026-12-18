@@ -391,6 +391,7 @@ ds_foodsec,datasets,Household food security reports,1995,,dataset,dom_econ,d_usd
 ds_naep,datasets,NAEP,1969,,dataset,dom_edu,d_hhs;d_ed,data,National Assessment of Educational Progress,unsourced,,,FALSE,,,medium
 ds_digest,datasets,Digest of Education Statistics,1962,,dataset,dom_edu,d_hhs;d_ed,data,,unsourced,,,FALSE,,,high
 s1956nhsa,statutes,National Health Survey Act,1956-07-03,,statute,,phs;nchs,data;public-health,Authorized continuing national health surveys,unsourced,,,FALSE,,,high
+s2008nifa,statutes,"Food, Conservation, and Energy Act (2008 Farm Bill)",2008-06-18,,statute,,oes,research;land-grant,"P.L. 110-246. Section 7511 created the National Institute of Food and Agriculture to replace CSREES, effective not later than Oct 1, 2009.",govinfo-stat,122 Stat. 1651,122 Stat. 1651,TRUE,Cynthia Gibas,2026-12-18,high
 t1889flu,pandemics,Russian flu pandemic,1889-12,1890-03,pandemic,,,public-health,,unsourced,,,FALSE,,,medium
 t1916polio,pandemics,Polio epidemic (Northeast),1916-06,1916-11,epidemic,,,public-health,New York City at its center,unsourced,,,FALSE,,,high
 t1957flu,pandemics,Asian flu pandemic (H2N2),1957-09,1958-03,pandemic,,,public-health,,unsourced,,,FALSE,,,high
