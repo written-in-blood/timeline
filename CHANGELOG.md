@@ -3,7 +3,8 @@
 ## 2026-12-18: Education statutes and agencies verified
 - 17 education and university statutes verified against their text in the Statutes at Large (GovInfo), each with a `law_cite` link: Morrill (1862), Second Morrill (1890), Smith-Lever (1914), Bankhead-Jones (1935), GI Bill (1944), NSF Act (1950), NDEA (1958), McIntire-Stennis (1962), Higher Education Act (1965), Sea Grant (1966), Education Amendments of 1972 (Pell grants; Guam and Virgin Islands land-grant status), Evans-Allen (1977), Tribally Controlled Community College Act (1978), Bayh-Dole (1980), CHIPS and Science (2022), Space Grant (now Oct 30, 1987; was 1988). New source: govinfo-stat.
 - NSF (1950) and the Department of Education (1980) verified against the NARA Guide (RGs 307, 441).
-- Extension Service bar relabeled "Extension Service (and predecessors)", starting with Smith-Lever (May 8, 1914); naming history from NARA RG 33 in the note. 1994 end not yet checked.
+- Extension Service bar relabeled "Extension Service (and predecessors)", starting with Smith-Lever (May 8, 1914); naming history from NARA RG 33 in the note.
+- Extension Service and CSESS/CSRS now end Oct 13, 1994 (Department of Agriculture Reorganization Act, P.L. 103-354), when they merged into CSREES; both verified against NARA and NIFA's History page. CSREES start set to the same date. New source: nifa-history.
 
 ## 2026-12-18: Census population verified
 - Population counts (1800-2020) replaced with the resident population in Census Working Paper 104 (2021), Table 1, which includes later revisions; 1830, 1840 and 1970-2000 change by at most 0.04%. Verified by Cynthia Gibas. All per-1,000 series re-derived with the new denominator. New source: census-wp104.
