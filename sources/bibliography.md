@@ -6,6 +6,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 
 ## Sources
 
+- *United States Statutes at Large*. U.S. Government Publishing Office, via GovInfo. Retrieved December 18, 2026, from https://www.govinfo.gov/app/collection/statute *(citation details unchecked)*
 - Arias, E., Xu, J., & Kochanek, K. (2025). United States life tables, 2023. *National Vital Statistics Reports, 74*(6). National Center for Health Statistics. Retrieved December 18, 2026, from https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf *(citation details unchecked)*
 - Bolt, J., & van Zanden, J. L. (2024). Maddison-style estimates of the evolution of the world economy: A new 2023 update. *Journal of Economic Surveys*. https://doi.org/10.1111/joes.12618 *(citation details unchecked)*
 - Brookings Institution. (2017). *Vital statistics on Congress* (Table 6-5: Pages in the Federal Register, 1936–2016). Retrieved December 14, 2026, from https://www.brookings.edu/wp-content/uploads/2017/01/vitalstats_ch6_tbl5.pdf *(citation details unchecked)*
@@ -79,3 +80,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `cdc-nchs-le` | raw/nchs_life_expectancy.csv, 1900-2018 (All races, Both sexes) | 2026-12-18 | Downloaded as CSV 2026-12-18. 1900-1928 cover death-registration states only. |
 | `nvsr-74-6` | raw/nchs_life_expectancy.csv, 2019-2023 (Table 19) | 2026-12-18 | Table 19 covers 1900-2023; its 2014-2018 and sampled earlier values match the CDC dataset. |
 | `db-548` | raw/nchs_life_expectancy.csv, 2024 | 2026-12-18 | Final 2024 mortality data, published January 29, 2026. |
+| `govinfo-stat` | events.csv: enactment dates of statutes; locator and law_cite give volume and page | 2026-12-18 | Each statute's own text. Links use the GovInfo link service, https://www.govinfo.gov/link/statute/{volume}/{page}. |

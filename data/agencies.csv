@@ -14,7 +14,7 @@ a012,d_labor,Department of Labor,1913-03-04,,Labor,,unsourced,,FALSE,,,high
 a013,d_hhs,Federal Security Agency,1939-07-01,1953-04-11,FSA,"Non-cabinet umbrella for PHS, Social Security, Office of Education; FDA joined 1940",unsourced,,FALSE,,,high
 a014,d_hhs,"Dept of Health, Education, and Welfare",1953-04-11,1980-05-04,HEW,,unsourced,,FALSE,,,high
 a015,d_hhs,Dept of Health and Human Services,1980-05-04,,HHS,,unsourced,,FALSE,,,high
-a016,d_ed,Department of Education,1980-05-04,,Education,Office of Education dates to 1867,unsourced,,FALSE,,,high
+a016,d_ed,Department of Education,1980-05-04,,Education,"Created by the Department of Education Organization Act (93 Stat. 668), Oct 17, 1979; operational May 4, 1980.",nara-guide,"RG 441, sec. 441.1",TRUE,Cynthia Gibas,2026-12-18,high
 a017,d_dot,Department of Transportation,1967-04-01,,DOT,Act signed Oct 1966,unsourced,,FALSE,,,high
 a018,d_doe,Energy Research and Development Admin.,1975-01-19,1977-10-01,Independent,,unsourced,,FALSE,,,high
 a019,d_doe,Department of Energy,1977-10-01,,DOE,DOE launched the Human Genome Initiative 1986,unsourced,,FALSE,,,high
@@ -33,7 +33,7 @@ a185,oes,State Experiment Stations Division (ARS),1953-11-02,1961-09-01,USDA,"Ex
 a031,oes,CSESS / CSRS,1961-09-01,1994,USDA,"Cooperative State Experiment Station Service from Sept 1, 1961 (Secretary's Memorandum 1462); Cooperative State Research Service from 1963 (briefly the Cooperative Research staff of the Science and Education Administration, 1978-81). Start verified; 1994 end not yet checked.",unsourced,"RG 164, secs. 164.1-164.2",FALSE,,,medium
 a032,oes,CSREES,1994,2009-10-01,USDA,Absorbed Extension Service 1994,unsourced,,FALSE,,,high
 a033,oes,National Institute of Food and Agriculture,2009-10-01,,USDA,Created by 2008 Farm Bill,unsourced,,FALSE,,,high
-a034,ext,Extension Service,1914,1994,USDA,Smith-Lever cooperative extension; name varied (States Relations Service 1915-23),unsourced,,FALSE,,,medium
+a034,ext,Extension Service (and predecessors),1914-05-08,1994,USDA,"Cooperative extension under the Smith-Lever Act (38 Stat. 372, May 8, 1914). Administered by the States Relations Service (from July 1, 1915), the Office of Cooperative Extension Work (1921), the Extension Service (from July 1, 1923), the Federal Extension Service (1954-70), the Science and Education Administration (1978-81), and the Extension Service again from 1981. Start verified; 1994 end not yet checked.",nara-guide,"RG 33, secs. 33.1-33.4",FALSE,,,medium
 a184,forest,Forestry special agent,1876-08-30,1881,USDA,"Special agent appointed Aug 30, 1876, under the act of Aug 15, 1876 (19 Stat. 167), to study general forest conditions.",nara-guide,"RG 95, sec. 95.2",TRUE,Cynthia Gibas,2026-12-17,high
 a035,forest,Division of Forestry,1881,1901,USDA,"Established in USDA in 1881; superseded by the Bureau of Forestry, created by the act of Mar 2, 1901 (31 Stat. 929). Year precision.",nara-guide,"RG 95, secs. 95.1-95.2",TRUE,Cynthia Gibas,2026-12-17,high
 a036,forest,Bureau of Forestry,1901,1905-02-01,USDA,,unsourced,,FALSE,,,high
@@ -92,7 +92,7 @@ a088,nasa,NASA,1958-10-01,,Independent,,unsourced,,FALSE,,,high
 a089,osrd,National Defense Research Committee,1940-06-27,1941-06-28,Executive Office,,unsourced,,FALSE,,,high
 a090,osrd,OSRD,1941-06-28,1947-12-31,Executive Office,Vannevar Bush; Committee on Medical Research (penicillin),unsourced,,FALSE,,,high
 a091,onr,Office of Naval Research,1946-08-01,,Navy-unit,,unsourced,,FALSE,,,high
-a092,nsf,National Science Foundation,1950-05-10,,Independent,,unsourced,,FALSE,,,high
+a092,nsf,National Science Foundation,1950-05-10,,Independent,"Established as an independent agency by the National Science Foundation Act of 1950 (64 Stat. 149), May 10, 1950.",nara-guide,"RG 307, sec. 307.1",TRUE,Cynthia Gibas,2026-12-18,high
 a093,ostp,Office of Science and Technology,1962,1973,Executive Office,PSAC advised presidents 1957-1973,unsourced,,FALSE,,,high
 a094,ostp,OSTP,1976-05-11,,Executive Office,,unsourced,,FALSE,,,high
 a095,darpa,ARPA,1958-02-07,1972-03-23,DoD,,unsourced,,FALSE,,,high

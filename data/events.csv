@@ -2,7 +2,7 @@ id,track,label,start,end,kind,parent,links,tags,note,source_id,locator,law_cite,
 s1852steam,statutes,Steamboat Act,1852-08-30,,statute,,steam,transport,Licensed engineers and pilots; boiler inspection,unsourced,,,FALSE,,,high
 s1862usda,statutes,Act establishing USDA,1862-05-15,,statute,,d_usda,land-grant,"Originated as H.R. 122, an Agricultural and Statistical Bureau, introduced Jan 7, 1862 by Owen Lovejoy (IL), chair of the House Committee on Agriculture. Reported Feb 11, 1862 as H.R. 269, a compromise: a separate department headed by a presidentially appointed commissioner, not a cabinet secretary. Committee member Calvert, backed by the U.S. Agricultural Society, shaped it. In the Senate, Wright's substitute (four bureaus) was rejected Apr 22; Foster (CT) proposed instead a bureau inside Interior. Passed May 13, 1862; signed by Lincoln May 15, 1862.",true-1937,p. 40,12 Stat. 387,TRUE,Cynthia Gibas,2026-12-15,high
 s1889usda,statutes,Act making USDA an executive department,1889-02-09,,statute,,d_usda,land-grant,Raised the Department of Agriculture to Cabinet rank under a Secretary of Agriculture.,nara-guide,"RG 16, secs. 16.1, 16.3",25 Stat. 659,TRUE,Cynthia Gibas,2026-12-17,high
-s1862morrill,univlaw,Morrill Land-Grant Act,1862-07-02,,statute,u_landgrant,d_usda;oes,land-grant;extramural,,unsourced,,,FALSE,,,high
+s1862morrill,univlaw,Morrill Land-Grant Act,1862-07-02,,statute,u_landgrant,d_usda;oes,land-grant;extramural,,govinfo-stat,12 Stat. 503,12 Stat. 503,TRUE,Cynthia Gibas,2026-12-18,high
 s1863nas,statutes,NAS charter,1863-03-03,,statute,,nas,research,,unsourced,,,FALSE,,,high
 s1870weather,statutes,Joint resolution on storm warnings,1870-02-09,,statute,,weather,space-ocean,"NARA describes it as an act establishing regular weather reporting stations, assigned to the Signal Corps by War Department General Order 29 (Mar 15, 1870).",nara-guide,"RG 27, secs. 27.1, 27.4",16 Stat. 369,TRUE,Cynthia Gibas,2026-12-17,high
 s1878quar,statutes,National Quarantine Act,1878-04-29,,statute,,phs,public-health,,unsourced,,,FALSE,,,high
@@ -10,7 +10,7 @@ s1879nbh,statutes,National Board of Health Act,1879-03-03,,statute,,nbh,public-h
 s1884bai,statutes,Act creating Bureau of Animal Industry,1884-05-29,,statute,,bai,food-drug,,nara-guide,"RG 17, sec. 17.1",23 Stat. 31,TRUE,Cynthia Gibas,2026-12-17,high
 s1887hatch,univlaw,Hatch Act (experiment stations),1887-03-02,,statute,u_landgrant,oes,land-grant;research;extramural,,nara-guide,"RG 164, sec. 164.2",24 Stat. 440,TRUE,Cynthia Gibas,2026-12-17,high
 s1887ica,statutes,Interstate Commerce Act,1887-02-04,,statute,,icc,transport,,unsourced,,,FALSE,,,high
-s1890morrill,univlaw,Second Morrill Act,1890-08-30,,statute,u_landgrant,d_usda,land-grant;extramural,Created 1890 institutions under a 'separate but equal' provision,unsourced,,,FALSE,,,high
+s1890morrill,univlaw,Second Morrill Act,1890-08-30,,statute,u_landgrant,d_usda,land-grant;extramural,Created 1890 institutions under a 'separate but equal' provision,govinfo-stat,26 Stat. 417,26 Stat. 417,TRUE,Cynthia Gibas,2026-12-18,high
 s1890weather,statutes,Weather Bureau Organic Act,1890-10-01,,statute,,weather,space-ocean,,nara-guide,"RG 27, sec. 27.1",26 Stat. 653,TRUE,Cynthia Gibas,2026-12-17,high
 s1893quar,statutes,Quarantine Act of 1893,1893-02-15,,statute,,phs,public-health,,unsourced,,,FALSE,,,high
 s1893safety,statutes,Railroad Safety Appliance Act,1893-03-02,,statute,,icc,transport;workplace-safety,"Air brakes, automatic couplers",unsourced,,,FALSE,,,high
@@ -21,7 +21,7 @@ s1906meat,statutes,Federal Meat Inspection Act,1906-06-30,,statute,,bai,food-dru
 s1910mines,statutes,Bureau of Mines Organic Act,1910-05-16,,statute,,bom,workplace-safety,,unsourced,,,FALSE,,,high
 s1912cb,statutes,Children's Bureau Act,1912-04-09,,statute,,children,public-health,,unsourced,,,FALSE,,,high
 s1912phs,statutes,Public Health Service Act of 1912,1912-08-14,,statute,,phs,public-health,Renamed PHS; authorized research on diseases of 'man',unsourced,,,FALSE,,,high
-s1914sl,univlaw,Smith-Lever Act,1914-05-08,,statute,u_landgrant,ext,land-grant;extramural,,unsourced,,,FALSE,,,high
+s1914sl,univlaw,Smith-Lever Act,1914-05-08,,statute,u_landgrant,ext,land-grant;extramural,,govinfo-stat,38 Stat. 372,38 Stat. 372,TRUE,Cynthia Gibas,2026-12-18,high
 s1914ftc,statutes,Federal Trade Commission Act,1914-09-26,,statute,,ftc,consumer,,unsourced,,,FALSE,,,high
 s1915naca,statutes,NACA (naval appropriations rider),1915-03-03,,statute,,nasa,space-ocean;research,,unsourced,,,FALSE,,,high
 s1921st,statutes,Sheppard-Towner Act,1921-11-23,,statute,,children,public-health,Maternal and infant health grants; lapsed 1929,unsourced,,,FALSE,,,high
@@ -36,7 +36,7 @@ s1938wl,statutes,Wheeler-Lea Act,1938-03-21,,statute,,ftc,consumer;food-drug,FTC
 s1944phsa,statutes,Public Health Service Act,1944-07-01,,statute,,phs;nih,public-health;research;extramural,Extramural grant authority,unsourced,,,FALSE,,,high
 s1946hb,statutes,Hill-Burton Act,1946-08-13,,statute,,phs,public-health,Hospital construction; permitted 'separate but equal' facilities,unsourced,,,FALSE,,,high
 s1946aea,statutes,Atomic Energy Act,1946-08-01,,statute,,aec,nuclear,,unsourced,,,FALSE,,,high
-s1950nsf,univlaw,National Science Foundation Act,1950-05-10,,statute,u_research,nsf,research;extramural,,unsourced,,,FALSE,,,high
+s1950nsf,univlaw,National Science Foundation Act,1950-05-10,,statute,u_research,nsf,research;extramural,,govinfo-stat,64 Stat. 149,64 Stat. 149,TRUE,Cynthia Gibas,2026-12-18,high
 s1955air,statutes,Air Pollution Control Act,1955-07-14,,statute,,phs,environment,,unsourced,,,FALSE,,,high
 s1956nlm,statutes,National Library of Medicine Act,1956-08-03,,statute,,nlm,research;data,Lister Hill and John F. Kennedy sponsors,unsourced,,,FALSE,,,high
 s1958fa,statutes,Food Additives Amendment (Delaney),1958-09-06,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
@@ -63,7 +63,7 @@ s1976tsca,statutes,Toxic Substances Control Act,1976-10-11,,statute,,epa,environ
 s1976mda,statutes,Medical Device Amendments,1976-05-28,,statute,,fda,food-drug,Followed Dalkon Shield injuries,unsourced,,,FALSE,,,high
 s1977mine,statutes,Federal Mine Safety and Health Act,1977-11-09,,statute,,msha,workplace-safety,,unsourced,,,FALSE,,,high
 s1980cercla,statutes,CERCLA (Superfund),1980-12-11,,statute,,epa;atsdr,environment,,unsourced,,,FALSE,,,high
-s1980bd,univlaw,Bayh-Dole Act,1980-12-12,,statute,u_research,nih;nsf,research;extramural,,unsourced,,,FALSE,,,high
+s1980bd,univlaw,Bayh-Dole Act,1980-12-12,,statute,u_research,nih;nsf,research;extramural,,govinfo-stat,94 Stat. 3015,94 Stat. 3015,TRUE,Cynthia Gibas,2026-12-18,high
 s1983oda,statutes,Orphan Drug Act,1983-01-04,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
 s1986epcra,statutes,EPCRA,1986-10-17,,statute,,epa,environment,Emergency planning and community right-to-know,unsourced,,,FALSE,,,high
 s1986vic,statutes,National Childhood Vaccine Injury Act,1986-11-14,,statute,,fda;cdc,public-health,,unsourced,,,FALSE,,,high
@@ -79,7 +79,7 @@ s2006pahpa,statutes,PAHPA,2006-12-19,,statute,,barda,public-health,,unsourced,,,
 s2010aca,statutes,Affordable Care Act,2010-03-23,,statute,,cms,public-health,,unsourced,,,FALSE,,,high
 s2011fsma,statutes,Food Safety Modernization Act,2011-01-04,,statute,,fda,food-drug,,unsourced,,,FALSE,,,high
 s2016cures,statutes,21st Century Cures Act,2016-12-13,,statute,,fda;nih,research;food-drug,,unsourced,,,FALSE,,,high
-s2022chips,univlaw,CHIPS and Science Act,2022-08-09,,statute,u_research,nsf;nbs,research,,unsourced,,,FALSE,,,high
+s2022chips,univlaw,CHIPS and Science Act,2022-08-09,,statute,u_research,nsf;nbs,research,,govinfo-stat,136 Stat. 1366,136 Stat. 1366,TRUE,Cynthia Gibas,2026-12-18,high
 s1798mhs,statutes,Act for the Relief of Sick and Disabled Seamen,1798-07-16,,statute,,phs,public-health,Marine Hospital Fund,unsourced,,,FALSE,,,high
 s1807coast,statutes,Act for a Survey of the Coast,1807-02-10,,statute,,coast,space-ocean,,unsourced,,,FALSE,,,high
 s1813vac,statutes,Vaccine Act,1813-02-27,,statute,,vaccine,public-health,First federal public health statute aimed at the general population,unsourced,,,FALSE,,,high
@@ -281,7 +281,7 @@ t1957sputnik,tragedies,Sputnik launched,1957-10-04,,crisis,,s1958space;s1958ndea
 m_mededu,movements,Medical education reform,1893,1930,movement,,,public-health;research,Professionalization of American medicine around laboratory science and university-based training,unsourced,,,FALSE,,,medium
 m_mededu_1,movements,Johns Hopkins School of Medicine opens,1893-10,,milestone,m_mededu,,public-health;research,"Model for university, laboratory-based medical training",unsourced,,,FALSE,,,high
 m_mededu_2,movements,AMA Council on Medical Education,1904,,milestone,m_mededu,,public-health;research,Began rating medical schools,unsourced,,,FALSE,,,medium
-s1958ndea,univlaw,National Defense Education Act,1958-09-02,,statute,u_access,d_hhs,extramural;research,Graduate fellowships and student loans via the Office of Education (HEW),unsourced,,,FALSE,,,high
+s1958ndea,univlaw,National Defense Education Act,1958-09-02,,statute,u_access,d_hhs,extramural;research,Graduate fellowships and student loans via the Office of Education (HEW),govinfo-stat,72 Stat. 1580,72 Stat. 1580,TRUE,Cynthia Gibas,2026-12-18,high
 s1965fclaa,statutes,Federal Cigarette Labeling and Advertising Act,1965-07-27,,statute,,ftc,public-health;consumer,First required health warning on cigarette packages,unsourced,,,FALSE,,,high
 s1991common,statutes,Common Rule (federal human-subjects policy),1991-06-18,,rule,,phs;nih;nsf,research;public-health,"A regulation, not a statute: shared policy adopted by federal agencies",unsourced,,,FALSE,,,medium
 r1850shattuck,reports,Shattuck Report,1850,,report,,,public-health,Report of the Sanitary Commission of Massachusetts; blueprint for state and local boards of health,unsourced,,,FALSE,,,high
@@ -423,18 +423,18 @@ u_landgrant,univlaw,Land-grant system,,,strand,,,land-grant;extramural,"1862, 18
 u_grantcoll,univlaw,Grant-college programs,,,strand,,,land-grant;extramural,Programs modeled on the land-grant idea,unsourced,,,FALSE,,,
 u_access,univlaw,Students & access,,,strand,,,research;extramural,Federal investment in students,unsourced,,,FALSE,,,
 u_research,univlaw,Research capacity,,,strand,,,research;extramural,Federal investment in university research,unsourced,,,FALSE,,,
-u1935bj,univlaw,Bankhead-Jones Act,1935-06-29,,statute,u_landgrant,oes;ext,land-grant;extramural,Added funding for land-grant research and teaching,unsourced,,,FALSE,,,medium
-u1962ms,univlaw,McIntire-Stennis Act,1962-10-10,,statute,u_landgrant,oes,land-grant;extramural,Cooperative forestry research at state forestry schools,unsourced,,,FALSE,,,medium
-u1972terr,univlaw,Land-grant status for Guam and the Virgin Islands,1972-06-23,,statute,u_landgrant,oes,land-grant,Education Amendments of 1972; D.C. and other territories also gained status around this period. Check dates,unsourced,,,FALSE,,,low
-u1977ea,univlaw,Evans-Allen research funding (1890 institutions),1977-09-29,,statute,u_landgrant,oes,land-grant;extramural,"Food and Agriculture Act of 1977, sec. 1445; research funds for the 1890 institutions",unsourced,,,FALSE,,,medium
+u1935bj,univlaw,Bankhead-Jones Act,1935-06-29,,statute,u_landgrant,oes;ext,land-grant;extramural,Added funding for land-grant research and teaching,govinfo-stat,49 Stat. 436,49 Stat. 436,TRUE,Cynthia Gibas,2026-12-18,high
+u1962ms,univlaw,McIntire-Stennis Act,1962-10-10,,statute,u_landgrant,oes,land-grant;extramural,Cooperative forestry research at state forestry schools,govinfo-stat,76 Stat. 806,76 Stat. 806,TRUE,Cynthia Gibas,2026-12-18,high
+u1972terr,univlaw,Land-grant status for Guam and the Virgin Islands,1972-06-23,,statute,u_landgrant,oes,land-grant,Education Amendments of 1972; D.C. and other territories also gained status around this period. Check dates Part of the Education Amendments of 1972 (P.L. 92-318).,govinfo-stat,86 Stat. 235,86 Stat. 235,TRUE,Cynthia Gibas,2026-12-18,high
+u1977ea,univlaw,Evans-Allen research funding (1890 institutions),1977-09-29,,statute,u_landgrant,oes,land-grant;extramural,"Food and Agriculture Act of 1977, sec. 1445; research funds for the 1890 institutions Section 1445 of the Food and Agriculture Act of 1977 (P.L. 95-113).",govinfo-stat,91 Stat. 913,91 Stat. 913,TRUE,Cynthia Gibas,2026-12-18,high
 u1994eq,univlaw,Equity in Educational Land-Grant Status Act,1994-10-20,,statute,u_landgrant,oes;d_usda,land-grant;extramural,Land-grant status for 29 tribal colleges (36 today); part of the Improving America's Schools Act,usda-1994-pr,"Press release, para. 1",,TRUE,Claude (web source),2026-12-15,high
-u1966sea,univlaw,National Sea Grant College and Program Act,1966-10-15,,statute,u_grantcoll,nsf;weather,land-grant;extramural;space-ocean,Began under NSF; moved to NOAA in 1970,unsourced,,,FALSE,,,high
+u1966sea,univlaw,National Sea Grant College and Program Act,1966-10-15,,statute,u_grantcoll,nsf;weather,land-grant;extramural;space-ocean,Began under NSF; moved to NOAA in 1970,govinfo-stat,80 Stat. 998,80 Stat. 998,TRUE,Cynthia Gibas,2026-12-18,high
 u1980urban,univlaw,Urban Grant University Program,1980-10-03,,statute,u_grantcoll,d_ed,extramural,"Education Amendments of 1980, Title XI; appropriations authorized for FY1981-1985, program later rewritten; little evidence it was substantially funded",pl-96-374,Title XI,,TRUE,Claude (web source),2026-12-15,medium
-u1988space,univlaw,National Space Grant College and Fellowship Program,1988,,statute,u_grantcoll,nasa,extramural;space-ocean,Authorized in NASA's FY1988 authorization; check whether enactment was 1987 or 1988,unsourced,,,FALSE,,,low
+u1988space,univlaw,National Space Grant College and Fellowship Program,1987-10-30,,statute,u_grantcoll,nasa,extramural;space-ocean,"Authorized in NASA's FY1988 authorization; check whether enactment was 1987 or 1988 Title II of the NASA Authorization Act of 1988 (P.L. 100-147), enacted Oct 30, 1987.",govinfo-stat,101 Stat. 869,101 Stat. 869,TRUE,Cynthia Gibas,2026-12-18,high
 u2003sun,univlaw,Sun Grant Research Initiative Act,2003,,statute,u_grantcoll,oes,land-grant;extramural,"Bioenergy research through land-grant regional centers; reauthorized in the 2008, 2014 and 2018 farm bills",sungrant-auth,Sec. 778 short title,,transcribed,,,medium
-u1944gi,univlaw,Servicemen's Readjustment Act (GI Bill),1944-06-22,,statute,u_access,va,research;extramural,Tuition and stipends for veterans,unsourced,,,FALSE,,,high
-u1965hea,univlaw,Higher Education Act,1965-11-08,,statute,u_access,d_hhs;d_ed,research,,unsourced,,,FALSE,,,high
-u1972pell,univlaw,Basic Educational Opportunity Grants (later Pell Grants),1972-06-23,,statute,u_access,d_hhs;d_ed,research,"Education Amendments of 1972, which also enacted Title IX",unsourced,,,FALSE,,,high
-u1978tcc,univlaw,Tribally Controlled Community College Assistance Act,1978-10-17,,statute,u_access,d_int,research,,unsourced,,,FALSE,,,medium
+u1944gi,univlaw,Servicemen's Readjustment Act (GI Bill),1944-06-22,,statute,u_access,va,research;extramural,Tuition and stipends for veterans,govinfo-stat,58 Stat. 284,58 Stat. 284,TRUE,Cynthia Gibas,2026-12-18,high
+u1965hea,univlaw,Higher Education Act,1965-11-08,,statute,u_access,d_hhs;d_ed,research,,govinfo-stat,79 Stat. 1219,79 Stat. 1219,TRUE,Cynthia Gibas,2026-12-18,high
+u1972pell,univlaw,Basic Educational Opportunity Grants (later Pell Grants),1972-06-23,,statute,u_access,d_hhs;d_ed,research,"Education Amendments of 1972, which also enacted Title IX Part of the Education Amendments of 1972 (P.L. 92-318).",govinfo-stat,86 Stat. 235,86 Stat. 235,TRUE,Cynthia Gibas,2026-12-18,high
+u1978tcc,univlaw,Tribally Controlled Community College Assistance Act,1978-10-17,,statute,u_access,d_int,research,,govinfo-stat,92 Stat. 1325,92 Stat. 1325,TRUE,Cynthia Gibas,2026-12-18,high
 u1979epscor,univlaw,NSF EPSCoR,1979,,program,u_research,nsf,research;extramural,Steers research funding to states that receive little of it,unsourced,,,FALSE,,,medium
 u2024engines,univlaw,NSF Regional Innovation Engines: first awards,2024-01-29,,program,u_research,nsf,research;extramural,Ten engines; NSF called it the broadest place-based S&T investment since the Morrill Act,nsf-engines,Cohort 1 announcement,,TRUE,Claude (web source),2026-12-15,high
