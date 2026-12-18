@@ -6,6 +6,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 
 ## Sources
 
+- Arias, E., Xu, J., & Kochanek, K. (2025). United States life tables, 2023. *National Vital Statistics Reports, 74*(6). National Center for Health Statistics. Retrieved December 18, 2026, from https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf *(citation details unchecked)*
 - Bolt, J., & van Zanden, J. L. (2024). Maddison-style estimates of the evolution of the world economy: A new 2023 update. *Journal of Economic Surveys*. https://doi.org/10.1111/joes.12618 *(citation details unchecked)*
 - Brookings Institution. (2017). *Vital statistics on Congress* (Table 6-5: Pages in the Federal Register, 1936–2016). Retrieved December 14, 2026, from https://www.brookings.edu/wp-content/uploads/2017/01/vitalstats_ch6_tbl5.pdf *(citation details unchecked)*
 - Congressional Research Service. (2024). *U.S. periods of war and dates of recent conflicts* (CRS Report No. RS21405; updated February 5, 2024). Retrieved December 16, 2026, from https://www.congress.gov/crs_external_products/RS/PDF/RS21405/RS21405.35.pdf *(citation details unchecked)*
@@ -18,7 +19,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - National Bureau of Economic Research. (n.d.). *US business cycle expansions and contractions* [Data set]. Retrieved December 14, 2026, from https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions *(citation details unchecked)*
 - National Center for Education Statistics. (2011). *Digest of education statistics, 2010* (Table 279). Retrieved December 15, 2026, from https://nces.ed.gov/programs/digest/d10/tables/dt10_279.asp *(citation details unchecked)*
 - National Center for Education Statistics. (2024). *Digest of education statistics, 2023* (Table 318.10). Retrieved December 14, 2026, from https://nces.ed.gov/programs/digest/d23/tables/dt23_318.10.asp *(citation details unchecked)*
-- National Center for Health Statistics. (n.d.). *Life expectancy at birth, United States* [Life tables]. https://www.cdc.gov/nchs/ *(citation details unchecked)*
+- National Center for Health Statistics. (2020). *NCHS – Death rates and life expectancy at birth* [Data set]. Centers for Disease Control and Prevention. Retrieved December 18, 2026, from https://data.cdc.gov/NCHS/NCHS-Death-rates-and-life-expectancy-at-birth/w9j2-ggv5 *(citation details unchecked)*
 - National Center for Science and Engineering Statistics. (2024). *Doctorate recipients from U.S. universities: 2023* (NSF 24-336, Table 1-1). National Science Foundation. Retrieved December 15, 2026, from https://ncses.nsf.gov/pubs/nsf24336/assets/data-tables/tables/nsf24336-tab001-001.pdf *(citation details unchecked)*
 - National Park Service. (2025, February 14). *Bleeding Kansas: A stain on Kansas history*. Fort Scott National Historic Site. Retrieved December 17, 2026, from https://www.nps.gov/articles/bleedingks.htm *(citation details unchecked)*
 - Office of Management and Budget. (2024). *Historical tables: Budget of the U.S. Government, fiscal year 2025*. U.S. Government Publishing Office. Retrieved March 24, 2026, from https://www.govinfo.gov/app/details/BUDGET-2025-TAB *(citation details unchecked)*
@@ -53,7 +54,6 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `nces-318.10` | raw/nces_t318_10_degrees.csv | 2026-12-14 | Doctor's degrees include most degrees formerly classified as first-professional (MD, JD, DDS). Projected years excluded. Verify publication year. |
 | `ofr-pages` | raw/ofr_federal_register_pages.csv | 2026-12-14 | Total pages (not actual pages net of blank/skip pages). |
 | `brookings-vs-6-5` | Cross-check of ofr-pages | 2026-12-14 | Spot-checked years agree with OFR. |
-| `nchs-life-expectancy` | raw/nchs_life_expectancy.csv | not yet accessed | NOT YET ACCESSED: values drafted from general knowledge. 1900-1932 cover death-registration states only. |
 | `ron-2020` | events.csv: agricultural reform movement (framing, start date) | not yet accessed | Assigned course reading. Ch. 2 checked 2026-12-15 by Cynthia Gibas: movement start 1831. |
 | `hsus-ea894` | PLANNED: federal employment 1816-1900 | not yet accessed | Paywalled; to obtain through the library. |
 | `syllabus-2027` | data/sessions.csv: session anchors, titles, dates | 2026-12-15 | Session windows (start, end) are editorial choices, not from the syllabus. |
@@ -75,3 +75,5 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `osh-milestones` | events.csv: Cold War (start and end dates) | 2026-12-17 | Locator column holds the specific page URLs. |
 | `nara-guide` | agencies.csv: establishment, renaming, transfer and abolition dates of agencies, with statutory authority | 2026-12-17 | Locator gives record group and section, e.g. 'RG 97, sec. 97.2'. Each record group's administrative history cites the act or order behind each change. |
 | `census-wp104` | raw/census_population.csv (Table 1, p. 2); denominator for all per-1,000 series | 2026-12-18 | Table 1 gives resident population for every census, 1790-2020, including later revisions to some totals. |
+| `cdc-nchs-le` | raw/nchs_life_expectancy.csv, 1900-2018 (All races, Both sexes) | 2026-12-18 | Downloaded as CSV 2026-12-18. 1900-1928 cover death-registration states only. |
+| `nvsr-74-6` | raw/nchs_life_expectancy.csv, 2019-2023 (Table 19) | 2026-12-18 | Table 19 covers 1900-2023; its 2014-2018 and sampled earlier values match the CDC dataset. |

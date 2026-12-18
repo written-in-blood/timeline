@@ -55,8 +55,10 @@ for r in read("maddison_gdppc_usa.csv"):
         "owid-maddison;maddison-2023", "USA, GDP per capita", "copied", "maddison_gdppc_usa.csv")
 
 for r in read("nchs_life_expectancy.csv"):
+    loc = ("NCHS dataset, All races, Both sexes" if r["source"] == "cdc-nchs-le" else "Table 19, total population") + \
+          (" (death-registration states)" if int(r["year"]) < 1929 else "")
     add("lifeexp", "", int(r["year"]), float(r["life_expectancy_years"]), "years",
-        "nchs-life-expectancy", "Total population, at birth", "copied", "nchs_life_expectancy.csv")
+        r["source"], loc, "copied", "nchs_life_expectancy.csv")
 
 for r in read("ofr_federal_register_pages.csv"):
     add("fedreg", "", int(r["year"]), int(r["total_pages"]), "pages",

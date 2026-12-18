@@ -245,25 +245,130 @@ gdp,,2019,56469.3,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita"
 gdp,,2020,54379.2,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,TRUE,Cynthia Gibas,2026-12-18,high
 gdp,,2021,57522.7,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,TRUE,Cynthia Gibas,2026-12-18,high
 gdp,,2022,58487.5,2011 int'l $,owid-maddison;maddison-2023,"USA, GDP per capita",copied,TRUE,Cynthia Gibas,2026-12-18,high
-lifeexp,,1900,47.3,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1910,50.0,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1918,39.1,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1920,54.1,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1930,59.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1940,62.9,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1950,68.2,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1960,69.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1970,70.8,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1980,73.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,1990,75.4,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2000,76.8,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2010,78.7,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2014,78.9,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2019,78.8,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2020,77.0,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2021,76.4,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2022,77.5,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
-lifeexp,,2023,78.4,years,nchs-life-expectancy,"Total population, at birth",copied,FALSE,,,medium
+lifeexp,,1900,47.3,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1901,49.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1902,51.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1903,50.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1904,47.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1905,48.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1906,48.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1907,47.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1908,51.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1909,52.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1910,50.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1911,52.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1912,53.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1913,52.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1914,54.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1915,54.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1916,51.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1917,50.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1918,39.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1919,54.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1920,54.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1921,60.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1922,59.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1923,57.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1924,59.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1925,59.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1926,56.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1927,60.4,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1928,56.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes (death-registration states)",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1929,57.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1930,59.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1931,61.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1932,62.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1933,63.3,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1934,61.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1935,61.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1936,58.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1937,60.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1938,63.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1939,63.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1940,62.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1941,64.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1942,66.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1943,63.3,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1944,65.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1945,65.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1946,66.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1947,66.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1948,67.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1949,68.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1950,68.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1951,68.4,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1952,68.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1953,68.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1954,69.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1955,69.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1956,69.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1957,69.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1958,69.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1959,69.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1960,69.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1961,70.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1962,70.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1963,69.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1964,70.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1965,70.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1966,70.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1967,70.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1968,70.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1969,70.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1970,70.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1971,71.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1972,71.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1973,71.4,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1974,72.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1975,72.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1976,72.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1977,73.3,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1978,73.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1979,73.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1980,73.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1981,74.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1982,74.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1983,74.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1984,74.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1985,74.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1986,74.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1987,74.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1988,74.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1989,75.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1990,75.4,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1991,75.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1992,75.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1993,75.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1994,75.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1995,75.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1996,76.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1997,76.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1998,76.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,1999,76.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2000,76.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2001,77.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2002,77.0,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2003,77.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2004,77.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2005,77.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2006,77.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2007,78.1,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2008,78.2,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2009,78.5,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2010,78.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2011,78.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2012,78.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2013,78.8,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2014,78.9,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2015,78.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2016,78.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2017,78.6,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2018,78.7,years,cdc-nchs-le,"NCHS dataset, All races, Both sexes",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2019,78.8,years,nvsr-74-6,"Table 19, total population",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2020,77.0,years,nvsr-74-6,"Table 19, total population",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2021,76.4,years,nvsr-74-6,"Table 19, total population",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2022,77.5,years,nvsr-74-6,"Table 19, total population",copied,TRUE,Cynthia Gibas,2026-12-18,high
+lifeexp,,2023,78.4,years,nvsr-74-6,"Table 19, total population",copied,TRUE,Cynthia Gibas,2026-12-18,high
 fedreg,,1936,2620,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
 fedreg,,1937,3450,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high
 fedreg,,1938,3194,pages,ofr-pages;brookings-vs-6-5,Total pages,copied,TRUE,Claude (cross-check),2026-12-14,high

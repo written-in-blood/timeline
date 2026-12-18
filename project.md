@@ -166,7 +166,7 @@ The two pulldowns combine: the function view decides what is drawn, the session 
    - the 1852 founding date of the U.S. Agricultural Society
    - the USAID end date
    - the tragedy-to-statute and movement-to-statute links, which are causal claims
-4. **Raw extracts never yet checked:** `nchs_life_expectancy.csv` (drafted from general knowledge; to be replaced from a CDC table). `census_population.csv` was verified 2026-12-18 against Census WP-104.
+4. **Raw extracts:** all verified as of 2026-12-18 except the NSF Survey of Earned Doctorates table (cross-checked for about 20 years only).
 
 ## Methods
 
