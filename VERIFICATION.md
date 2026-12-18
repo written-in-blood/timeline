@@ -16,7 +16,6 @@ Verify the raw extract in `data/raw/` against its source, then record it in `dat
 | `nces-318.10` | transcribed | 119 |
 | `nchs-life-expectancy` | FALSE | 19 |
 | `nsf-sed` | transcribed | 66 |
-| `opm-1940` | transcribed | 75 |
 
 ## Curated rows, low confidence first
 

@@ -7,7 +7,7 @@ omb_fy2025_t1_2.csv,omb-fy2025,"Table 1.2: GDP, total outlays % GDP",TRUE,Claude
 omb_fy2025_t9_7.csv,omb-fy2025,"Table 9.7: R&D outlays ($M), defense/nondefense",TRUE,Claude (direct file read),2026-12-14,high,Read from the xlsx in the vault
 omb_fy2025_t16_1.csv,omb-fy2025,Table 16.1: civilian agencies FTE,TRUE,Claude (direct file read),2026-12-14,high,Read from the xlsx in the vault
 census_hs50_federal_employment.csv,census-hs50,"HS-50: total, Defense, Post Office",TRUE,Cynthia Gibas,2026-12-15,high,"Column order (total, Defense, Post Office) confirmed against the PDF; spot-checked FY1901, 1920, 1939"
-opm_civilian_agencies.csv,opm-1940,Civilian agencies column,transcribed,,,high,Text extraction of OPM web table
+opm_civilian_agencies.csv,opm-1940,Civilian agencies column,TRUE,Cynthia Gibas,2026-12-18,high,"All 75 values (FY1940-2014, civilian agencies total) match a saved copy of the OPM page, compared by script 2026-12-18. OPM's FY2013 row is internally inconsistent (total 2,087 vs DoD 729 + civilian 1,355); only the civilian column is used."
 nces_t318_10_degrees.csv,nces-318.10,"Bachelor's, master's, doctor's totals",transcribed,,,high,Text extraction of NCES web table
 nces_t279_2010_firstprof_doctors.csv,nces-279-2010,Table 279: first-professional and doctor's totals,transcribed,,,high,"Text extraction; 2010 edition, before first-professional degrees were merged into doctor's"
 nsf_sed_t1_1_research_doctorates.csv,nsf-sed,"Table 1-1: research doctorate recipients, 1958-2023",transcribed,,,high,"Text extraction; 1958-62, 2004 and 2009-23 agree with NCSES summary pages"
