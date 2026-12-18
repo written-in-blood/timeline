@@ -6,6 +6,7 @@
 - Extension Service bar relabeled "Extension Service (and predecessors)", starting with Smith-Lever (May 8, 1914); naming history from NARA RG 33 in the note.
 - Extension Service and CSESS/CSRS now end Oct 13, 1994 (Department of Agriculture Reorganization Act, P.L. 103-354), when they merged into CSREES; both verified against NARA and NIFA's History page. CSREES start set to the same date. New source: nifa-history.
 - Added the Food, Conservation, and Energy Act of 2008 (June 18, 2008; 122 Stat. 1651) as a statute; CSREES end and NIFA start (Oct 1, 2009) verified against the act and USDA's FY2010 explanatory notes. New source: usda-nifa-2010.
+- Sun Grant Research Initiative Act verified and redated from 2003 to Jan 23, 2004: enacted as sec. 778 of the Consolidated Appropriations Act, 2004 (P.L. 108-199), amending Title IX of the 2002 Farm Bill.
 
 ## 2026-12-18: Census population verified
 - Population counts (1800-2020) replaced with the resident population in Census Working Paper 104 (2021), Table 1, which includes later revisions; 1830, 1840 and 1970-2000 change by at most 0.04%. Verified by Cynthia Gibas. All per-1,000 series re-derived with the new denominator. New source: census-wp104.
