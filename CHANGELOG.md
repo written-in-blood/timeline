@@ -4,6 +4,7 @@
 - Population counts (1800-2020) replaced with the resident population in Census Working Paper 104 (2021), Table 1, which includes later revisions; 1830, 1840 and 1970-2000 change by at most 0.04%. Verified by Cynthia Gibas. All per-1,000 series re-derived with the new denominator. New source: census-wp104.
 - GDP per capita verified: all 223 values match the Maddison Project Database 2023 download from Our World in Data (international-$ at 2011 prices).
 - OPM civilian employment (FY1940-2014) verified: all 75 values match the OPM historical table.
+- NCES degree tables verified: Table 318.10 (Digest 2023) and Table 279 (Digest 2010) match the NCES Excel downloads exactly.
 - Statute links to GovInfo confirmed working (checked 2026-12-17).
 
 ## 2026-12-17: NBER recessions verified
