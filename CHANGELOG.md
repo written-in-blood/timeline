@@ -5,7 +5,7 @@
 - GDP per capita verified: all 223 values match the Maddison Project Database 2023 download from Our World in Data (international-$ at 2011 prices).
 - OPM civilian employment (FY1940-2014) verified: all 75 values match the OPM historical table.
 - NCES degree tables verified: Table 318.10 (Digest 2023) and Table 279 (Digest 2010) match the NCES Excel downloads exactly.
-- Life expectancy replaced with the annual CDC/NCHS series: 1900-2018 from the NCHS dataset, 2019-2023 from *United States Life Tables, 2023* (Table 19). 124 values, verified; the 19 earlier values all matched. New sources: cdc-nchs-le, nvsr-74-6.
+- Life expectancy replaced with the annual CDC/NCHS series: 1900-2018 from the NCHS dataset, 2019-2023 from *United States Life Tables, 2023* (Table 19). Extended to 2024 (79.0) from NCHS Data Brief 548. 125 values, verified; the 19 earlier values all matched. New sources: cdc-nchs-le, nvsr-74-6, db-548.
 - NSF Survey of Earned Doctorates Table 1-1 verified: all 66 values (1958-2023) match the NCSES Excel download. All raw series extracts are now verified.
 - Statute links to GovInfo confirmed working (checked 2026-12-17).
 

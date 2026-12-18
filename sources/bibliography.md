@@ -38,6 +38,7 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 - U.S. Office of Personnel Management. (n.d.). *Executive branch civilian employment since 1940* [Historical federal workforce tables]. Retrieved December 14, 2026, from https://www.opm.gov/policy-data-oversight/data-analysis-documentation/federal-employment-reports/historical-tables/executive-branch-civilian-employment-since-1940/ *(citation details unchecked)*
 - Wallis, J. J. (2006). Federal government employees, by government branch and location relative to the capital: 1816–1992 (Table Ea894-903). In S. B. Carter et al. (Eds.), *Historical statistics of the United States, millennial edition*. Cambridge University Press. https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdEa894-903.html *(citation details unchecked)*
 - Webster, W. H., & Williams, H. (1992). *The city in crisis: A report by the Special Advisor to the Board of Police Commissioners on the civil disorder in Los Angeles*. Los Angeles Board of Police Commissioners. Retrieved December 17, 2026, from https://ojp.gov/ncjrs/virtual-library/abstracts/city-crisis *(citation details unchecked)*
+- Xu, J., Murphy, S. L., Kochanek, K. D., & Arias, E. (2026). *Mortality in the United States, 2024* (NCHS Data Brief No. 548). National Center for Health Statistics. Retrieved December 18, 2026, from https://www.cdc.gov/nchs/data/databriefs/db548.pdf *(citation details unchecked)*
 - Zinn Education Project. (n.d.). *This day in history* [Website]. Rethinking Schools and Teaching for Change. Retrieved December 16, 2026, from https://www.zinnedproject.org/news/tdih/ *(citation details unchecked)*
 
 ## What each source supplies
@@ -77,3 +78,4 @@ APA 7th edition. Retrieval dates are given for web data that may change.
 | `census-wp104` | raw/census_population.csv (Table 1, p. 2); denominator for all per-1,000 series | 2026-12-18 | Table 1 gives resident population for every census, 1790-2020, including later revisions to some totals. |
 | `cdc-nchs-le` | raw/nchs_life_expectancy.csv, 1900-2018 (All races, Both sexes) | 2026-12-18 | Downloaded as CSV 2026-12-18. 1900-1928 cover death-registration states only. |
 | `nvsr-74-6` | raw/nchs_life_expectancy.csv, 2019-2023 (Table 19) | 2026-12-18 | Table 19 covers 1900-2023; its 2014-2018 and sampled earlier values match the CDC dataset. |
+| `db-548` | raw/nchs_life_expectancy.csv, 2024 | 2026-12-18 | Final 2024 mortality data, published January 29, 2026. |
