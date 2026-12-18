@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18: Census population verified
+- Population counts (1800-2020) replaced with the resident population in Census Working Paper 104 (2021), Table 1, which includes later revisions; 1830, 1840 and 1970-2000 change by at most 0.04%. Verified by Cynthia Gibas. All per-1,000 series re-derived with the new denominator. New source: census-wp104.
+- Statute links to GovInfo confirmed working (checked 2026-12-17).
+
 ## 2026-12-17: NBER recessions verified
 - All 34 NBER recession rows marked verified after a spot-check against the NBER table (1882-85, 1920-21, 1929-33, 2020 all match).
 

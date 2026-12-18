@@ -96,7 +96,7 @@ All tables are UTF-8 CSV with a header row. Rows that make a factual claim carry
 
 Strand and domain rows are editorial groupings defined for this project; they carry no source and are never queued for verification (the viewer labels them "editorial").
 
-`law_cite` holds the Statutes at Large citation of enabling legislation, in the form `12 Stat. 387` (several separated by `;`). The viewer links each to its official text through the GovInfo link service (`https://www.govinfo.gov/link/statute/{volume}/{page}`); clicking the item pins its card so the link can be followed. `scripts/validate.py` checks the format.
+`law_cite` holds the Statutes at Large citation of enabling legislation, in the form `12 Stat. 387` (several separated by `;`). The viewer links each to its official text through the GovInfo link service (confirmed working 2026-12-17) (`https://www.govinfo.gov/link/statute/{volume}/{page}`); clicking the item pins its card so the link can be followed. `scripts/validate.py` checks the format.
 
 | track | kinds | `links` point to |
 |---|---|---|
@@ -166,11 +166,11 @@ The two pulldowns combine: the function view decides what is drawn, the session 
    - the 1852 founding date of the U.S. Agricultural Society
    - the USAID end date
    - the tragedy-to-statute and movement-to-statute links, which are causal claims
-4. **Raw extracts never yet checked:** `census_population.csv`, `nchs_life_expectancy.csv`.
+4. **Raw extracts never yet checked:** `nchs_life_expectancy.csv` (drafted from general knowledge; to be replaced from a CDC table). `census_population.csv` was verified 2026-12-18 against Census WP-104.
 
 ## Methods
 
-- **Per-1,000 series** divide by annual population, interpolated geometrically between census counts and extended past 2020 at the 2010–2020 growth rate.
+- **Per-1,000 series** divide by annual population, interpolated geometrically between census counts (resident population, Census WP-104 Table 1, with revisions) and extended past 2020 at the 2010–2020 growth rate.
 - **Federal civilians (headcount):**
   - 1901–1939: Census HS-50 total minus Defense minus Post Office, because pre-1940 totals include the Post Office;
   - 1940–2014: OPM civilian agencies (which already excludes Defense and the Postal Service).

@@ -44,11 +44,11 @@ def add(track, sub, year, value, unit, source_id, locator, method, rawfile, conf
     rows.append([track, sub, year, value, unit, source_id, locator, method, v, by, on, confidence or c])
 
 PER1000 = "per 1,000 people"
-DENOM = "divided by interpolated census population (census-decennial)"
+DENOM = "divided by interpolated census population (census-wp104)"
 
 # ---------------------------------------------------------------- copied series
 for y, p in POP:
-    add("population", "", y, p, "persons", "census-decennial", "Decennial counts", "copied", "census_population.csv")
+    add("population", "", y, p, "persons", "census-wp104", "Table 1, p. 2", "copied", "census_population.csv")
 
 for r in read("maddison_gdppc_usa.csv"):
     add("gdp", "", int(r["year"]), round(float(r["gdp_per_capita_2011_intl_usd"]), 1), "2011 int'l $",
@@ -79,7 +79,7 @@ for y in range(1901, 1940):
     if y in hs50:
         r = hs50[y]
         civ = int(r["total_thousands"]) - int(r["defense_thousands"]) - int(r["post_office_thousands"])
-        add("employees", "Headcount", y, round(civ * 1e6 / pop_at(y), 3), PER1000, "census-hs50;census-decennial",
+        add("employees", "Headcount", y, round(civ * 1e6 / pop_at(y), 3), PER1000, "census-hs50;census-wp104",
             "HS-50: total - Defense - Post Office", "derived: (total - defense - post office) " + DENOM,
             "census_hs50_federal_employment.csv")
     else:
@@ -87,12 +87,12 @@ for y in range(1901, 1940):
 for r in read("opm_civilian_agencies.csv"):
     y = int(r["fiscal_year"])
     add("employees", "Headcount", y, round(int(r["civilian_agencies_thousands"]) * 1e6 / pop_at(y), 3), PER1000,
-        "opm-1940;census-decennial", "Civilian agencies column", "derived: civilian agencies " + DENOM,
+        "opm-1940;census-wp104", "Civilian agencies column", "derived: civilian agencies " + DENOM,
         "opm_civilian_agencies.csv", "medium" if y <= 1953 else None)
 for r in read("omb_fy2025_t16_1.csv"):
     y = int(r["fiscal_year"])
     add("employees", "FTE (OMB)", y, round(float(r["civilian_agencies_fte_thousands"]) * 1e6 / pop_at(y), 3), PER1000,
-        "omb-fy2025;census-decennial", "Table 16.1, civilian agencies FTE", "derived: FTE " + DENOM, "omb_fy2025_t16_1.csv")
+        "omb-fy2025;census-wp104", "Table 16.1, civilian agencies FTE", "derived: FTE " + DENOM, "omb_fy2025_t16_1.csv")
 
 DEG = {int(r["academic_year_ending"]): r for r in read("nces_t318_10_degrees.csv")}
 for y, r in sorted(DEG.items()):
@@ -100,7 +100,7 @@ for y, r in sorted(DEG.items()):
         n = int(r[col])
         if n < 10:
             continue
-        add("degrees", sub, y, round(n * 1000 / pop_at(y), 5), PER1000, "nces-318.10;census-decennial",
+        add("degrees", sub, y, round(n * 1000 / pop_at(y), 5), PER1000, "nces-318.10;census-wp104",
             f"Table 318.10, {sub} total", "derived: count " + DENOM, "nces_t318_10_degrees.csv")
 
 # Doctoral (research): NCES 2010 Table 279 (doctor's excl. first-professional) to 1950,
@@ -111,10 +111,10 @@ for y, r in sorted(T279.items()):
     n = int(r["doctors_excl_first_professional"])
     if y >= 1958 or n < 10:     # 1870 = a single degree; SED takes over in 1958
         continue
-    add("degrees", "Doctoral (research)", y, round(n * 1000 / pop_at(y), 5), PER1000, "nces-279-2010;census-decennial",
+    add("degrees", "Doctoral (research)", y, round(n * 1000 / pop_at(y), 5), PER1000, "nces-279-2010;census-wp104",
         "Table 279, doctor's degrees (excludes first-professional)", "derived: count " + DENOM, "nces_t279_2010_firstprof_doctors.csv")
 for y, n in sorted(SED.items()):
-    add("degrees", "Doctoral (research)", y, round(n * 1000 / pop_at(y), 5), PER1000, "nsf-sed;census-decennial",
+    add("degrees", "Doctoral (research)", y, round(n * 1000 / pop_at(y), 5), PER1000, "nsf-sed;census-wp104",
         "Table 1-1, research doctorate recipients", "derived: count " + DENOM, "nsf_sed_t1_1_research_doctorates.csv")
 
 # Professional: first-professional degrees (MD, DDS, JD, ...) 1970-2009; definition break in 2010-11;
@@ -123,13 +123,13 @@ for y, n in sorted(SED.items()):
 for y, r in sorted(T279.items()):
     if r["first_professional"]:
         add("degrees", "Professional", y, round(int(r["first_professional"]) * 1000 / pop_at(y), 5), PER1000,
-            "nces-279-2010;census-decennial", "Table 279, first-professional degrees", "derived: count " + DENOM,
+            "nces-279-2010;census-wp104", "Table 279, first-professional degrees", "derived: count " + DENOM,
             "nces_t279_2010_firstprof_doctors.csv")
 rows.append(["degrees", "Professional", 2010, "", PER1000, "nces-318.10", "definition break", "gap", "", "", "", ""])
 for y, r in sorted(DEG.items()):
     if y >= 2011 and y in SED:
         n = int(r["doctors"]) - SED[y]
-        add("degrees", "Professional", y, round(n * 1000 / pop_at(y), 5), PER1000, "nces-318.10;nsf-sed;census-decennial",
+        add("degrees", "Professional", y, round(n * 1000 / pop_at(y), 5), PER1000, "nces-318.10;nsf-sed;census-wp104",
             "Table 318.10 doctor's total minus SED research doctorates",
             "derived: (NCES doctor's - SED research) " + DENOM + "; broader than first-professional", "nces_t318_10_degrees.csv", "medium")
 
