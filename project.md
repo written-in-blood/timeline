@@ -222,7 +222,7 @@ The GitHub Actions workflow runs validation and the build on every push to `main
 
 ## Open items
 
-- Education rows still open (2026-12-18): NSF EPSCoR (1979). The Office of Education (1867-1980) was deliberately left out of the education lane.
+- Education rows complete (2026-12-18). The Office of Education (1867-1980) was deliberately left out of the education lane.
 
 - USDA lineage questions deferred 2026-12-17: Forest Service start (NARA RG 95 gives both Feb 1, 1905, the Transfer Act, and July 1, 1905); Weather Bureau start in USDA (NARA RG 27 gives the act of Oct 1, 1890, not the 1891 effective date). Harding, *Two Blades of Grass*, or the USDA staff history may settle both.
 
